@@ -4,141 +4,110 @@
   "path": "/astrofotografia-con-celular-para-principiantes/como-ajustar-la-distancia-al-ocular-para-quitar-vineta-negra-con-ocular-de-25mm-o-20mm/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como ajustar la distancia al ocular para quitar vineta negra con ocular de 25mm o 20mm",
   "title": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sobre oculares cómodos de 20–25 mm",
-  "seoTitle": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sobre oculares cómodos de 20–25 mm | MiPrimerTelescopio.com",
-  "metaDescription": "Guía práctica paso a paso sobre Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sobre oculares cómodos de 20–25 mm. Consejos de observación, apertura real y compatibilidad en Celestron, Sky-Watcher, Gskyer y Orion.",
-  "excerpt": "Explicación detallada sobre Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sobre oculares cómodos de 20–25 mm: tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) sobre oculares cómodos de 20–25 mm.",
-  "quickAnswer": "Para dominar Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sobre oculares cómodos de 20–25 mm, revisa primero la apertura real de tu telescopio (70–200 mm), comienza siempre con tu ocular de menor aumento (20–25 mm) y confirma que cualquier mejora use el estándar de 1.25\" (31.7 mm). Siguiendo esta tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) sobre oculares cómodos de 20–25 mm lograrás vistas claras desde casa en modelos Celestron, Sky-Watcher, Gskyer y Orion.",
-  "readingMinutes": 6,
+  "seoTitle": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sobre oculares cómodos de 20–25 mm | miprimertelescopio.com",
+  "metaDescription": "Cómo ajustar la distancia Z del adaptador sobre oculares de 20 mm y 25 mm para eliminar el círculo negro y aprovechar su alivio ocular.",
+  "excerpt": "Aprende por qué nunca debes pegar el celular al cristal en oculares de 20 mm y 25 mm y cómo ajustar el eje Z entre 14 mm y 19 mm para eliminar el viñeteo.",
+  "quickAnswer": "Los oculares de 20 mm y 25 mm tienen un alivio ocular amplio de 15 mm a 20 mm, por lo que pegar el celular al cristal produce viñeteo y sombras internas. Debes dejar la copa de goma desplegada y separar el lente en el eje Z entre 14 mm y 19 mm hasta que el borde del campo quede limpio.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial amateur astronomy photography, Eye-level realistic home astronomy action photograph with authentic hands-on framing: smartphone mounted cleanly over telescope eyepiece with crisp Moon photography preview and Bluetooth shutter, on a solid wooden patio table facing a clear waxing crescent Moon above the horizon, soft diffused overcast terrace daylight with natural optical color fidelity. Photorealistic multi-coated glass lenses, anodized metal tubes, natural lighting, no text, no letters, no logos, no watermarks.",
+    "prompt": "Over-the-shoulder hands-on demonstration perspective in natural light: realistic scene illustrating 'Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sobre oculares cómodos de 20–25 mm' (como ajustar la distancia al ocular para quitar vineta negra con ocular de 25mm o 20mm) for miprimertelescopio.com, featuring equipment in sleek titanium silver with carbon-gray texture, inside a bright contemporary apartment with minimalist decor, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sobre oculares cómodos de 20–25 mm"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender a fondo **Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sobre oculares cómodos de 20–25 mm** marca la diferencia entre abandonar un telescopio en el clóset o disfrutar noches inolvidables mirando la Luna, Saturno y Júpiter desde casa. En **MiPrimerTelescopio.com** elaboramos esta **tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) sobre oculares cómodos de 20–25 mm** pensada para aficionados que usan o piensan comprar equipos **Celestron, Sky-Watcher, Gskyer u Orion** en **Amazon Estados Unidos**."
+      "text": "Casi todos los telescopios de iniciación —desde el **Celestron StarSense Explorer LT 80AZ** hasta el **DX 130AZ** o los **Sky-Watcher Heritage**— incluyen un ocular de **20 mm o 25 mm** como pieza principal de gran campo. Muchos principiantes creen que para eliminar el círculo negro basta con pegar el teléfono todo lo posible al cristal, pero en estas focales largas ocurre justo lo contrario. En la [astrofotografía con celular para principiantes](/astrofotografia-con-celular-para-principiantes/), aprender a respetar el **alivio ocular** de estos oculares es fundamental."
     },
     {
       "type": "h2",
-      "text": "Claves ópticas y prácticas sobre Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sobre oculares cómodos de 20–25 mm"
+      "text": "Por qué acercar demasiado el móvil empeora el viñeteo en 20–25 mm"
     },
     {
       "type": "p",
-      "text": "Al aplicar correctamente esta **tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) sobre oculares cómodos de 20–25 mm**, es fundamental considerar cuatro variables juntas: la **apertura real en milímetros (`70 mm`, `80 mm`, `114 mm`, `130 mm` o `150–200 mm`)**, el **aumento útil (`distancia focal del tubo ÷ ocular`, nunca más de `2× apertura`)**, la **estabilidad de la montura en tu espacio disponible** y la **compatibilidad `1.25\"`/`2\"` de oculares, Barlow, buscadores, adaptadores de celular y estuches**."
+      "text": "Un ocular Kellner o Plössl de **20 mm o 25 mm** proyecta su pupila de salida entre **15 mm y 20 mm** por detrás de la lente superior. Si retiras la copa de goma y apoyas la cámara del teléfono directamente sobre el metal, el sensor queda *por delante* del punto donde converge la imagen. El resultado es un anillo oscuro muy marcado o manchas negras que bailan por la pantalla ante el más mínimo movimiento. Este efecto desaparece al retroceder en el eje Z, especialmente si luego añades contraste con un [filtro lunar Neutral Density](/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-con-filtro-lunar-puesto-para-contrastar/)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Diseño del ocular (1.25\")",
+        "Alivio ocular de fábrica",
+        "Posición ideal del lente en Z",
+        "Recomendación de copa de goma"
+      ],
+      "rows": [
+        [
+          "Celestron 25 mm Kellner / SMA (de kit)",
+          "16 a 19 mm",
+          "15 a 18 mm desde el cristal",
+          "Mantener copa desplegada como tope natural"
+        ],
+        [
+          "Celestron 20 mm imagen erecta (AstroMaster)",
+          "15 a 17 mm",
+          "14 a 16 mm desde el cristal",
+          "Usar copa extendida o separar 4 mm en adaptador"
+        ],
+        [
+          "Plössl 25 mm clásico / X-Cel LX 25 mm",
+          "16 a 20 mm",
+          "16 a 19 mm desde el cristal",
+          "Girar copa twist-up hasta tres cuartos de altura"
+        ]
+      ],
+      "caption": "Comparativa de comportamiento Z en oculares cómodos de 20 mm y 25 mm"
+    },
+    {
+      "type": "h2",
+      "text": "Método rápido para ajustar el eje Z en oculares de 20–25 mm"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Deja desplegada la copa de goma del ocular; en la mayoría de los 25 mm de serie, su altura física coincide casi exactamente con la distancia Z correcta.",
+        "Fija el adaptador al cuerpo rígido del ocular (por debajo de la goma) y centra el punto brillante en los ejes X e Y.",
+        "Retrocede lentamente en el eje Z hasta que el borde del diafragma de campo se vea nítido y el círculo blanco llene todo el ancho posible del encuadre sin sombras internas.",
+        "Si persisten reflejos de luz lateral en el espacio entre la goma y el teléfono, cubre el hueco con la mano o una capucha ligera durante la captura."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Al trabajar con oculares de **20 mm o 25 mm**, obtendrás campos amplios ideales para encuadrar la Luna entera o la constelación de Orión sin perder el objetivo rápidamente. Para asegurar que esa nitidez no se pierda al pulsar el obturador, repasa nuestra guía sobre [por qué usar temporizador de 3 segundos o control Bluetooth en Dobsonianos](/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-en-dobsonianos-heritage-130p-y-150p/) y aplica la misma rutina en cualquier montura."
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Regla práctica de principiante antes de observar",
-      "text": "Empieza siempre apuntando con el ocular de número más alto (25 mm o 20 mm), ya que ofrece la vista más amplia, luminosa y fácil de enfocar. Solo cuando el astro esté centrado en el medio cambia al ocular de 10 mm o añade la Barlow 2x."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica en Celestron, Sky-Watcher, Gskyer y Orion"
-    },
-    {
-      "type": "table",
-      "caption": "Compatibilidad y referencia práctica aplicada a Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sobre oculares cómodos de 20–25 mm",
-      "headers": [
-        "Marca y Serie Principal",
-        "Modelos Referentes en Amazon EE. UU.",
-        "Qué Se Observa y Montaje",
-        "Estándar y Mejora Compatible"
-      ],
-      "rows": [
-        [
-          "**Celestron**",
-          "[StarSense LT 80AZ](/telescopios-celestron/celestron-starsense-explorer-lt-80az-resena-que-se-ve-y-accesorios/) · AstroMaster 90AZ · NexStar 4SE/6SE",
-          "Cráteres lunares, Saturno y Júpiter con guiado por app o GoTo; armado rápido sin colimar en refractores",
-          "1.25\" universal · Zoom 8–24 mm, X-Cel LX, Barlow Omni 2x y NexYZ"
-        ],
-        [
-          "**Sky-Watcher**",
-          "[Heritage 130P](/telescopios-sky-watcher/sky-watcher-heritage-130p-dobsoniano-mesa-resena-y-compatibilidad/) / 150P · Virtuoso GTi · Classic 200P · Skymax 127",
-          "Máxima apertura para departamento (mesa plegable en 1 min) y detalles planetarios/nebulosas",
-          "1.25\" (y 2\" en Classic 200P) · Ocular 6mm 66°, colimador Cheshire y escudo anti-luz"
-        ],
-        [
-          "**Gskyer**",
-          "[Gskyer AZ70400 (70mm)](/telescopios-gskyer-y-orion/gskyer-az70400-telescopio-70mm-resena-honesta-y-mejoras/) · AZ80400 · AZ90600",
-          "Kits económicos con mochila ideales para Luna y primeras vistas planetarias de regalo",
-          "1.25\" estándar · Conviene mejorar el ocular básico con Plössl 9mm/15mm y filtro lunar"
-        ],
-        [
-          "**Orion**",
-          "[StarBlast 4.5 (114mm)](/telescopios-gskyer-y-orion/orion-starblast-4-5-astro-reflector-resena-familia-y-planetas/) · SkyScanner 100mm · SkyQuest XT6/XT8",
-          "Base de mesa prearmada muy firme para familias y balcones sin vibración de trípodes débiles",
-          "1.25\" estándar · Excelente pareja con Shorty 2x Barlow y buscador EZ Finder II"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Guía paso a paso: Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sobre oculares cómodos de 20–25 mm"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Verifica el diámetro del enfocador y las condiciones del cielo",
-          "text": "Comprueba si tu equipo usa enfocador de 1.25\" (31.7 mm) o suma 2\" (50.8 mm), deja aclimatar el tubo 15–30 minutos al aire libre y evita mirar a través de ventanas cerradas o sobre techos calientes."
-        },
-        {
-          "name": "Aplica el ajuste óptimo de ocular, enfoque o adaptador",
-          "text": "Sigue los criterios de esta tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) sobre oculares cómodos de 20–25 mm, moviendo la rueda de enfoque con toques suaves hasta lograr estrellas puntuales como alfileres antes de juzgar la nitidez."
-        },
-        {
-          "name": "Evalúa si necesitas sumar un accesorio compatible",
-          "text": "Si notas reflejo molesto en la Luna usa un filtro lunar 1.25\"; si el campo se queda corto mejora el ocular de serie con un Plössl/Zoom; y para fotos lunares estables fija el teléfono con un adaptador de 3 ejes."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que frustran a principiantes (y cómo evitarlos)"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Forzar aumentos imposibles desde la primera noche:** usar un ocular de 4 mm combinado con Barlow 3x oscurece y emborrona Saturno hasta volverlo imposible de seguir. Consulta nuestra guía de **[apertura real vs aumentos](/apertura-aumentos-y-tipos-de-telescopios/apertura-real-vs-aumento-falso-675x-como-calcular-aumentos/)**.",
-        "**Comprar accesorios sin revisar compatibilidad física:** revisa nuestra guía de **[compatibilidad de oculares, Barlow, buscadores, adaptadores y estuches](/compatibilidad-de-oculares-barlow-y-accesorios/guia-compatibilidad-oculares-1-25-y-2-pulgadas-barlow-y-adaptadores/)** antes de pedir.",
-        "**Descuidar la seguridad solar:** recuerda jamás mirar al Sol sin filtro frontal certificado ISO 12312-2."
-      ]
+      "text": "Si observas que el círculo iluminado se ve nítido pero ocupa menos de la mitad de la pantalla, puedes aplicar un ligero zoom digital de 1.3x a 1.5x en la cámara principal (sin cambiar de lente). Así recortas el borde negro del diafragma del ocular sin perder resolución útil en la Luna.",
+      "title": "Usa un ligero zoom digital 1.4x para rematar el encuadre"
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar qué telescopio, ocular, lente de Barlow o adaptador de celular en Amazon resuelve exactamente tu caso? Pregúntale gratis a nuestro Asesor Astronómico IA."
+      "text": "Consulta en las tarjetas de Amazon integradas los oculares Plössl y X-Cel LX de 25 mm compatibles con tu telescopio, o pide una recomendación personalizada a nuestro Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué telescopios permiten aplicar mejor Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sobre oculares cómodos de 20–25 mm?",
-      "a": "Cualquier telescopio astronómico serio de 70 mm a 200 mm con enfocador estándar de 1.25\" (como Celestron StarSense, Sky-Watcher Heritage/Skymax, Gskyer 70/90 mm u Orion StarBlast)."
+      "q": "¿Debo doblar hacia abajo la copa de goma en un ocular de 25 mm?",
+      "a": "No. En oculares de 20 mm y 25 mm la copa de goma desplegada sitúa el teléfono muy cerca de la pupila de salida real. Solo conviene plegarla en oculares cortos de 10 mm o menos, donde el alivio ocular es muy reducido."
     },
     {
-      "q": "¿Necesito comprar accesorios costosos desde el primer día?",
-      "a": "No. Todos los kits recomendados de Celestron, Sky-Watcher, Gskyer y Orion incluyen al menos dos oculares y buscador de fábrica para estrenarlos la primera noche. Solo conviene sumar un filtro lunar, ocular Plössl/Zoom 1.25\" o adaptador NexYZ cuando ya hayas dominado la Luna y quieras dar el siguiente salto."
+      "q": "¿Por qué aparecen manchas negras en forma de frijol al mover apenas el móvil?",
+      "a": "Ese fenómeno se llama kidney beaning y ocurre cuando el lente de la cámara está demasiado cerca del cristal del ocular o ligeramente descentrado en X/Y. Aleja el celular 2 mm o 3 mm en el eje Z y vuelve a centrar."
     },
     {
-      "q": "¿Dónde encuentro telescopios y accesorios compatibles verificados al mejor precio?",
-      "a": "En las tarjetas integradas de esta página tienes enlaces directos actualizados a Amazon Estados Unidos (amazon.com) con selector a Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "NASA Skywatching – Amateur Telescope & Moon Observation Guides",
-      "url": "https://science.nasa.gov/skywatching/"
+      "q": "¿Mejora la fotografía con celular al pasar de un 25 mm de kit a un X-Cel LX de 25 mm?",
+      "a": "Sí. Su alivio ocular de 16 mm constante, su gran lente frontal y su copa giratoria ajustable facilitan muchísimo apoyar el teléfono plano y clavar el eje Z sin viñeteo en comparación con los Kellner básicos."
     }
   ],
   "related": [
-    "/astrofotografia-con-celular-para-principiantes/",
-    "/astrofotografia-con-celular-para-principiantes/como-evitar-que-el-celular-cambie-de-lente-solo-en-iphone-con-ocular-de-25mm-o-20mm/",
-    "/astrofotografia-con-celular-para-principiantes/como-evitar-que-el-celular-cambie-de-lente-solo-en-iphone-con-ocular-zoom-8-24mm-y-barlow/",
-    "/astrofotografia-con-celular-para-principiantes/como-evitar-que-el-celular-cambie-de-lente-solo-en-iphone-con-filtro-lunar-puesto-para-contrastar/"
+    "/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-con-filtro-lunar-puesto-para-contrastar/",
+    "/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-desde-el-balcon-de-casa-en-minutos/",
+    "/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-usando-adaptador-de-3-ejes-nexyz/",
+    "/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-en-dobsonianos-heritage-130p-y-150p/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-ajustar-la-distancia-al-ocular-para-quitar-vineta-negra-con-ocular-de-25mm-o-20mm.webp"
 }

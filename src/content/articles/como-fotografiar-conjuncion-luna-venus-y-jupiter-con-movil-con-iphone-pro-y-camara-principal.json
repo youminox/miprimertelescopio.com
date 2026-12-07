@@ -4,141 +4,127 @@
   "path": "/astrofotografia-con-celular-para-principiantes/como-fotografiar-conjuncion-luna-venus-y-jupiter-con-movil-con-iphone-pro-y-camara-principal/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como fotografiar conjuncion luna venus y jupiter con movil con iphone pro y camara principal",
   "title": "Cómo fotografiar conjunciones Luna-planetas con tu teléfono y ocular de 25 mm con iPhone (bloqueando modo macro)",
-  "seoTitle": "Cómo fotografiar conjunciones Luna-planetas con tu teléfono y ocular de 25 mm con iPhone (bloqueando modo macro) | MiPrimerTelescopio.com",
-  "metaDescription": "Guía práctica paso a paso sobre Cómo fotografiar conjunciones Luna-planetas con tu teléfono y ocular de 25 mm con iPhone (bloqueando modo macro). Consejos de observación, apertura real y compatibilidad en Celestron, Sky-Watcher, Gskyer y Orion.",
-  "excerpt": "Explicación detallada sobre Cómo fotografiar conjunciones Luna-planetas con tu teléfono y ocular de 25 mm con iPhone (bloqueando modo macro): tutorial móvil afocal sobre cómo fotografiar conjunciones luna-planetas con tu teléfono y ocular de 25 mm con iPhone (bloqueando modo macro).",
-  "quickAnswer": "Para dominar Cómo fotografiar conjunciones Luna-planetas con tu teléfono y ocular de 25 mm con iPhone (bloqueando modo macro), revisa primero la apertura real de tu telescopio (70–200 mm), comienza siempre con tu ocular de menor aumento (20–25 mm) y confirma que cualquier mejora use el estándar de 1.25\" (31.7 mm). Siguiendo esta tutorial móvil afocal sobre cómo fotografiar conjunciones luna-planetas con tu teléfono y ocular de 25 mm con iPhone (bloqueando modo macro) lograrás vistas claras desde casa en modelos Celestron, Sky-Watcher, Gskyer y Orion.",
+  "seoTitle": "Cómo fotografiar conjunciones Luna-planetas con tu teléfono y ocular de 25 mm con iPhone (bloqueando modo macro) | miprimertelescopio.com",
+  "metaDescription": "Fotografía conjunciones de Luna, Venus y Júpiter con iPhone Pro y ocular de 25 mm bloqueando el modo macro y controlando la exposición desde el primer disparo.",
+  "excerpt": "Captura conjunciones de la Luna con Venus o Júpiter usando tu iPhone Pro y un ocular de 25 mm bloqueando el modo macro para mantener fijo el sensor principal.",
+  "quickAnswer": "Para fotografiar conjunciones con iPhone Pro y ocular de 25 mm, activa el Control de macro en Ajustes y pulsa el icono de la flor amarilla para fijar el sensor principal 1x. Luego mantén pulsada la Luna para bloquear AE/AF, baja la exposición entre -1.5 y -2.0 EV y dispara con temporizador de 3 segundos.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial amateur astronomy photography, Three-quarter editorial studio angle from slightly above on an observation bench (50mm lens): smartphone mounted cleanly over telescope eyepiece with crisp Moon photography preview and Bluetooth shutter, on a clean birch workdesk with multi-coated Plossl eyepieces, moon filter and 2x Barlow, soft diffused overcast terrace daylight with natural optical color fidelity. Photorealistic multi-coated glass lenses, anodized metal tubes, natural lighting, no text, no letters, no logos, no watermarks.",
+    "prompt": "Dynamic action-ready placement on clean counter surface with subtle reflections: realistic scene illustrating 'Cómo fotografiar conjunciones Luna-planetas con tu teléfono y ocular de 25 mm con iPhone (bloqueando modo macro)' (como fotografiar conjuncion luna venus y jupiter con movil con iphone pro y camara principal) for miprimertelescopio.com, featuring equipment in olive sage green with anodized silver accents, beside a neat storage shelf in a sunlit modern room, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo fotografiar conjunciones Luna-planetas con tu teléfono y ocular de 25 mm con iPhone (bloqueando modo macro)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender a fondo **Cómo fotografiar conjunciones Luna-planetas con tu teléfono y ocular de 25 mm con iPhone (bloqueando modo macro)** marca la diferencia entre abandonar un telescopio en el clóset o disfrutar noches inolvidables mirando la Luna, Saturno y Júpiter desde casa. En **MiPrimerTelescopio.com** elaboramos esta **tutorial móvil afocal sobre cómo fotografiar conjunciones luna-planetas con tu teléfono y ocular de 25 mm con iPhone (bloqueando modo macro)** pensada para aficionados que usan o piensan comprar equipos **Celestron, Sky-Watcher, Gskyer u Orion** en **Amazon Estados Unidos**."
+      "text": "Cuando la Luna creciente aparece junto a Venus o Júpiter poco después del atardecer, solo dispones de una ventana breve antes de que ambos astros desciendan hacia la bruma del horizonte. Si acercas tu **iPhone Pro** al ocular de **25 mm** y de pronto la pantalla da un brinco borroso, el culpable es el cambio automático al modo macro."
     },
     {
       "type": "h2",
-      "text": "Claves ópticas y prácticas sobre Cómo fotografiar conjunciones Luna-planetas con tu teléfono y ocular de 25 mm con iPhone (bloqueando modo macro)"
+      "text": "Cómo bloquear el modo macro y forzar el sensor principal de 1x en iPhone"
     },
     {
       "type": "p",
-      "text": "Al aplicar correctamente esta **tutorial móvil afocal sobre cómo fotografiar conjunciones luna-planetas con tu teléfono y ocular de 25 mm con iPhone (bloqueando modo macro)**, es fundamental considerar cuatro variables juntas: la **apertura real en milímetros (`70 mm`, `80 mm`, `114 mm`, `130 mm` o `150–200 mm`)**, el **aumento útil (`distancia focal del tubo ÷ ocular`, nunca más de `2× apertura`)**, la **estabilidad de la montura en tu espacio disponible** y la **compatibilidad `1.25\"`/`2\"` de oculares, Barlow, buscadores, adaptadores de celular y estuches**."
+      "text": "Los modelos **iPhone Pro** recientes detectan la cercanía del cristal del ocular e interpretan que intentas fotografiar un objeto a pocos centímetros, saltando del sensor principal **1x** al lente ultra gran angular **0.5x**. Ese cambio destruye la alineación óptica que habías logrado sobre el ocular de **25 mm** y añade distorsión severa en los bordes. Para impedirlo, entra en **Ajustes > Cámara**, baja hasta el final y activa **Control de macro**. Al abrir la app Cámara frente al telescopio, verás un pequeño icono de flor amarilla en la esquina inferior izquierda: tócalo para desactivarlo y garantizar que solo trabaje la cámara principal."
     },
     {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla práctica de principiante antes de observar",
-      "text": "Empieza siempre apuntando con el ocular de número más alto (25 mm o 20 mm), ya que ofrece la vista más amplia, luminosa y fácil de enfocar. Solo cuando el astro esté centrado en el medio cambia al ocular de 10 mm o añade la Barlow 2x."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica en Celestron, Sky-Watcher, Gskyer y Orion"
+      "type": "p",
+      "text": "Además, desactiva los estilos fotográficos agresivos y el modo **Noche** automático cuando la Luna esté presente, o el procesado intentará fusionar cuadros movidos por la rotación terrestre. Si quieres combinar este ajuste con un soporte estable que mantenga fijo el sensor 1x, revisa nuestra guía sobre [adaptadores de 3 ejes tipo NexYZ](/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-usando-adaptador-de-3-ejes-nexyz/) y consulta también el [hub de astrofotografía con celular para principiantes](/astrofotografia-con-celular-para-principiantes/)."
     },
     {
       "type": "table",
-      "caption": "Compatibilidad y referencia práctica aplicada a Cómo fotografiar conjunciones Luna-planetas con tu teléfono y ocular de 25 mm con iPhone (bloqueando modo macro)",
       "headers": [
-        "Marca y Serie Principal",
-        "Modelos Referentes en Amazon EE. UU.",
-        "Qué Se Observa y Montaje",
-        "Estándar y Mejora Compatible"
+        "Parámetro en iPhone",
+        "Configuración recomendada",
+        "Por qué es indispensable en conjunciones"
       ],
       "rows": [
         [
-          "**Celestron**",
-          "[StarSense LT 80AZ](/telescopios-celestron/celestron-starsense-explorer-lt-80az-resena-que-se-ve-y-accesorios/) · AstroMaster 90AZ · NexStar 4SE/6SE",
-          "Cráteres lunares, Saturno y Júpiter con guiado por app o GoTo; armado rápido sin colimar en refractores",
-          "1.25\" universal · Zoom 8–24 mm, X-Cel LX, Barlow Omni 2x y NexYZ"
+          "Control de macro (flor amarilla)",
+          "Desactivado manualmente",
+          "Evita saltos al lente 0.5x al alinear con el ocular"
         ],
         [
-          "**Sky-Watcher**",
-          "[Heritage 130P](/telescopios-sky-watcher/sky-watcher-heritage-130p-dobsoniano-mesa-resena-y-compatibilidad/) / 150P · Virtuoso GTi · Classic 200P · Skymax 127",
-          "Máxima apertura para departamento (mesa plegable en 1 min) y detalles planetarios/nebulosas",
-          "1.25\" (y 2\" en Classic 200P) · Ocular 6mm 66°, colimador Cheshire y escudo anti-luz"
+          "Bloqueo AE/AF",
+          "Mantener pulsado 2 s sobre la Luna",
+          "Congela el enfoque y permite bajar la exposición sin reenfocar"
         ],
         [
-          "**Gskyer**",
-          "[Gskyer AZ70400 (70mm)](/telescopios-gskyer-y-orion/gskyer-az70400-telescopio-70mm-resena-honesta-y-mejoras/) · AZ80400 · AZ90600",
-          "Kits económicos con mochila ideales para Luna y primeras vistas planetarias de regalo",
-          "1.25\" estándar · Conviene mejorar el ocular básico con Plössl 9mm/15mm y filtro lunar"
+          "Compensación de exposición (Sol)",
+          "Deslizar entre -1.5 EV y -2.0 EV",
+          "Impide quemar la Luna creciente junto a Venus brillante"
         ],
         [
-          "**Orion**",
-          "[StarBlast 4.5 (114mm)](/telescopios-gskyer-y-orion/orion-starblast-4-5-astro-reflector-resena-familia-y-planetas/) · SkyScanner 100mm · SkyQuest XT6/XT8",
-          "Base de mesa prearmada muy firme para familias y balcones sin vibración de trípodes débiles",
-          "1.25\" estándar · Excelente pareja con Shorty 2x Barlow y buscador EZ Finder II"
+          "Formato de archivo",
+          "Apple ProRAW o HEIF máximo",
+          "Conserva rango dinámico para luz cenicienta y satélites de Júpiter"
         ]
-      ]
+      ],
+      "caption": "Ajustes clave en iPhone Pro para conjunciones con ocular de 25 mm"
     },
     {
       "type": "h2",
-      "text": "Guía paso a paso: Cómo fotografiar conjunciones Luna-planetas con tu teléfono y ocular de 25 mm con iPhone (bloqueando modo macro)"
+      "text": "Encuadre y exposición para equilibrar Luna, Venus y Júpiter en un cuadro"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Verifica el diámetro del enfocador y las condiciones del cielo",
-          "text": "Comprueba si tu equipo usa enfocador de 1.25\" (31.7 mm) o suma 2\" (50.8 mm), deja aclimatar el tubo 15–30 minutos al aire libre y evita mirar a través de ventanas cerradas o sobre techos calientes."
+          "name": "Calcula el campo con tu ocular de 25 mm",
+          "text": "Un ocular de 25 mm en un refractor de 700 a 900 mm ofrece entre 1.1° y 1.5° de campo real, ideal para conjunciones cerradas donde ambos astros caben juntos."
         },
         {
-          "name": "Aplica el ajuste óptimo de ocular, enfoque o adaptador",
-          "text": "Sigue los criterios de esta tutorial móvil afocal sobre cómo fotografiar conjunciones luna-planetas con tu teléfono y ocular de 25 mm con iPhone (bloqueando modo macro), moviendo la rueda de enfoque con toques suaves hasta lograr estrellas puntuales como alfileres antes de juzgar la nitidez."
+          "name": "Bloquea el enfoque en el limbo lunar",
+          "text": "Mantén el dedo sobre el borde iluminado de la Luna hasta que aparezca el cartel amarillo Bloqueo AE/AF y desliza el icono del sol hacia abajo hasta distinguir los cráteres."
         },
         {
-          "name": "Evalúa si necesitas sumar un accesorio compatible",
-          "text": "Si notas reflejo molesto en la Luna usa un filtro lunar 1.25\"; si el campo se queda corto mejora el ocular de serie con un Plössl/Zoom; y para fotos lunares estables fija el teléfono con un adaptador de 3 ejes."
+          "name": "Dispara en ráfaga con temporizador de 3 s",
+          "text": "Usa el temporizador integrado o un disparador Bluetooth para evitar que el toque en pantalla mueva el conjunto tras el crepúsculo."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que frustran a principiantes (y cómo evitarlos)"
+      "type": "callout",
+      "variant": "tip",
+      "text": "Aunque Venus y Júpiter parezcan pequeños al lado de la Luna, son extremadamente luminosos. Con **1/60 s a 1/125 s** y el deslizador de brillo bajado ya capturarás el brillo planetario y la parte iluminada de la Luna sin halos quemados; para detalles en el lado oscuro puedes hacer una segunda toma más larga y apilarlas o ajustarlas luego. Si la fase lunar es muy brillante, revisa nuestros consejos para [fases lunares crecientes y eclipses](/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-durante-cuarto-creciente-y-eclipse-lunar/).",
+      "title": "No subas demasiado el tiempo de exposición en conjunciones crepusculares"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Forzar aumentos imposibles desde la primera noche:** usar un ocular de 4 mm combinado con Barlow 3x oscurece y emborrona Saturno hasta volverlo imposible de seguir. Consulta nuestra guía de **[apertura real vs aumentos](/apertura-aumentos-y-tipos-de-telescopios/apertura-real-vs-aumento-falso-675x-como-calcular-aumentos/)**.",
-        "**Comprar accesorios sin revisar compatibilidad física:** revisa nuestra guía de **[compatibilidad de oculares, Barlow, buscadores, adaptadores y estuches](/compatibilidad-de-oculares-barlow-y-accesorios/guia-compatibilidad-oculares-1-25-y-2-pulgadas-barlow-y-adaptadores/)** antes de pedir.",
-        "**Descuidar la seguridad solar:** recuerda jamás mirar al Sol sin filtro frontal certificado ISO 12312-2."
-      ]
+      "type": "h2",
+      "text": "Por qué el ocular de 25 mm es tu mejor aliado en iPhone Pro"
+    },
+    {
+      "type": "p",
+      "text": "Frente a oculares cortos de 10 mm, el **25 mm** entrega una pupila de salida amplia y un alivio ocular generoso que reduce los reflejos internos en los múltiples cristales del módulo de cámaras de Apple. Si observas con un reflector compacto como los **Heritage 130P o 150P**, su distancia focal corta de **650 a 750 mm** te regala todavía más margen angular para encuadrar conjunciones ligeramente más abiertas sin cambiar de ocular."
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar qué telescopio, ocular, lente de Barlow o adaptador de celular en Amazon resuelve exactamente tu caso? Pregúntale gratis a nuestro Asesor Astronómico IA."
+      "text": "Comprueba en las tarjetas de Amazon de esta página la disponibilidad de adaptadores compatibles con iPhone Pro, oculares de 25 mm y telescopios de iniciación, o pide orientación directa a nuestro Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué telescopios permiten aplicar mejor Cómo fotografiar conjunciones Luna-planetas con tu teléfono y ocular de 25 mm con iPhone (bloqueando modo macro)?",
-      "a": "Cualquier telescopio astronómico serio de 70 mm a 200 mm con enfocador estándar de 1.25\" (como Celestron StarSense, Sky-Watcher Heritage/Skymax, Gskyer 70/90 mm u Orion StarBlast)."
+      "q": "¿Por qué la cámara de mi iPhone Pro salta de lente sola al acercarla al ocular de 25 mm?",
+      "a": "Porque el iPhone Pro detecta el cristal del ocular a pocos centímetros y cambia solo a la cámara ultra gran angular de 0.5x. Activar el Control de macro en Ajustes te permite apagarlo manualmente con el icono de la flor."
     },
     {
-      "q": "¿Necesito comprar accesorios costosos desde el primer día?",
-      "a": "No. Todos los kits recomendados de Celestron, Sky-Watcher, Gskyer y Orion incluyen al menos dos oculares y buscador de fábrica para estrenarlos la primera noche. Solo conviene sumar un filtro lunar, ocular Plössl/Zoom 1.25\" o adaptador NexYZ cuando ya hayas dominado la Luna y quieras dar el siguiente salto."
+      "q": "¿Qué separación máxima pueden tener la Luna y Júpiter para salir en la misma foto?",
+      "a": "Normalmente deben estar separados por menos de 1.2° en el cielo para caber en un ocular de 25 mm estándar con un refractor de focal media. Si están a 2° o más, necesitarás un telescopio de focal corta como 400 mm o un ocular de 32 mm."
     },
     {
-      "q": "¿Dónde encuentro telescopios y accesorios compatibles verificados al mejor precio?",
-      "a": "En las tarjetas integradas de esta página tienes enlaces directos actualizados a Amazon Estados Unidos (amazon.com) con selector a Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "NASA Skywatching – Amateur Telescope & Moon Observation Guides",
-      "url": "https://science.nasa.gov/skywatching/"
+      "q": "¿Conviene activar Apple ProRAW para fotografiar una conjunción con el móvil?",
+      "a": "Sí, el formato Apple ProRAW conserva mucha más información en sombras y luces altas, permitiendo recuperar la luz cenicienta de la Luna sin sobreexponer el disco de Venus en la edición posterior."
     }
   ],
   "related": [
-    "/astrofotografia-con-celular-para-principiantes/",
-    "/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-con-iphone-pro-y-camara-principal/",
-    "/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-con-android-samsung-o-xiaomi-modo-pro/",
-    "/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-usando-adaptador-de-3-ejes-nexyz/"
+    "/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-usando-adaptador-de-3-ejes-nexyz/",
+    "/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-en-dobsonianos-heritage-130p-y-150p/",
+    "/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-con-ocular-zoom-8-24mm-y-barlow/",
+    "/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-durante-cuarto-creciente-y-eclipse-lunar/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-fotografiar-conjuncion-luna-venus-y-jupiter-con-movil-con-iphone-pro-y-camara-principal.webp"
 }

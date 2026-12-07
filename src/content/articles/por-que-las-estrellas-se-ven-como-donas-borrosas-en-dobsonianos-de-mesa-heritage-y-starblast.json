@@ -4,141 +4,122 @@
   "path": "/montaje-alineacion-y-primeros-pasos/por-que-las-estrellas-se-ven-como-donas-borrosas-en-dobsonianos-de-mesa-heritage-y-starblast/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "por que las estrellas se ven como donas borrosas en dobsonianos de mesa heritage y starblast",
   "title": "Por qué las estrellas se ven como círculos grandes o donas desenfocadas en Dobsonianos de mesa Heritage y StarBlast",
-  "seoTitle": "Por qué las estrellas se ven como círculos grandes o donas desenfocadas en Dobsonianos de mesa Heritage y StarBlast | MiPrimerTelescopio.com",
-  "metaDescription": "Guía práctica paso a paso sobre Por qué las estrellas se ven como círculos grandes o donas desenfocadas en Dobsonianos de mesa Heritage y StarBlast. Consejos de observación, apertura real y compatibilidad en Celestron, Sky-Watcher, Gskyer y Orion.",
-  "excerpt": "Explicación detallada sobre Por qué las estrellas se ven como círculos grandes o donas desenfocadas en Dobsonianos de mesa Heritage y StarBlast: guía paso a paso para resolver por qué las estrellas se ven como círculos grandes o donas desenfocadas en Dobsonianos de mesa Heritage y StarBlast.",
-  "quickAnswer": "Para dominar Por qué las estrellas se ven como círculos grandes o donas desenfocadas en Dobsonianos de mesa Heritage y StarBlast, revisa primero la apertura real de tu telescopio (70–200 mm), comienza siempre con tu ocular de menor aumento (20–25 mm) y confirma que cualquier mejora use el estándar de 1.25\" (31.7 mm). Siguiendo esta guía paso a paso para resolver por qué las estrellas se ven como círculos grandes o donas desenfocadas en Dobsonianos de mesa Heritage y StarBlast lograrás vistas claras desde casa en modelos Celestron, Sky-Watcher, Gskyer y Orion.",
+  "seoTitle": "Por qué las estrellas se ven como círculos grandes o donas desenfocadas en Dobsonianos de mesa Heritage y StarBlast | miprimertelescopio.com",
+  "metaDescription": "Por qué las estrellas se ven como donas borrosas en Dobsonianos Heritage 130P, 150P y StarBlast: extensión FlexTube, sombra del secundario y enfoque.",
+  "excerpt": "Entiende por qué tu Heritage 130P, 150P o StarBlast muestra estrellas en forma de dona y cómo extender el tubo FlexTube y girar el enfocador hasta lograr un punto nítido.",
+  "quickAnswer": "La figura de \"dona\" en un Sky-Watcher Heritage 130P/150P o Orion StarBlast es la sombra normal del espejo secundario cuando el tubo está desenfocado. Para eliminarla, extiende las varillas FlexTube hasta el tope mecánico, inserta el ocular de 25 mm directo al portaocular de 1.25 pulgadas y gira el enfocador hasta que el anillo se reduzca a un punto brillante.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial amateur astronomy photography, Wide editorial scene of a family apartment terrace set up for Moon and planet observation: hands gently tightening telescope tripod tray and eyepiece thumbscrew on an apartment balcony before nightfall, alongside a dovetail rail, Cheshire collimator and silica gel care pouch, warm sunset golden-hour light streaming onto an apartment terrace. Photorealistic multi-coated glass lenses, anodized metal tubes, natural lighting, no text, no letters, no logos, no watermarks.",
+    "prompt": "Top-down flat-lay knolling arrangement with accessories: realistic scene illustrating 'Por qué las estrellas se ven como círculos grandes o donas desenfocadas en Dobsonianos de mesa Heritage y StarBlast' (por que las estrellas se ven como donas borrosas en dobsonianos de mesa heritage y starblast) for miprimertelescopio.com, featuring equipment in sleek titanium silver with carbon-gray texture, in a well-organized domestic utility area with natural plants nearby, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por qué las estrellas se ven como círculos grandes o donas desenfocadas en Dobsonianos de mesa Heritage y StarBlast"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender a fondo **Por qué las estrellas se ven como círculos grandes o donas desenfocadas en Dobsonianos de mesa Heritage y StarBlast** marca la diferencia entre abandonar un telescopio en el clóset o disfrutar noches inolvidables mirando la Luna, Saturno y Júpiter desde casa. En **MiPrimerTelescopio.com** elaboramos esta **guía paso a paso para resolver por qué las estrellas se ven como círculos grandes o donas desenfocadas en Dobsonianos de mesa Heritage y StarBlast** pensada para aficionados que usan o piensan comprar equipos **Celestron, Sky-Watcher, Gskyer u Orion** en **Amazon Estados Unidos**."
+      "text": "Apuntar un **Sky-Watcher Heritage 130P / 150P FlexTube** o un **Orion StarBlast** hacia una estrella brillante y ver una \"dona\" perfecta —un anillo luminoso con un agujero negro en el centro y cuatro finas líneas oscuras— sorprende a casi todo debutante. Lejos de ser un fallo, esa dona es la silueta exacta del espejo secundario y su soporte proyectada porque el enfocador no ha llegado al punto focal o porque los puntales colapsables del tubo no quedaron extendidos hasta su tope mecánico. Revisa los principios básicos en el [hub de montaje, alineación y primeros pasos](/montaje-alineacion-y-primeros-pasos/)."
     },
     {
       "type": "h2",
-      "text": "Claves ópticas y prácticas sobre Por qué las estrellas se ven como círculos grandes o donas desenfocadas en Dobsonianos de mesa Heritage y StarBlast"
-    },
-    {
-      "type": "p",
-      "text": "Al aplicar correctamente esta **guía paso a paso para resolver por qué las estrellas se ven como círculos grandes o donas desenfocadas en Dobsonianos de mesa Heritage y StarBlast**, es fundamental considerar cuatro variables juntas: la **apertura real en milímetros (`70 mm`, `80 mm`, `114 mm`, `130 mm` o `150–200 mm`)**, el **aumento útil (`distancia focal del tubo ÷ ocular`, nunca más de `2× apertura`)**, la **estabilidad de la montura en tu espacio disponible** y la **compatibilidad `1.25\"`/`2\"` de oculares, Barlow, buscadores, adaptadores de celular y estuches**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla práctica de principiante antes de observar",
-      "text": "Empieza siempre apuntando con el ocular de número más alto (25 mm o 20 mm), ya que ofrece la vista más amplia, luminosa y fácil de enfocar. Solo cuando el astro esté centrado en el medio cambia al ocular de 10 mm o añade la Barlow 2x."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica en Celestron, Sky-Watcher, Gskyer y Orion"
-    },
-    {
-      "type": "table",
-      "caption": "Compatibilidad y referencia práctica aplicada a Por qué las estrellas se ven como círculos grandes o donas desenfocadas en Dobsonianos de mesa Heritage y StarBlast",
-      "headers": [
-        "Marca y Serie Principal",
-        "Modelos Referentes en Amazon EE. UU.",
-        "Qué Se Observa y Montaje",
-        "Estándar y Mejora Compatible"
-      ],
-      "rows": [
-        [
-          "**Celestron**",
-          "[StarSense LT 80AZ](/telescopios-celestron/celestron-starsense-explorer-lt-80az-resena-que-se-ve-y-accesorios/) · AstroMaster 90AZ · NexStar 4SE/6SE",
-          "Cráteres lunares, Saturno y Júpiter con guiado por app o GoTo; armado rápido sin colimar en refractores",
-          "1.25\" universal · Zoom 8–24 mm, X-Cel LX, Barlow Omni 2x y NexYZ"
-        ],
-        [
-          "**Sky-Watcher**",
-          "[Heritage 130P](/telescopios-sky-watcher/sky-watcher-heritage-130p-dobsoniano-mesa-resena-y-compatibilidad/) / 150P · Virtuoso GTi · Classic 200P · Skymax 127",
-          "Máxima apertura para departamento (mesa plegable en 1 min) y detalles planetarios/nebulosas",
-          "1.25\" (y 2\" en Classic 200P) · Ocular 6mm 66°, colimador Cheshire y escudo anti-luz"
-        ],
-        [
-          "**Gskyer**",
-          "[Gskyer AZ70400 (70mm)](/telescopios-gskyer-y-orion/gskyer-az70400-telescopio-70mm-resena-honesta-y-mejoras/) · AZ80400 · AZ90600",
-          "Kits económicos con mochila ideales para Luna y primeras vistas planetarias de regalo",
-          "1.25\" estándar · Conviene mejorar el ocular básico con Plössl 9mm/15mm y filtro lunar"
-        ],
-        [
-          "**Orion**",
-          "[StarBlast 4.5 (114mm)](/telescopios-gskyer-y-orion/orion-starblast-4-5-astro-reflector-resena-familia-y-planetas/) · SkyScanner 100mm · SkyQuest XT6/XT8",
-          "Base de mesa prearmada muy firme para familias y balcones sin vibración de trípodes débiles",
-          "1.25\" estándar · Excelente pareja con Shorty 2x Barlow y buscador EZ Finder II"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Guía paso a paso: Por qué las estrellas se ven como círculos grandes o donas desenfocadas en Dobsonianos de mesa Heritage y StarBlast"
+      "text": "Por qué aparece la forma de dona en Dobsonianos de mesa"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Verifica el diámetro del enfocador y las condiciones del cielo",
-          "text": "Comprueba si tu equipo usa enfocador de 1.25\" (31.7 mm) o suma 2\" (50.8 mm), deja aclimatar el tubo 15–30 minutos al aire libre y evita mirar a través de ventanas cerradas o sobre techos calientes."
+          "name": "Extiende los puntales FlexTube hasta el clic final",
+          "text": "En el **Sky-Watcher Heritage 130P** y **150P**, las dos varillas deslizantes deben quedar estiradas al máximo y con sus perillas apretadas; si quedan **1 cm** recogidas, el plano focal cae fuera del recorrido del enfocador."
         },
         {
-          "name": "Aplica el ajuste óptimo de ocular, enfoque o adaptador",
-          "text": "Sigue los criterios de esta guía paso a paso para resolver por qué las estrellas se ven como círculos grandes o donas desenfocadas en Dobsonianos de mesa Heritage y StarBlast, moviendo la rueda de enfoque con toques suaves hasta lograr estrellas puntuales como alfileres antes de juzgar la nitidez."
+          "name": "Gira el enfocador helicoidal o de cremallera hacia el punto mínimo",
+          "text": "A medida que giras en el sentido correcto, la dona debe ir achicándose paso a paso hasta convertirse en un punto brillante sin agujero central. Si crece de tamaño, gira en dirección opuesta."
         },
         {
-          "name": "Evalúa si necesitas sumar un accesorio compatible",
-          "text": "Si notas reflejo molesto en la Luna usa un filtro lunar 1.25\"; si el campo se queda corto mejora el ocular de serie con un Plössl/Zoom; y para fotos lunares estables fija el teléfono con un adaptador de 3 ejes."
+          "name": "Asegúrate de no haber colocado un tubo de extensión innecesario",
+          "text": "Los Dobsonianos de mesa enfocan directo con oculares de **1.25 pulgadas**; añadir adaptadores extra aleja el ocular del foco."
+        },
+        {
+          "name": "Comprueba la colimación rápida de los espejos",
+          "text": "Si al achicar la dona notas que el agujero negro central está muy pegado a un borde en lugar de centrado, el espejo secundario o primario requiere un ajuste suave."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que frustran a principiantes (y cómo evitarlos)"
+      "text": "Diferencias clave entre Heritage FlexTube y Orion StarBlast"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Forzar aumentos imposibles desde la primera noche:** usar un ocular de 4 mm combinado con Barlow 3x oscurece y emborrona Saturno hasta volverlo imposible de seguir. Consulta nuestra guía de **[apertura real vs aumentos](/apertura-aumentos-y-tipos-de-telescopios/apertura-real-vs-aumento-falso-675x-como-calcular-aumentos/)**.",
-        "**Comprar accesorios sin revisar compatibilidad física:** revisa nuestra guía de **[compatibilidad de oculares, Barlow, buscadores, adaptadores y estuches](/compatibilidad-de-oculares-barlow-y-accesorios/guia-compatibilidad-oculares-1-25-y-2-pulgadas-barlow-y-adaptadores/)** antes de pedir.",
-        "**Descuidar la seguridad solar:** recuerda jamás mirar al Sol sin filtro frontal certificado ISO 12312-2."
-      ]
+      "type": "table",
+      "headers": [
+        "Modelo de sobremesa",
+        "Tipo de tubo y enfocador",
+        "Causa específica de la \"dona\"",
+        "Ajuste recomendado"
+      ],
+      "rows": [
+        [
+          "**Sky-Watcher Heritage 130P FlexTube**",
+          "Tubo colapsable con enfocador helicoidal de rosca",
+          "Varillas sin extender al tope o rosca helicoidal sin recorrido suficiente",
+          "Estirar las 2 varillas hasta el bloqueo y girar la rosca suavemente"
+        ],
+        [
+          "**Sky-Watcher Heritage 150P FlexTube**",
+          "Apertura de **150 mm** colapsable de sobremesa",
+          "Entrada de luz parásita lateral o varillas mal apretadas",
+          "Añadir una cubierta ligera en la zona abierta y fijar ambas perillas"
+        ],
+        [
+          "**Orion StarBlast 4.5\" / 6\"**",
+          "Tubo cerrado con enfocador de cremallera y piñón",
+          "Ocular mal asentado o falta de giro completo en la rueda de enfoque",
+          "Insertar el ocular de **25 mm** al fondo y recorrer todo el foco"
+        ]
+      ],
+      "caption": "Particularidades mecánicas que provocan el efecto dona en Dobsonianos compactos de mesa"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "En el enfocador helicoidal del Heritage 130P/150P, una vuelta pequeña cambia bastante el foco. Además, si observas cerca de farolas, la luz lateral entra por la parte abierta del tubo colapsable y reduce el contraste; una simple lámina negra mate alrededor mejora mucho la nitidez.",
+      "title": "Truco de enfoque y contraste para el sistema FlexTube"
+    },
+    {
+      "type": "h2",
+      "text": "De la dona borrosa al enfoque fino sin sacudir la mesa"
+    },
+    {
+      "type": "p",
+      "text": "Cuando logres reducir la dona a un punto estelar limpio, recuerda apoyar el Dobsoniano sobre una mesa verdaderamente rígida (nunca una mesa plegable endeble) para que el encuadre no baile al tocar el enfocador. Puedes ampliar estos consejos en nuestra guía para [evitar vibraciones en tu primera noche con la Luna](/montaje-alineacion-y-primeros-pasos/como-evitar-que-el-telescopio-tiemble-al-tocar-el-enfocador-en-tu-primera-noche-con-la-luna/) y aprender a [estabilizar el equipo en noches frescas con brisa](/montaje-alineacion-y-primeros-pasos/como-evitar-que-el-telescopio-tiemble-al-tocar-el-enfocador-durante-noches-frias-con-viento-suave/). Si estás comparando el **Heritage 130P** y el **150P**, consulta su disponibilidad actual en las tarjetas de Amazon de esta página."
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar qué telescopio, ocular, lente de Barlow o adaptador de celular en Amazon resuelve exactamente tu caso? Pregúntale gratis a nuestro Asesor Astronómico IA."
+      "text": "¿Tu Dobsoniano de mesa sigue mostrando donas? Consulta al Asesor IA de miprimertelescopio.com o revisa disponibilidad actual de modelos Heritage en las tarjetas de Amazon."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué telescopios permiten aplicar mejor Por qué las estrellas se ven como círculos grandes o donas desenfocadas en Dobsonianos de mesa Heritage y StarBlast?",
-      "a": "Cualquier telescopio astronómico serio de 70 mm a 200 mm con enfocador estándar de 1.25\" (como Celestron StarSense, Sky-Watcher Heritage/Skymax, Gskyer 70/90 mm u Orion StarBlast)."
+      "q": "¿Qué es exactamente el círculo negro en el medio de la dona?",
+      "a": "Es la sombra del espejo secundario (sujeto en el centro de la boca del tubo) y de los soportes metálicos. Solo es visible cuando el telescopio está desenfocado; al llegar al foco exacto, el agujero desaparece por completo."
     },
     {
-      "q": "¿Necesito comprar accesorios costosos desde el primer día?",
-      "a": "No. Todos los kits recomendados de Celestron, Sky-Watcher, Gskyer y Orion incluyen al menos dos oculares y buscador de fábrica para estrenarlos la primera noche. Solo conviene sumar un filtro lunar, ocular Plössl/Zoom 1.25\" o adaptador NexYZ cuando ya hayas dominado la Luna y quieras dar el siguiente salto."
+      "q": "¿Ver una dona significa que mi espejo está roto o descolimado?",
+      "a": "No, ocurre por desenfoque. Sin embargo, si al desenfocar ligeramente ves el agujero negro claramente descentrado hacia un lado de la dona, eso sí indica que conviene revisar la colimación de los espejos."
     },
     {
-      "q": "¿Dónde encuentro telescopios y accesorios compatibles verificados al mejor precio?",
-      "a": "En las tarjetas integradas de esta página tienes enlaces directos actualizados a Amazon Estados Unidos (amazon.com) con selector a Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "NASA Skywatching – Amateur Telescope & Moon Observation Guides",
-      "url": "https://science.nasa.gov/skywatching/"
+      "q": "¿Puedo observar con el Heritage 130P a medio extender si tengo poco espacio?",
+      "a": "Debes extender las varillas al máximo hasta que encajen en su muesca de bloqueo. Dejarlas a mitad de camino acorta la distancia entre espejos e impide enfocar cualquier ocular estándar de 1.25 pulgadas."
     }
   ],
   "related": [
-    "/montaje-alineacion-y-primeros-pasos/",
-    "/montaje-alineacion-y-primeros-pasos/en-que-orden-poner-ocular-diagonal-y-barlow-en-telescopios-refractores-celestron-y-gskyer/",
-    "/montaje-alineacion-y-primeros-pasos/en-que-orden-poner-ocular-diagonal-y-barlow-en-dobsonianos-de-mesa-heritage-y-starblast/",
-    "/montaje-alineacion-y-primeros-pasos/en-que-orden-poner-ocular-diagonal-y-barlow-en-reflectores-newtonianos-sobre-tripode/"
+    "/montaje-alineacion-y-primeros-pasos/como-evitar-que-el-telescopio-tiemble-al-tocar-el-enfocador-en-tu-primera-noche-con-la-luna/",
+    "/montaje-alineacion-y-primeros-pasos/como-evitar-que-el-telescopio-tiemble-al-tocar-el-enfocador-desde-un-balcon-con-poco-espacio-para-moverse/",
+    "/montaje-alineacion-y-primeros-pasos/como-evitar-que-el-telescopio-tiemble-al-tocar-el-enfocador-sin-perder-tornillos-en-la-oscuridad/",
+    "/montaje-alineacion-y-primeros-pasos/como-evitar-que-el-telescopio-tiemble-al-tocar-el-enfocador-durante-noches-frias-con-viento-suave/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/por-que-las-estrellas-se-ven-como-donas-borrosas-en-dobsonianos-de-mesa-heritage-y-starblast.webp"
 }

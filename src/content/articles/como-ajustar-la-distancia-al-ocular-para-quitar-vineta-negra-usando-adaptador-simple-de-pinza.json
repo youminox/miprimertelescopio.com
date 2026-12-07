@@ -4,141 +4,110 @@
   "path": "/astrofotografia-con-celular-para-principiantes/como-ajustar-la-distancia-al-ocular-para-quitar-vineta-negra-usando-adaptador-simple-de-pinza/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como ajustar la distancia al ocular para quitar vineta negra usando adaptador simple de pinza",
   "title": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con adaptador básico de un eje",
-  "seoTitle": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con adaptador básico de un eje | MiPrimerTelescopio.com",
-  "metaDescription": "Guía práctica paso a paso sobre Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con adaptador básico de un eje. Consejos de observación, apertura real y compatibilidad en Celestron, Sky-Watcher, Gskyer y Orion.",
-  "excerpt": "Explicación detallada sobre Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con adaptador básico de un eje: tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) con adaptador básico de un eje.",
-  "quickAnswer": "Para dominar Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con adaptador básico de un eje, revisa primero la apertura real de tu telescopio (70–200 mm), comienza siempre con tu ocular de menor aumento (20–25 mm) y confirma que cualquier mejora use el estándar de 1.25\" (31.7 mm). Siguiendo esta tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) con adaptador básico de un eje lograrás vistas claras desde casa en modelos Celestron, Sky-Watcher, Gskyer y Orion.",
-  "readingMinutes": 6,
+  "seoTitle": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con adaptador básico de un eje | miprimertelescopio.com",
+  "metaDescription": "Cómo ajustar la distancia al ocular y quitar el viñeteo negro usando un adaptador simple de pinza de un eje en telescopios de iniciación.",
+  "excerpt": "Aprende a regular la profundidad Z en adaptadores básicos de pinza sin perilla micrométrica mediante separadores, copas de goma y ajuste del barrilete para quitar el viñeteo.",
+  "quickAnswer": "En un adaptador básico de pinza sin perilla Z, debes regular la profundidad desplazando la abrazadera unos 2 mm a 5 mm a lo largo del cuerpo del ocular, plegar o extender la copa de goma según el alivio ocular y retirar la funda del teléfono para apoyar el lente plano sobre la pupila de salida.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial amateur astronomy photography, Oblique desk photography with soft optical reflections and crisp glass textures: smartphone mounted cleanly over telescope eyepiece with crisp Moon photography preview and Bluetooth shutter, on a clean birch workdesk with multi-coated Plossl eyepieces, moon filter and 2x Barlow, soft diffused overcast terrace daylight with natural optical color fidelity. Photorealistic multi-coated glass lenses, anodized metal tubes, natural lighting, no text, no letters, no logos, no watermarks.",
+    "prompt": "Low-angle dramatic hero perspective with soft background bokeh on 35mm lens: realistic scene illustrating 'Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con adaptador básico de un eje' (como ajustar la distancia al ocular para quitar vineta negra usando adaptador simple de pinza) for miprimertelescopio.com, featuring equipment in terracotta copper accent with matte slate body, on a solid oak workbench in a tidy modern home space, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con adaptador básico de un eje"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender a fondo **Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con adaptador básico de un eje** marca la diferencia entre abandonar un telescopio en el clóset o disfrutar noches inolvidables mirando la Luna, Saturno y Júpiter desde casa. En **MiPrimerTelescopio.com** elaboramos esta **tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) con adaptador básico de un eje** pensada para aficionados que usan o piensan comprar equipos **Celestron, Sky-Watcher, Gskyer u Orion** en **Amazon Estados Unidos**."
+      "text": "Los kits de iniciación como el **Celestron Travel Scope 70 DX** o los modelos de **Gskyer** suelen incluir un adaptador básico de un solo eje con pinza y tornillo de bloqueo. Aunque no cuenta con cremallera micrométrica para el **eje Z**, es perfectamente posible eliminar el molesto círculo negro si sabes cómo compensar la distancia al ocular de forma mecánica. Dentro de la [astrofotografía con celular para principiantes](/astrofotografia-con-celular-para-principiantes/), sacar partido a este accesorio sencillo te ahorra frustraciones desde la primera noche."
     },
     {
       "type": "h2",
-      "text": "Claves ópticas y prácticas sobre Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con adaptador básico de un eje"
+      "text": "Por qué un adaptador de pinza simple sufre más viñeteo"
     },
     {
       "type": "p",
-      "text": "Al aplicar correctamente esta **tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) con adaptador básico de un eje**, es fundamental considerar cuatro variables juntas: la **apertura real en milímetros (`70 mm`, `80 mm`, `114 mm`, `130 mm` o `150–200 mm`)**, el **aumento útil (`distancia focal del tubo ÷ ocular`, nunca más de `2× apertura`)**, la **estabilidad de la montura en tu espacio disponible** y la **compatibilidad `1.25\"`/`2\"` de oculares, Barlow, buscadores, adaptadores de celular y estuches**."
+      "text": "En una pinza de un eje, el móvil queda apoyado directamente contra el aro plástico que abraza el ocular. Si colocas un ocular de **25 mm** o **20 mm** (cuyo alivio ocular ronda los **16–20 mm**), el lente del teléfono queda demasiado cerca del cristal y aparece un halo oscuro o sombras cambiantes. Por el contrario, al montar un ocular de **10 mm** o combinar un [ocular Zoom 8–24 mm y Barlow 2x](/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-con-ocular-zoom-8-24mm-y-barlow/), el aro de la pinza puede quedar demasiado grueso y alejar el sensor más de lo debido."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Situación detectada",
+        "Problema en el eje Z",
+        "Solución práctica sin perilla Z",
+        "Oculares habituales afectados"
+      ],
+      "rows": [
+        [
+          "Círculo luminoso rodeado de borde negro grueso",
+          "Celular demasiado lejos del cristal",
+          "Retirar la copa de goma y empujar la abrazadera más adentro del ocular",
+          "Oculares de 10 mm, 9 mm y 4 mm"
+        ],
+        [
+          "Manchas oscuras flotantes al centrar (kidney beaning)",
+          "Celular pegado en exceso al cristal",
+          "Dejar 3 a 5 mm de cuello fuera o añadir arandela de goma EVA en la pinza",
+          "Oculares de 25 mm y 20 mm"
+        ],
+        [
+          "Imagen inclinada con un borde nítido y otro borroso",
+          "Funda gruesa o módulo de cámara desigual",
+          "Quitar la funda del móvil para que apoye plano contra la mordaza",
+          "Cualquier ocular de 1.25 pulgadas"
+        ]
+      ],
+      "caption": "Trucos mecánicos para regular la profundidad Z en adaptadores básicos de un eje"
+    },
+    {
+      "type": "h2",
+      "text": "Método en cuatro pasos para clavar el eje Z con pinza simple"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Retira la funda del teléfono y limpia el cristal del ocular para evitar reflejos internos.",
+        "Coloca el aro de la pinza sobre el cuerpo del ocular sin apretarlo del todo, dejando entre 2 mm y 5 mm de separación respecto al borde superior según el alivio ocular.",
+        "Afloja el tornillo de corredera del eje principal y desliza el celular hasta que el punto blanco de luz quede en el centro exacto de la cámara principal 1x.",
+        "Ajusta el zoom digital suavemente entre 1.2x y 1.5x solo si persiste un fino borde oscuro en las esquinas, manteniendo siempre el enfoque bloqueado."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Como las pinzas básicas transmiten cualquier vibración de la mano al tocar la pantalla, conviene combinar este montaje con un disparador remoto o temporizador. Revisa nuestra guía sobre [por qué usar temporizador de 3 segundos o control Bluetooth](/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-con-android-samsung-o-xiaomi-modo-pro/) para que el tubo de tu telescopio no tiemble justo al capturar la toma lunar."
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Regla práctica de principiante antes de observar",
-      "text": "Empieza siempre apuntando con el ocular de número más alto (25 mm o 20 mm), ya que ofrece la vista más amplia, luminosa y fácil de enfocar. Solo cuando el astro esté centrado en el medio cambia al ocular de 10 mm o añade la Barlow 2x."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica en Celestron, Sky-Watcher, Gskyer y Orion"
-    },
-    {
-      "type": "table",
-      "caption": "Compatibilidad y referencia práctica aplicada a Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con adaptador básico de un eje",
-      "headers": [
-        "Marca y Serie Principal",
-        "Modelos Referentes en Amazon EE. UU.",
-        "Qué Se Observa y Montaje",
-        "Estándar y Mejora Compatible"
-      ],
-      "rows": [
-        [
-          "**Celestron**",
-          "[StarSense LT 80AZ](/telescopios-celestron/celestron-starsense-explorer-lt-80az-resena-que-se-ve-y-accesorios/) · AstroMaster 90AZ · NexStar 4SE/6SE",
-          "Cráteres lunares, Saturno y Júpiter con guiado por app o GoTo; armado rápido sin colimar en refractores",
-          "1.25\" universal · Zoom 8–24 mm, X-Cel LX, Barlow Omni 2x y NexYZ"
-        ],
-        [
-          "**Sky-Watcher**",
-          "[Heritage 130P](/telescopios-sky-watcher/sky-watcher-heritage-130p-dobsoniano-mesa-resena-y-compatibilidad/) / 150P · Virtuoso GTi · Classic 200P · Skymax 127",
-          "Máxima apertura para departamento (mesa plegable en 1 min) y detalles planetarios/nebulosas",
-          "1.25\" (y 2\" en Classic 200P) · Ocular 6mm 66°, colimador Cheshire y escudo anti-luz"
-        ],
-        [
-          "**Gskyer**",
-          "[Gskyer AZ70400 (70mm)](/telescopios-gskyer-y-orion/gskyer-az70400-telescopio-70mm-resena-honesta-y-mejoras/) · AZ80400 · AZ90600",
-          "Kits económicos con mochila ideales para Luna y primeras vistas planetarias de regalo",
-          "1.25\" estándar · Conviene mejorar el ocular básico con Plössl 9mm/15mm y filtro lunar"
-        ],
-        [
-          "**Orion**",
-          "[StarBlast 4.5 (114mm)](/telescopios-gskyer-y-orion/orion-starblast-4-5-astro-reflector-resena-familia-y-planetas/) · SkyScanner 100mm · SkyQuest XT6/XT8",
-          "Base de mesa prearmada muy firme para familias y balcones sin vibración de trípodes débiles",
-          "1.25\" estándar · Excelente pareja con Shorty 2x Barlow y buscador EZ Finder II"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Guía paso a paso: Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con adaptador básico de un eje"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Verifica el diámetro del enfocador y las condiciones del cielo",
-          "text": "Comprueba si tu equipo usa enfocador de 1.25\" (31.7 mm) o suma 2\" (50.8 mm), deja aclimatar el tubo 15–30 minutos al aire libre y evita mirar a través de ventanas cerradas o sobre techos calientes."
-        },
-        {
-          "name": "Aplica el ajuste óptimo de ocular, enfoque o adaptador",
-          "text": "Sigue los criterios de esta tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) con adaptador básico de un eje, moviendo la rueda de enfoque con toques suaves hasta lograr estrellas puntuales como alfileres antes de juzgar la nitidez."
-        },
-        {
-          "name": "Evalúa si necesitas sumar un accesorio compatible",
-          "text": "Si notas reflejo molesto en la Luna usa un filtro lunar 1.25\"; si el campo se queda corto mejora el ocular de serie con un Plössl/Zoom; y para fotos lunares estables fija el teléfono con un adaptador de 3 ejes."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que frustran a principiantes (y cómo evitarlos)"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Forzar aumentos imposibles desde la primera noche:** usar un ocular de 4 mm combinado con Barlow 3x oscurece y emborrona Saturno hasta volverlo imposible de seguir. Consulta nuestra guía de **[apertura real vs aumentos](/apertura-aumentos-y-tipos-de-telescopios/apertura-real-vs-aumento-falso-675x-como-calcular-aumentos/)**.",
-        "**Comprar accesorios sin revisar compatibilidad física:** revisa nuestra guía de **[compatibilidad de oculares, Barlow, buscadores, adaptadores y estuches](/compatibilidad-de-oculares-barlow-y-accesorios/guia-compatibilidad-oculares-1-25-y-2-pulgadas-barlow-y-adaptadores/)** antes de pedir.",
-        "**Descuidar la seguridad solar:** recuerda jamás mirar al Sol sin filtro frontal certificado ISO 12312-2."
-      ]
+      "text": "Recorta una pequeña tira de goma EVA de 3 mm de espesor con un agujero para el lente y pégala en la cara interna de la pinza. Funciona como un separador Z casero ideal cuando alternas entre oculares largos de 25 mm y oculares planetarios más cortos.",
+      "title": "Separador casero de goma EVA para el eje Z"
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar qué telescopio, ocular, lente de Barlow o adaptador de celular en Amazon resuelve exactamente tu caso? Pregúntale gratis a nuestro Asesor Astronómico IA."
+      "text": "Si quieres dar el salto a un soporte micrométrico o comprobar qué kits incluyen adaptador de celular, consulta las tarjetas de Amazon integradas o pregunta a nuestro Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué telescopios permiten aplicar mejor Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con adaptador básico de un eje?",
-      "a": "Cualquier telescopio astronómico serio de 70 mm a 200 mm con enfocador estándar de 1.25\" (como Celestron StarSense, Sky-Watcher Heritage/Skymax, Gskyer 70/90 mm u Orion StarBlast)."
+      "q": "¿Un adaptador simple de pinza sirve para teléfonos grandes?",
+      "a": "Sí, siempre que no superen el ancho máximo de apertura del resorte de la pinza (normalmente unos 85 mm) y que retires fundas voluminosas para evitar que el teléfono quede inclinado respecto al ocular."
     },
     {
-      "q": "¿Necesito comprar accesorios costosos desde el primer día?",
-      "a": "No. Todos los kits recomendados de Celestron, Sky-Watcher, Gskyer y Orion incluyen al menos dos oculares y buscador de fábrica para estrenarlos la primera noche. Solo conviene sumar un filtro lunar, ocular Plössl/Zoom 1.25\" o adaptador NexYZ cuando ya hayas dominado la Luna y quieras dar el siguiente salto."
+      "q": "¿Conviene cambiar el adaptador de pinza por uno de 3 ejes?",
+      "a": "El adaptador básico sirve muy bien para fotografías puntuales de la Luna con oculares de 20–25 mm. Si buscas grabar planetas con oculares de 10 mm o Zoom 8–24 mm sin perder diez minutos alineando, un soporte de 3 ejes ofrece mucha más precisión."
     },
     {
-      "q": "¿Dónde encuentro telescopios y accesorios compatibles verificados al mejor precio?",
-      "a": "En las tarjetas integradas de esta página tienes enlaces directos actualizados a Amazon Estados Unidos (amazon.com) con selector a Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "NASA Skywatching – Amateur Telescope & Moon Observation Guides",
-      "url": "https://science.nasa.gov/skywatching/"
+      "q": "¿Cómo evito que la pinza gire sobre el ocular por el peso del móvil?",
+      "a": "Asegúrate de apretar el tornillo de sujeción sobre la parte metálica o rígida del cuerpo del ocular, nunca sobre la goma blanda de la copa retráctil, para que no resbale con el peso."
     }
   ],
   "related": [
-    "/astrofotografia-con-celular-para-principiantes/",
-    "/astrofotografia-con-celular-para-principiantes/como-evitar-que-el-celular-cambie-de-lente-solo-en-iphone-usando-adaptador-simple-de-pinza/",
-    "/astrofotografia-con-celular-para-principiantes/como-evitar-que-el-celular-cambie-de-lente-solo-en-iphone-en-telescopios-refractores-70mm-y-80mm/",
-    "/astrofotografia-con-celular-para-principiantes/como-evitar-que-el-celular-cambie-de-lente-solo-en-iphone-en-dobsonianos-heritage-130p-y-150p/"
+    "/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-en-dobsonianos-heritage-130p-y-150p/",
+    "/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-con-ocular-zoom-8-24mm-y-barlow/",
+    "/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-durante-cuarto-creciente-y-eclipse-lunar/",
+    "/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-con-android-samsung-o-xiaomi-modo-pro/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-ajustar-la-distancia-al-ocular-para-quitar-vineta-negra-usando-adaptador-simple-de-pinza.webp"
 }

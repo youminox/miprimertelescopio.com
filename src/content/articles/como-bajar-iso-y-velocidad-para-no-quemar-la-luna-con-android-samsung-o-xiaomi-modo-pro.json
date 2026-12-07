@@ -4,141 +4,117 @@
   "path": "/astrofotografia-con-celular-para-principiantes/como-bajar-iso-y-velocidad-para-no-quemar-la-luna-con-android-samsung-o-xiaomi-modo-pro/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como bajar iso y velocidad para no quemar la luna con android samsung o xiaomi modo pro",
   "title": "Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición con Android (usando modo Pro / RAW)",
-  "seoTitle": "Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición con Android (usando modo Pro / RAW) | MiPrimerTelescopio.com",
-  "metaDescription": "Guía práctica paso a paso sobre Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición con Android (usando modo Pro / RAW). Consejos de observación, apertura real y compatibilidad en Celestron, Sky-Watcher, Gskyer y Orion.",
-  "excerpt": "Explicación detallada sobre Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición con Android (usando modo Pro / RAW): tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición con Android (usando modo Pro / RAW).",
-  "quickAnswer": "Para dominar Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición con Android (usando modo Pro / RAW), revisa primero la apertura real de tu telescopio (70–200 mm), comienza siempre con tu ocular de menor aumento (20–25 mm) y confirma que cualquier mejora use el estándar de 1.25\" (31.7 mm). Siguiendo esta tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición con Android (usando modo Pro / RAW) lograrás vistas claras desde casa en modelos Celestron, Sky-Watcher, Gskyer y Orion.",
+  "seoTitle": "Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición con Android (usando modo Pro / RAW) | miprimertelescopio.com",
+  "metaDescription": "Cómo bajar ISO y velocidad manual en Android (Samsung o Xiaomi) con Modo Pro y RAW para fotografiar cráteres lunares sin quemar la imagen.",
+  "excerpt": "Domina el Modo Pro y el formato RAW en Samsung, Xiaomi y otros Android: fija el lente W (1x), baja el ISO a 50–100 y ajusta la obturación para capturar cráteres lunares definidos.",
+  "quickAnswer": "Para fotografiar la Luna sin quemarla en Android (Samsung o Xiaomi), abre el Modo Pro, selecciona la lente W (1x) y desactiva el optimizador de escenas. Ajusta el ISO manualmente entre 50 y 100, sube la velocidad de obturación entre 1/125 s y 1/1000 s según la fase, fija el enfoque manual (MF) cerca del infinito y dispara en RAW con temporizador de 3 segundos.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial amateur astronomy photography, Three-quarter editorial studio angle from slightly above on an observation bench (50mm lens): smartphone mounted cleanly over telescope eyepiece with crisp Moon photography preview and Bluetooth shutter, inside a compact sunlit apartment corner demonstrating small storage footprint, soft diffused overcast terrace daylight with natural optical color fidelity. Photorealistic multi-coated glass lenses, anodized metal tubes, natural lighting, no text, no letters, no logos, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición con Android (usando modo Pro / RAW)' (como bajar iso y velocidad para no quemar la luna con android samsung o xiaomi modo pro) for miprimertelescopio.com, featuring equipment in matte charcoal black with brushed aluminum accents, inside a bright contemporary apartment with minimalist decor, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición con Android (usando modo Pro / RAW)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender a fondo **Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición con Android (usando modo Pro / RAW)** marca la diferencia entre abandonar un telescopio en el clóset o disfrutar noches inolvidables mirando la Luna, Saturno y Júpiter desde casa. En **MiPrimerTelescopio.com** elaboramos esta **tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición con Android (usando modo Pro / RAW)** pensada para aficionados que usan o piensan comprar equipos **Celestron, Sky-Watcher, Gskyer u Orion** en **Amazon Estados Unidos**."
+      "text": "En teléfonos **Samsung Galaxy**, **Xiaomi** o **Redmi**, el modo automático suele interpretar una foto lunar por el ocular como una escena nocturna oscura y dispara el ISO por encima de **800** con obturaciones lentas. El resultado es un círculo blanco completamente quemado y sin relieve. Por suerte, Android integra de fábrica el **Modo Pro** con control real de ISO, velocidad y captura **RAW (DNG)**; solo necesitas combinarlo con la técnica de disparo correcta que detallamos en el [hub de astrofotografía con celular para principiantes](/astrofotografia-con-celular-para-principiantes/)."
     },
     {
       "type": "h2",
-      "text": "Claves ópticas y prácticas sobre Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición con Android (usando modo Pro / RAW)"
+      "text": "Por qué el Modo Pro y el formato RAW transforman la nitidez lunar en Android"
     },
     {
       "type": "p",
-      "text": "Al aplicar correctamente esta **tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición con Android (usando modo Pro / RAW)**, es fundamental considerar cuatro variables juntas: la **apertura real en milímetros (`70 mm`, `80 mm`, `114 mm`, `130 mm` o `150–200 mm`)**, el **aumento útil (`distancia focal del tubo ÷ ocular`, nunca más de `2× apertura`)**, la **estabilidad de la montura en tu espacio disponible** y la **compatibilidad `1.25\"`/`2\"` de oculares, Barlow, buscadores, adaptadores de celular y estuches**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla práctica de principiante antes de observar",
-      "text": "Empieza siempre apuntando con el ocular de número más alto (25 mm o 20 mm), ya que ofrece la vista más amplia, luminosa y fácil de enfocar. Solo cuando el astro esté centrado en el medio cambia al ocular de 10 mm o añade la Barlow 2x."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica en Celestron, Sky-Watcher, Gskyer y Orion"
+      "text": "Mientras el modo automático aplica reducción de ruido agresiva y realce de bordes artificial que empasta los cráteres pequeños, el **Modo Pro** te deja fijar la lente **W (1x)** manualmente y reducir la sensibilidad al mínimo real del sensor. Al activar la captura en **RAW (DNG)**, conservas toda la información tonal de las zonas brillantes y del terminador sin compresión **JPEG**, permitiendo recuperar detalles finos en segundos. Si todavía estás ajustando la sujeción sobre tubos de iniciación, repasa los [errores al apretar el adaptador en refractores de 70 mm y 80 mm](/astrofotografia-con-celular-para-principiantes/errores-tipicos-al-colocar-adaptador-celular-sobre-ocular-en-telescopios-refractores-70mm-y-80mm/)."
     },
     {
       "type": "table",
-      "caption": "Compatibilidad y referencia práctica aplicada a Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición con Android (usando modo Pro / RAW)",
       "headers": [
-        "Marca y Serie Principal",
-        "Modelos Referentes en Amazon EE. UU.",
-        "Qué Se Observa y Montaje",
-        "Estándar y Mejora Compatible"
+        "Parámetro en Modo Pro",
+        "Cuarto creciente / menguante",
+        "Luna gibosa / casi llena",
+        "Propósito técnico"
       ],
       "rows": [
         [
-          "**Celestron**",
-          "[StarSense LT 80AZ](/telescopios-celestron/celestron-starsense-explorer-lt-80az-resena-que-se-ve-y-accesorios/) · AstroMaster 90AZ · NexStar 4SE/6SE",
-          "Cráteres lunares, Saturno y Júpiter con guiado por app o GoTo; armado rápido sin colimar en refractores",
-          "1.25\" universal · Zoom 8–24 mm, X-Cel LX, Barlow Omni 2x y NexYZ"
+          "Lente seleccionada",
+          "**W (1x)** gran angular principal",
+          "**W (1x)** gran angular principal",
+          "Evita pérdida de luz de lentes secundarias"
         ],
         [
-          "**Sky-Watcher**",
-          "[Heritage 130P](/telescopios-sky-watcher/sky-watcher-heritage-130p-dobsoniano-mesa-resena-y-compatibilidad/) / 150P · Virtuoso GTi · Classic 200P · Skymax 127",
-          "Máxima apertura para departamento (mesa plegable en 1 min) y detalles planetarios/nebulosas",
-          "1.25\" (y 2\" en Classic 200P) · Ocular 6mm 66°, colimador Cheshire y escudo anti-luz"
+          "ISO manual",
+          "**50** a **100**",
+          "**50** (mínimo nativo)",
+          "Elimina grano y evita saturar el sensor"
         ],
         [
-          "**Gskyer**",
-          "[Gskyer AZ70400 (70mm)](/telescopios-gskyer-y-orion/gskyer-az70400-telescopio-70mm-resena-honesta-y-mejoras/) · AZ80400 · AZ90600",
-          "Kits económicos con mochila ideales para Luna y primeras vistas planetarias de regalo",
-          "1.25\" estándar · Conviene mejorar el ocular básico con Plössl 9mm/15mm y filtro lunar"
+          "Velocidad (S)",
+          "**1/125 s** a **1/250 s**",
+          "**1/500 s** a **1/1000 s**",
+          "Congela la turbulencia atmosférica y no quema"
         ],
         [
-          "**Orion**",
-          "[StarBlast 4.5 (114mm)](/telescopios-gskyer-y-orion/orion-starblast-4-5-astro-reflector-resena-familia-y-planetas/) · SkyScanner 100mm · SkyQuest XT6/XT8",
-          "Base de mesa prearmada muy firme para familias y balcones sin vibración de trípodes débiles",
-          "1.25\" estándar · Excelente pareja con Shorty 2x Barlow y buscador EZ Finder II"
+          "Enfoque (MF)",
+          "Manual al **infinito** (o pico de enfoque)",
+          "Manual al **infinito** (o pico de enfoque)",
+          "Impide que el autofocus busque en la oscuridad"
         ]
-      ]
+      ],
+      "caption": "Valores base en Modo Pro de Samsung y Xiaomi para fotografiar cráteres lunares"
     },
     {
       "type": "h2",
-      "text": "Guía paso a paso: Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición con Android (usando modo Pro / RAW)"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Verifica el diámetro del enfocador y las condiciones del cielo",
-          "text": "Comprueba si tu equipo usa enfocador de 1.25\" (31.7 mm) o suma 2\" (50.8 mm), deja aclimatar el tubo 15–30 minutos al aire libre y evita mirar a través de ventanas cerradas o sobre techos calientes."
-        },
-        {
-          "name": "Aplica el ajuste óptimo de ocular, enfoque o adaptador",
-          "text": "Sigue los criterios de esta tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición con Android (usando modo Pro / RAW), moviendo la rueda de enfoque con toques suaves hasta lograr estrellas puntuales como alfileres antes de juzgar la nitidez."
-        },
-        {
-          "name": "Evalúa si necesitas sumar un accesorio compatible",
-          "text": "Si notas reflejo molesto en la Luna usa un filtro lunar 1.25\"; si el campo se queda corto mejora el ocular de serie con un Plössl/Zoom; y para fotos lunares estables fija el teléfono con un adaptador de 3 ejes."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que frustran a principiantes (y cómo evitarlos)"
+      "text": "Configuración paso a paso en Samsung Galaxy y Xiaomi antes de disparar"
     },
     {
       "type": "ul",
       "items": [
-        "**Forzar aumentos imposibles desde la primera noche:** usar un ocular de 4 mm combinado con Barlow 3x oscurece y emborrona Saturno hasta volverlo imposible de seguir. Consulta nuestra guía de **[apertura real vs aumentos](/apertura-aumentos-y-tipos-de-telescopios/apertura-real-vs-aumento-falso-675x-como-calcular-aumentos/)**.",
-        "**Comprar accesorios sin revisar compatibilidad física:** revisa nuestra guía de **[compatibilidad de oculares, Barlow, buscadores, adaptadores y estuches](/compatibilidad-de-oculares-barlow-y-accesorios/guia-compatibilidad-oculares-1-25-y-2-pulgadas-barlow-y-adaptadores/)** antes de pedir.",
-        "**Descuidar la seguridad solar:** recuerda jamás mirar al Sol sin filtro frontal certificado ISO 12312-2."
+        "**Entra a Más > Pro** en la app de cámara nativa y selecciona explícitamente el objetivo **W (Wide / 1x)** para bloquear cualquier cambio automático de lente.",
+        "**Desactiva el Optimizador de escenas o IA** en los ajustes superiores para que el teléfono no intente superponer texturas artificiales ni levantar sombras.",
+        "**Baja el ISO a 50 o 100** y ajusta la velocidad (**S**) comenzando en **1/250 s** hasta que los cráteres del borde brillante muestren relieve claro en la vista previa.",
+        "**Activa Focus Peaking (resaltado de enfoque) si está disponible**: ajusta el enfoque manual (**MF**) cerca del infinito y afina el último punto de nitidez girando la rueda del enfocador del telescopio.",
+        "**Activa formato RAW y temporizador de 3 segundos**: toca el botón de disparo y retira la mano para que la vibración del toque desaparezca antes de abrir el obturador."
       ]
     },
     {
+      "type": "h2",
+      "text": "Cuidado con el enfoque fino: hazlo en el telescopio, no en el celular"
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "Una vez que fijas el enfoque manual (**MF**) del Android en infinito o en el punto de máxima nitidez sobre la pantalla, no vuelvas a mover el deslizador táctil del móvil para corregir pequeños desenfoques al cambiar de ocular. Utiliza siempre la rueda del enfocador del telescopio para afinar la imagen, manteniendo el teléfono inmóvil. Complementa esta rutina con nuestra guía dedicada a [sacar fotos a la Luna sin que salga quemada ni borrosa](/astrofotografia-con-celular-para-principiantes/como-sacar-fotos-a-la-luna-con-celular-y-adaptador-sin-quemarla/).",
+      "title": "Aprovecha el archivo DNG sin compresión"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar qué telescopio, ocular, lente de Barlow o adaptador de celular en Amazon resuelve exactamente tu caso? Pregúntale gratis a nuestro Asesor Astronómico IA."
+      "text": "Consulta los adaptadores compatibles con módulos Android grandes y accesorios ópticos en las tarjetas de Amazon integradas, o pide al Asesor IA recomendaciones según tu marca de celular y telescopio."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué telescopios permiten aplicar mejor Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición con Android (usando modo Pro / RAW)?",
-      "a": "Cualquier telescopio astronómico serio de 70 mm a 200 mm con enfocador estándar de 1.25\" (como Celestron StarSense, Sky-Watcher Heritage/Skymax, Gskyer 70/90 mm u Orion StarBlast)."
+      "q": "¿Vale la pena activar el formato RAW en el Modo Pro para fotografiar la Luna?",
+      "a": "Porque el archivo RAW (DNG) guarda toda la información de luz captada por el sensor sin aplicar la compresión ni el suavizado agresivo del JPEG automático, permitiendo rescatar detalles en cráteres brillantes."
     },
     {
-      "q": "¿Necesito comprar accesorios costosos desde el primer día?",
-      "a": "No. Todos los kits recomendados de Celestron, Sky-Watcher, Gskyer y Orion incluyen al menos dos oculares y buscador de fábrica para estrenarlos la primera noche. Solo conviene sumar un filtro lunar, ocular Plössl/Zoom 1.25\" o adaptador NexYZ cuando ya hayas dominado la Luna y quieras dar el siguiente salto."
+      "q": "¿Por qué debo desactivar el optimizador de escenas o la IA en Android?",
+      "a": "Para que la app de Samsung o Xiaomi no reconozca la Luna y aplique procesamiento artificial ni intente compensar sombras subiendo el brillo general de la toma."
     },
     {
-      "q": "¿Dónde encuentro telescopios y accesorios compatibles verificados al mejor precio?",
-      "a": "En las tarjetas integradas de esta página tienes enlaces directos actualizados a Amazon Estados Unidos (amazon.com) con selector a Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "NASA Skywatching – Amateur Telescope & Moon Observation Guides",
-      "url": "https://science.nasa.gov/skywatching/"
+      "q": "¿El Modo Pro permite elegir qué cámara trasera usar en Android?",
+      "a": "Sí. Muchos modelos Samsung y Xiaomi incluyen el botón de cambio de lente dentro del Modo Pro, aunque los sensores secundarios suelen quedar limitados a menos opciones manuales que la cámara principal W (1x)."
     }
   ],
   "related": [
-    "/astrofotografia-con-celular-para-principiantes/",
-    "/astrofotografia-con-celular-para-principiantes/como-fotografiar-manchas-solares-seguras-con-filtro-iso-con-android-samsung-o-xiaomi-modo-pro/",
-    "/astrofotografia-con-celular-para-principiantes/como-fotografiar-manchas-solares-seguras-con-filtro-iso-usando-adaptador-de-3-ejes-nexyz/",
-    "/astrofotografia-con-celular-para-principiantes/como-fotografiar-manchas-solares-seguras-con-filtro-iso-usando-adaptador-simple-de-pinza/"
+    "/astrofotografia-con-celular-para-principiantes/errores-tipicos-al-colocar-adaptador-celular-sobre-ocular-en-telescopios-refractores-70mm-y-80mm/",
+    "/astrofotografia-con-celular-para-principiantes/errores-tipicos-al-colocar-adaptador-celular-sobre-ocular-con-ocular-de-25mm-o-20mm/",
+    "/astrofotografia-con-celular-para-principiantes/errores-tipicos-al-colocar-adaptador-celular-sobre-ocular-sin-deslizar-el-enfocador-por-el-peso/",
+    "/astrofotografia-con-celular-para-principiantes/como-sacar-fotos-a-la-luna-con-celular-y-adaptador-sin-quemarla/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-bajar-iso-y-velocidad-para-no-quemar-la-luna-con-android-samsung-o-xiaomi-modo-pro.webp"
 }

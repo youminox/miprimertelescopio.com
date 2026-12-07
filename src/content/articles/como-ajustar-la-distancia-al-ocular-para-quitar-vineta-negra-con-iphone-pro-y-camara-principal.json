@@ -4,141 +4,118 @@
   "path": "/astrofotografia-con-celular-para-principiantes/como-ajustar-la-distancia-al-ocular-para-quitar-vineta-negra-con-iphone-pro-y-camara-principal/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como ajustar la distancia al ocular para quitar vineta negra con iphone pro y camara principal",
   "title": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con iPhone (bloqueando modo macro)",
-  "seoTitle": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con iPhone (bloqueando modo macro) | MiPrimerTelescopio.com",
-  "metaDescription": "Guía práctica paso a paso sobre Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con iPhone (bloqueando modo macro). Consejos de observación, apertura real y compatibilidad en Celestron, Sky-Watcher, Gskyer y Orion.",
-  "excerpt": "Explicación detallada sobre Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con iPhone (bloqueando modo macro): tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) con iPhone (bloqueando modo macro).",
-  "quickAnswer": "Para dominar Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con iPhone (bloqueando modo macro), revisa primero la apertura real de tu telescopio (70–200 mm), comienza siempre con tu ocular de menor aumento (20–25 mm) y confirma que cualquier mejora use el estándar de 1.25\" (31.7 mm). Siguiendo esta tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) con iPhone (bloqueando modo macro) lograrás vistas claras desde casa en modelos Celestron, Sky-Watcher, Gskyer y Orion.",
+  "seoTitle": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con iPhone (bloqueando modo macro) | miprimertelescopio.com",
+  "metaDescription": "Elimina el círculo negro al fotografiar por telescopio con iPhone Pro: bloquea el modo macro y calibra la distancia Z del adaptador paso a paso.",
+  "excerpt": "Aprende a bloquear el modo macro del iPhone Pro y calibrar la profundidad Z de tu adaptador de telescopio para eliminar el círculo negro y llenar el encuadre con la Luna o planetas.",
+  "quickAnswer": "Para quitar el viñeteo en un iPhone Pro debes activar el Control de macro en Ajustes > Cámara, tocar el icono de la flor amarilla para forzar la cámara principal de 1x y ajustar la profundidad Z del adaptador entre 6 mm y 18 mm según el alivio ocular de tu ocular, hasta que el disco luminoso llene el sensor sin bordes oscuros.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial amateur astronomy photography, Side-profile silhouette and detail shot highlighting anodized optical tube, coated lens and mount: smartphone mounted cleanly over telescope eyepiece with crisp Moon photography preview and Bluetooth shutter, beside a padded black carrying case, lens blower and 1.25-inch aluminum eyepiece box, warm sunset golden-hour light streaming onto an apartment terrace. Photorealistic multi-coated glass lenses, anodized metal tubes, natural lighting, no text, no letters, no logos, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con iPhone (bloqueando modo macro)' (como ajustar la distancia al ocular para quitar vineta negra con iphone pro y camara principal) for miprimertelescopio.com, featuring equipment in olive sage green with anodized silver accents, on a solid oak workbench in a tidy modern home space, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con iPhone (bloqueando modo macro)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender a fondo **Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con iPhone (bloqueando modo macro)** marca la diferencia entre abandonar un telescopio en el clóset o disfrutar noches inolvidables mirando la Luna, Saturno y Júpiter desde casa. En **MiPrimerTelescopio.com** elaboramos esta **tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) con iPhone (bloqueando modo macro)** pensada para aficionados que usan o piensan comprar equipos **Celestron, Sky-Watcher, Gskyer u Orion** en **Amazon Estados Unidos**."
+      "text": "Al acoplar un iPhone Pro al ocular de tu telescopio, es muy común que la pantalla muestre un círculo diminuto rodeado de oscuridad o que la imagen parpadee de golpe. El culpable casi siempre es una combinación de dos factores: una mala calibración en el **eje Z** (la distancia entre el cristal del ocular y el lente) y el cambio automático al **modo macro** mediante la cámara ultra gran angular. Si buscas dominar la [astrofotografía con celular para principiantes](/astrofotografia-con-celular-para-principiantes/), bloquear la lente principal de **1x** es el primer paso obligatorio antes de tocar cualquier tornillo del adaptador."
     },
     {
       "type": "h2",
-      "text": "Claves ópticas y prácticas sobre Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con iPhone (bloqueando modo macro)"
+      "text": "Por qué el iPhone Pro cambia de lente al acercarse al ocular"
     },
     {
       "type": "p",
-      "text": "Al aplicar correctamente esta **tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) con iPhone (bloqueando modo macro)**, es fundamental considerar cuatro variables juntas: la **apertura real en milímetros (`70 mm`, `80 mm`, `114 mm`, `130 mm` o `150–200 mm`)**, el **aumento útil (`distancia focal del tubo ÷ ocular`, nunca más de `2× apertura`)**, la **estabilidad de la montura en tu espacio disponible** y la **compatibilidad `1.25\"`/`2\"` de oculares, Barlow, buscadores, adaptadores de celular y estuches**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla práctica de principiante antes de observar",
-      "text": "Empieza siempre apuntando con el ocular de número más alto (25 mm o 20 mm), ya que ofrece la vista más amplia, luminosa y fácil de enfocar. Solo cuando el astro esté centrado en el medio cambia al ocular de 10 mm o añade la Barlow 2x."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica en Celestron, Sky-Watcher, Gskyer y Orion"
+      "text": "A partir del iPhone 13 Pro, Apple incorporó un sistema de enfoque cercano que activa la lente **ultra gran angular (0.5x)** en cuanto detecta un objeto a menos de **15 cm**. Cuando acercas el teléfono a un ocular de **25 mm** o **10 mm**, el sensor LiDAR lee el borde metálico del barrilete y asume que quieres fotografiar el ocular mismo, no la Luna o Júpiter proyectados a través de él. Ese salto de cámara desalinea al instante la pupila de salida y genera un viñeteo severo o una pantalla completamente negra, incluso si antes habías centrado el soporte con un [adaptador de 3 ejes tipo NexYZ](/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-usando-adaptador-de-3-ejes-nexyz/)."
     },
     {
       "type": "table",
-      "caption": "Compatibilidad y referencia práctica aplicada a Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con iPhone (bloqueando modo macro)",
       "headers": [
-        "Marca y Serie Principal",
-        "Modelos Referentes en Amazon EE. UU.",
-        "Qué Se Observa y Montaje",
-        "Estándar y Mejora Compatible"
+        "Tipo de ocular",
+        "Alivio ocular típico",
+        "Separación Z óptima en iPhone Pro",
+        "Posición de la copa de goma"
       ],
       "rows": [
         [
-          "**Celestron**",
-          "[StarSense LT 80AZ](/telescopios-celestron/celestron-starsense-explorer-lt-80az-resena-que-se-ve-y-accesorios/) · AstroMaster 90AZ · NexStar 4SE/6SE",
-          "Cráteres lunares, Saturno y Júpiter con guiado por app o GoTo; armado rápido sin colimar en refractores",
-          "1.25\" universal · Zoom 8–24 mm, X-Cel LX, Barlow Omni 2x y NexYZ"
+          "Plössl o Kellner 25 mm",
+          "16 a 20 mm",
+          "14 a 18 mm desde el cristal",
+          "Desplegada o a medio recorrido"
         ],
         [
-          "**Sky-Watcher**",
-          "[Heritage 130P](/telescopios-sky-watcher/sky-watcher-heritage-130p-dobsoniano-mesa-resena-y-compatibilidad/) / 150P · Virtuoso GTi · Classic 200P · Skymax 127",
-          "Máxima apertura para departamento (mesa plegable en 1 min) y detalles planetarios/nebulosas",
-          "1.25\" (y 2\" en Classic 200P) · Ocular 6mm 66°, colimador Cheshire y escudo anti-luz"
+          "Plössl 10 mm estándar",
+          "7 a 10 mm",
+          "6 a 9 mm desde el cristal",
+          "Plegada hacia abajo"
         ],
         [
-          "**Gskyer**",
-          "[Gskyer AZ70400 (70mm)](/telescopios-gskyer-y-orion/gskyer-az70400-telescopio-70mm-resena-honesta-y-mejoras/) · AZ80400 · AZ90600",
-          "Kits económicos con mochila ideales para Luna y primeras vistas planetarias de regalo",
-          "1.25\" estándar · Conviene mejorar el ocular básico con Plössl 9mm/15mm y filtro lunar"
-        ],
-        [
-          "**Orion**",
-          "[StarBlast 4.5 (114mm)](/telescopios-gskyer-y-orion/orion-starblast-4-5-astro-reflector-resena-familia-y-planetas/) · SkyScanner 100mm · SkyQuest XT6/XT8",
-          "Base de mesa prearmada muy firme para familias y balcones sin vibración de trípodes débiles",
-          "1.25\" estándar · Excelente pareja con Shorty 2x Barlow y buscador EZ Finder II"
+          "Ocular Zoom 8–24 mm",
+          "15 a 18 mm",
+          "12 a 16 mm según focal",
+          "Girada a media altura"
         ]
-      ]
+      ],
+      "caption": "Distancia Z recomendada en iPhone Pro según el ocular utilizado"
     },
     {
       "type": "h2",
-      "text": "Guía paso a paso: Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con iPhone (bloqueando modo macro)"
+      "text": "Pasos para fijar la cámara principal y calibrar el eje Z"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Verifica el diámetro del enfocador y las condiciones del cielo",
-          "text": "Comprueba si tu equipo usa enfocador de 1.25\" (31.7 mm) o suma 2\" (50.8 mm), deja aclimatar el tubo 15–30 minutos al aire libre y evita mirar a través de ventanas cerradas o sobre techos calientes."
+          "name": "Activa el Control de Macro en iOS",
+          "text": "Ve a Ajustes > Cámara y habilita la opción Control de macro. Al abrir la app Cámara y acercar el móvil al ocular, aparecerá el icono de una flor amarilla en la esquina inferior izquierda; tócalo para desactivar el macro y forzar la cámara principal 1x."
         },
         {
-          "name": "Aplica el ajuste óptimo de ocular, enfoque o adaptador",
-          "text": "Sigue los criterios de esta tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) con iPhone (bloqueando modo macro), moviendo la rueda de enfoque con toques suaves hasta lograr estrellas puntuales como alfileres antes de juzgar la nitidez."
+          "name": "Bloquea enfoque y exposición (AE/AF)",
+          "text": "Apunta el telescopio hacia un objeto brillante como la Luna o una farola lejana de día. Mantén pulsada la pantalla dos segundos hasta ver el recuadro amarillo Bloqueo AE/AF y desliza el sol de exposición hacia abajo para evitar que el blanco queme los cráteres."
         },
         {
-          "name": "Evalúa si necesitas sumar un accesorio compatible",
-          "text": "Si notas reflejo molesto en la Luna usa un filtro lunar 1.25\"; si el campo se queda corto mejora el ocular de serie con un Plössl/Zoom; y para fotos lunares estables fija el teléfono con un adaptador de 3 ejes."
+          "name": "Ajusta la profundidad Z milímetro a milímetro",
+          "text": "Con los ejes X e Y ya centrados, gira la perilla Z alejando o acercando el iPhone Pro hasta que el disco luminoso se expanda al máximo sin bordes difusos ni sombras en media luna."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que frustran a principiantes (y cómo evitarlos)"
+      "type": "p",
+      "text": "Si estás usando un [ocular Zoom 8–24 mm con Barlow 2x](/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-con-ocular-zoom-8-24mm-y-barlow/), recuerda que la lente principal del iPhone Pro tiene una apertura f/1.78 más ancha que el módulo ultra gran angular. Si notas que el círculo de luz se deforma en una esquina al mover el zoom digital de 1x a 1.5x, significa que el teléfono está ligeramente inclinado respecto al plano del ocular y debes corregir la mordaza antes de apretar la sujeción."
     },
     {
-      "type": "ul",
-      "items": [
-        "**Forzar aumentos imposibles desde la primera noche:** usar un ocular de 4 mm combinado con Barlow 3x oscurece y emborrona Saturno hasta volverlo imposible de seguir. Consulta nuestra guía de **[apertura real vs aumentos](/apertura-aumentos-y-tipos-de-telescopios/apertura-real-vs-aumento-falso-675x-como-calcular-aumentos/)**.",
-        "**Comprar accesorios sin revisar compatibilidad física:** revisa nuestra guía de **[compatibilidad de oculares, Barlow, buscadores, adaptadores y estuches](/compatibilidad-de-oculares-barlow-y-accesorios/guia-compatibilidad-oculares-1-25-y-2-pulgadas-barlow-y-adaptadores/)** antes de pedir.",
-        "**Descuidar la seguridad solar:** recuerda jamás mirar al Sol sin filtro frontal certificado ISO 12312-2."
-      ]
+      "type": "callout",
+      "variant": "tip",
+      "text": "Configurar el iPhone Pro en la oscuridad del jardín suele ser frustrante. Realiza la calibración del eje Z a plena luz del día apuntando a la copa de un árbol lejano o a una antena: verás de inmediato cuándo desaparece el anillo negro y podrás dejar marcada la posición exacta en el riel del adaptador para la noche.",
+      "title": "Calibración diurna previa para evitar errores nocturnos"
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar qué telescopio, ocular, lente de Barlow o adaptador de celular en Amazon resuelve exactamente tu caso? Pregúntale gratis a nuestro Asesor Astronómico IA."
+      "text": "Si todavía dudas qué ocular o adaptador se ajusta mejor a tu iPhone Pro, consulta nuestro Asesor IA en esta página o revisa la disponibilidad y compatibilidad actualizada en las tarjetas de Amazon integradas."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué telescopios permiten aplicar mejor Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con iPhone (bloqueando modo macro)?",
-      "a": "Cualquier telescopio astronómico serio de 70 mm a 200 mm con enfocador estándar de 1.25\" (como Celestron StarSense, Sky-Watcher Heritage/Skymax, Gskyer 70/90 mm u Orion StarBlast)."
+      "q": "¿Por qué el círculo negro vuelve a aparecer cuando hago zoom en el iPhone?",
+      "a": "Aunque desactives el macro en el botón de la flor, si activas un zoom digital superior a 2x o 3x en condiciones de poca luz, iOS puede intentar cambiar al teleobjetivo. Mantén el selector exactamente en 1x o usa una app manual como Halide o NightCap para fijar físicamente el sensor principal."
     },
     {
-      "q": "¿Necesito comprar accesorios costosos desde el primer día?",
-      "a": "No. Todos los kits recomendados de Celestron, Sky-Watcher, Gskyer y Orion incluyen al menos dos oculares y buscador de fábrica para estrenarlos la primera noche. Solo conviene sumar un filtro lunar, ocular Plössl/Zoom 1.25\" o adaptador NexYZ cuando ya hayas dominado la Luna y quieras dar el siguiente salto."
+      "q": "¿Es necesario quitar la funda del iPhone Pro para eliminar el viñeteo?",
+      "a": "La funda añade entre 1.5 mm y 3 mm de grosor alrededor del módulo de cámaras, lo que en oculares de 10 mm con poco alivio ocular te impide acercarte lo suficiente en el eje Z. Además, los anillos protectores sobresalientes hacen que el iPhone quede inclinado sobre la pinza."
     },
     {
-      "q": "¿Dónde encuentro telescopios y accesorios compatibles verificados al mejor precio?",
-      "a": "En las tarjetas integradas de esta página tienes enlaces directos actualizados a Amazon Estados Unidos (amazon.com) con selector a Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "NASA Skywatching – Amateur Telescope & Moon Observation Guides",
-      "url": "https://science.nasa.gov/skywatching/"
+      "q": "¿El formato ProRAW ayuda a reducir el viñeteo del adaptador?",
+      "a": "No en el encuadre óptico, pero sí ayuda ligeramente a reducir reflejos parásitos en el borde del ocular. El factor determinante sigue siendo la distancia física entre el cristal del ocular y el lente principal 1x del iPhone."
     }
   ],
   "related": [
-    "/astrofotografia-con-celular-para-principiantes/",
-    "/astrofotografia-con-celular-para-principiantes/como-evitar-que-el-celular-cambie-de-lente-solo-en-iphone-con-iphone-pro-y-camara-principal/",
-    "/astrofotografia-con-celular-para-principiantes/como-evitar-que-el-celular-cambie-de-lente-solo-en-iphone-con-android-samsung-o-xiaomi-modo-pro/",
-    "/astrofotografia-con-celular-para-principiantes/como-evitar-que-el-celular-cambie-de-lente-solo-en-iphone-usando-adaptador-de-3-ejes-nexyz/"
+    "/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-usando-adaptador-de-3-ejes-nexyz/",
+    "/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-en-dobsonianos-heritage-130p-y-150p/",
+    "/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-con-ocular-zoom-8-24mm-y-barlow/",
+    "/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-durante-cuarto-creciente-y-eclipse-lunar/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-ajustar-la-distancia-al-ocular-para-quitar-vineta-negra-con-iphone-pro-y-camara-principal.webp"
 }

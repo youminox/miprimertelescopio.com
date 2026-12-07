@@ -4,141 +4,130 @@
   "path": "/astrofotografia-con-celular-para-principiantes/como-ajustar-la-distancia-al-ocular-para-quitar-vineta-negra-sin-deslizar-el-enfocador-por-el-peso/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como ajustar la distancia al ocular para quitar vineta negra sin deslizar el enfocador por el peso",
   "title": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) equilibrando el peso del teléfono en el tubo",
-  "seoTitle": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) equilibrando el peso del teléfono en el tubo | MiPrimerTelescopio.com",
-  "metaDescription": "Guía práctica paso a paso sobre Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) equilibrando el peso del teléfono en el tubo. Consejos de observación, apertura real y compatibilidad en Celestron, Sky-Watcher, Gskyer y Orion.",
-  "excerpt": "Explicación detallada sobre Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) equilibrando el peso del teléfono en el tubo: tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) equilibrando el peso del teléfono en el tubo.",
-  "quickAnswer": "Para dominar Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) equilibrando el peso del teléfono en el tubo, revisa primero la apertura real de tu telescopio (70–200 mm), comienza siempre con tu ocular de menor aumento (20–25 mm) y confirma que cualquier mejora use el estándar de 1.25\" (31.7 mm). Siguiendo esta tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) equilibrando el peso del teléfono en el tubo lograrás vistas claras desde casa en modelos Celestron, Sky-Watcher, Gskyer y Orion.",
+  "seoTitle": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) equilibrando el peso del teléfono en el tubo | miprimertelescopio.com",
+  "metaDescription": "Ajusta la profundidad Z del adaptador de celular para eliminar el viñeteo negro sin que el peso del teléfono deslice el enfocador de tu telescopio.",
+  "excerpt": "Aprende a calibrar la profundidad Z de tu adaptador de celular para borrar el círculo negro del ocular sin que el peso del teléfono deslice el enfocador hacia abajo.",
+  "quickAnswer": "Para quitar el círculo negro sin que el enfocador resbale, enfoca primero a ojo desnudo y bloquea el tornillo de freno inferior del portaocular. Luego pliega la goma del ocular, sostén la base del adaptador con una mano y acerca el eje Z hasta igualar el alivio ocular (unos 12–16 mm en oculares de 25 mm) sin transmitir presión al tubo.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial amateur astronomy photography, Wide editorial scene of a family apartment terrace set up for Moon and planet observation: smartphone mounted cleanly over telescope eyepiece with crisp Moon photography preview and Bluetooth shutter, beside a padded black carrying case, lens blower and 1.25-inch aluminum eyepiece box, warm sunset golden-hour light streaming onto an apartment terrace. Photorealistic multi-coated glass lenses, anodized metal tubes, natural lighting, no text, no letters, no logos, no watermarks.",
+    "prompt": "Diagonal isometric product-in-use composition in modern home setting: realistic scene illustrating 'Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) equilibrando el peso del teléfono en el tubo' (como ajustar la distancia al ocular para quitar vineta negra sin deslizar el enfocador por el peso) for miprimertelescopio.com, featuring equipment in matte charcoal black with brushed aluminum accents, on a light terrazzo surface in a contemporary living space, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) equilibrando el peso del teléfono en el tubo"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender a fondo **Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) equilibrando el peso del teléfono en el tubo** marca la diferencia entre abandonar un telescopio en el clóset o disfrutar noches inolvidables mirando la Luna, Saturno y Júpiter desde casa. En **MiPrimerTelescopio.com** elaboramos esta **tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) equilibrando el peso del teléfono en el tubo** pensada para aficionados que usan o piensan comprar equipos **Celestron, Sky-Watcher, Gskyer u Orion** en **Amazon Estados Unidos**."
+      "text": "Acabas de alinear la cámara de tu móvil sobre un ocular de **25 mm**, giras el eje Z del adaptador para borrar ese molesto aro negro en las esquinas y, justo cuando la imagen queda limpia, el tubo del enfocador resbala hacia abajo por el peso del teléfono. Ese desplazamiento de apenas **2 o 3 mm** arruina el enfoque y vuelve a cerrar el campo visual."
     },
     {
       "type": "h2",
-      "text": "Claves ópticas y prácticas sobre Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) equilibrando el peso del teléfono en el tubo"
+      "text": "Por qué el peso del smartphone vence al enfocador al ajustar el eje Z"
     },
     {
       "type": "p",
-      "text": "Al aplicar correctamente esta **tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) equilibrando el peso del teléfono en el tubo**, es fundamental considerar cuatro variables juntas: la **apertura real en milímetros (`70 mm`, `80 mm`, `114 mm`, `130 mm` o `150–200 mm`)**, el **aumento útil (`distancia focal del tubo ÷ ocular`, nunca más de `2× apertura`)**, la **estabilidad de la montura en tu espacio disponible** y la **compatibilidad `1.25\"`/`2\"` de oculares, Barlow, buscadores, adaptadores de celular y estuches**."
+      "text": "Un smartphone moderno pesa entre **180 y 240 gramos**, pero al montarse sobre un adaptador como el **NexYZ** de 3 ejes actúa como una palanca situada a unos **7 a 10 cm** del eje óptico. En telescopios de iniciación con enfocador de cremallera, como el **Celestron StarSense Explorer LT 80AZ** o el **AstroMaster 90AZ**, la gravedad tira del conjunto hacia abajo si apuntas por encima de **45°** de elevación. Cuando empujas o giras el carro Z para acercar la lente del móvil al ocular, aplicas fuerza axial adicional que vence la fricción de fábrica del tubo deslizante."
     },
     {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla práctica de principiante antes de observar",
-      "text": "Empieza siempre apuntando con el ocular de número más alto (25 mm o 20 mm), ya que ofrece la vista más amplia, luminosa y fácil de enfocar. Solo cuando el astro esté centrado en el medio cambia al ocular de 10 mm o añade la Barlow 2x."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica en Celestron, Sky-Watcher, Gskyer y Orion"
+      "type": "p",
+      "text": "Ajusta primero la tensión mecánica antes de tocar la profundidad Z. En enfocadores de cremallera y piñón, busca los **dos pequeños tornillos prisioneros** sobre la carcasa del enfocador y apriétalos un cuarto de vuelta hasta notar resistencia firme sin bloquear el giro. En los **Sky-Watcher Heritage 130P y 150P**, que usan enfocador helicoidal de rosca, conviene envolver una vuelta fina de cinta de teflón en la rosca o evitar extender el tubo al máximo cuando trabajes con teléfonos pesados. Para profundizar en la estabilidad, revisa nuestra guía sobre [por qué usar disparador Bluetooth en Heritage 130P y 150P](/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-en-dobsonianos-heritage-130p-y-150p/)."
     },
     {
       "type": "table",
-      "caption": "Compatibilidad y referencia práctica aplicada a Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) equilibrando el peso del teléfono en el tubo",
       "headers": [
-        "Marca y Serie Principal",
-        "Modelos Referentes en Amazon EE. UU.",
-        "Qué Se Observa y Montaje",
-        "Estándar y Mejora Compatible"
+        "Tipo de enfocador",
+        "Modelos de referencia",
+        "Riesgo de deslizamiento",
+        "Solución recomendada"
       ],
       "rows": [
         [
-          "**Celestron**",
-          "[StarSense LT 80AZ](/telescopios-celestron/celestron-starsense-explorer-lt-80az-resena-que-se-ve-y-accesorios/) · AstroMaster 90AZ · NexStar 4SE/6SE",
-          "Cráteres lunares, Saturno y Júpiter con guiado por app o GoTo; armado rápido sin colimar en refractores",
-          "1.25\" universal · Zoom 8–24 mm, X-Cel LX, Barlow Omni 2x y NexYZ"
+          "Cremallera y piñón (1.25\")",
+          "StarSense LT 80AZ / AstroMaster 90AZ",
+          "Alto sobre 45° de altura",
+          "Apretar tornillo de bloqueo inferior tras enfocar"
         ],
         [
-          "**Sky-Watcher**",
-          "[Heritage 130P](/telescopios-sky-watcher/sky-watcher-heritage-130p-dobsoniano-mesa-resena-y-compatibilidad/) / 150P · Virtuoso GTi · Classic 200P · Skymax 127",
-          "Máxima apertura para departamento (mesa plegable en 1 min) y detalles planetarios/nebulosas",
-          "1.25\" (y 2\" en Classic 200P) · Ocular 6mm 66°, colimador Cheshire y escudo anti-luz"
+          "Helicoidal de rosca",
+          "Sky-Watcher Heritage 130P / 150P",
+          "Medio por holgura de rosca",
+          "Apoyar la mano bajo el barrilete al mover el eje Z"
         ],
         [
-          "**Gskyer**",
-          "[Gskyer AZ70400 (70mm)](/telescopios-gskyer-y-orion/gskyer-az70400-telescopio-70mm-resena-honesta-y-mejoras/) · AZ80400 · AZ90600",
-          "Kits económicos con mochila ideales para Luna y primeras vistas planetarias de regalo",
-          "1.25\" estándar · Conviene mejorar el ocular básico con Plössl 9mm/15mm y filtro lunar"
-        ],
-        [
-          "**Orion**",
-          "[StarBlast 4.5 (114mm)](/telescopios-gskyer-y-orion/orion-starblast-4-5-astro-reflector-resena-familia-y-planetas/) · SkyScanner 100mm · SkyQuest XT6/XT8",
-          "Base de mesa prearmada muy firme para familias y balcones sin vibración de trípodes débiles",
-          "1.25\" estándar · Excelente pareja con Shorty 2x Barlow y buscador EZ Finder II"
+          "Enfoque interno por espejo",
+          "Celestron NexStar 4SE / 6SE",
+          "Nulo en el portaocular trasero",
+          "Asegurar bien los tornillos de la diagonal de 90°"
         ]
-      ]
+      ],
+      "caption": "Tolerancia mecánica y ajuste Z según el tipo de enfocador del telescopio"
     },
     {
       "type": "h2",
-      "text": "Guía paso a paso: Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) equilibrando el peso del teléfono en el tubo"
+      "text": "Calibración paso a paso de la distancia Z sin mover el foco"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Verifica el diámetro del enfocador y las condiciones del cielo",
-          "text": "Comprueba si tu equipo usa enfocador de 1.25\" (31.7 mm) o suma 2\" (50.8 mm), deja aclimatar el tubo 15–30 minutos al aire libre y evita mirar a través de ventanas cerradas o sobre techos calientes."
+          "name": "Enfoca primero a ojo desnudo",
+          "text": "Coloca el ocular de 25 mm o 20 mm, logra nitidez perfecta mirando con tu ojo y aprieta el tornillo de freno del enfocador antes de acoplar el adaptador."
         },
         {
-          "name": "Aplica el ajuste óptimo de ocular, enfoque o adaptador",
-          "text": "Sigue los criterios de esta tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) equilibrando el peso del teléfono en el tubo, moviendo la rueda de enfoque con toques suaves hasta lograr estrellas puntuales como alfileres antes de juzgar la nitidez."
+          "name": "Retira o pliega la goma del ocular",
+          "text": "Si el ocular tiene ojera de goma rígida, dóblala hacia abajo para ganar entre 4 y 6 mm de recorrido útil sin forzar el carro Z."
         },
         {
-          "name": "Evalúa si necesitas sumar un accesorio compatible",
-          "text": "Si notas reflejo molesto en la Luna usa un filtro lunar 1.25\"; si el campo se queda corto mejora el ocular de serie con un Plössl/Zoom; y para fotos lunares estables fija el teléfono con un adaptador de 3 ejes."
+          "name": "Sujeta el adaptador con la mano libre",
+          "text": "Al girar la perilla Z para acercar el celular al vidrio, sostén la base de la pinza con dos dedos para que el esfuerzo mecánico no se transmita al enfocador."
+        },
+        {
+          "name": "Detén el avance al desaparecer el viñeteo",
+          "text": "Observa la pantalla: en cuanto el círculo luminoso llene las cuatro esquinas o toque los bordes sin sombra irregular, frena el eje Z."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que frustran a principiantes (y cómo evitarlos)"
+      "type": "callout",
+      "variant": "tip",
+      "text": "Nunca lleves la profundidad Z hasta el tope físico sin mirar lateralmente el hueco entre el ocular y el móvil. Dejar un margen de **1 a 2 mm** evita rayar el recubrimiento antirreflejos de tu cámara si el tubo cabecea.",
+      "title": "Protege el cristal del objetivo principal"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Forzar aumentos imposibles desde la primera noche:** usar un ocular de 4 mm combinado con Barlow 3x oscurece y emborrona Saturno hasta volverlo imposible de seguir. Consulta nuestra guía de **[apertura real vs aumentos](/apertura-aumentos-y-tipos-de-telescopios/apertura-real-vs-aumento-falso-675x-como-calcular-aumentos/)**.",
-        "**Comprar accesorios sin revisar compatibilidad física:** revisa nuestra guía de **[compatibilidad de oculares, Barlow, buscadores, adaptadores y estuches](/compatibilidad-de-oculares-barlow-y-accesorios/guia-compatibilidad-oculares-1-25-y-2-pulgadas-barlow-y-adaptadores/)** antes de pedir.",
-        "**Descuidar la seguridad solar:** recuerda jamás mirar al Sol sin filtro frontal certificado ISO 12312-2."
-      ]
+      "type": "h2",
+      "text": "Cómo equilibrar el conjunto en el tubo óptico y la montura"
+    },
+    {
+      "type": "p",
+      "text": "Si tu montura altazimutal o ecuatorial sigue cabeceando después de quitar el viñeteo, desplaza ligeramente el tubo óptico hacia adelante dentro de las anillas o la cola de milano en equipos como el **StarSense Explorer DX 130AZ**. Compensar esos **250 gramos extra** en la parte trasera reduce la vibración y evita tener que apretar en exceso los frenos de altitud. Si combinas este ajuste con un soporte de tres ejes, te será muy útil saber [cómo eliminar vibraciones usando un adaptador tipo NexYZ](/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-usando-adaptador-de-3-ejes-nexyz/) o explorar más técnicas en nuestro [hub de astrofotografía con celular](/astrofotografia-con-celular-para-principiantes/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar qué telescopio, ocular, lente de Barlow o adaptador de celular en Amazon resuelve exactamente tu caso? Pregúntale gratis a nuestro Asesor Astronómico IA."
+      "text": "Consulta las tarjetas de Amazon integradas en esta página para revisar qué adaptadores de 3 ejes y oculares de alivio ocular cómodo están disponibles hoy, o pregúntale a nuestro Asesor IA cuál se adapta mejor a tu telescopio."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué telescopios permiten aplicar mejor Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) equilibrando el peso del teléfono en el tubo?",
-      "a": "Cualquier telescopio astronómico serio de 70 mm a 200 mm con enfocador estándar de 1.25\" (como Celestron StarSense, Sky-Watcher Heritage/Skymax, Gskyer 70/90 mm u Orion StarBlast)."
+      "q": "¿Cuál es la distancia exacta en el eje Z para que desaparezca el viñeteo?",
+      "a": "Aproximadamente entre 10 y 18 mm desde el vidrio superior del ocular hasta el cristal de la cámara, coincidiendo con el alivio ocular del lente. Los oculares de 20 mm y 25 mm ofrecen un margen mucho más amplio y cómodo que uno de 10 mm."
     },
     {
-      "q": "¿Necesito comprar accesorios costosos desde el primer día?",
-      "a": "No. Todos los kits recomendados de Celestron, Sky-Watcher, Gskyer y Orion incluyen al menos dos oculares y buscador de fábrica para estrenarlos la primera noche. Solo conviene sumar un filtro lunar, ocular Plössl/Zoom 1.25\" o adaptador NexYZ cuando ya hayas dominado la Luna y quieras dar el siguiente salto."
+      "q": "¿El peso de un teléfono grande afecta también a la montura del telescopio?",
+      "a": "Sí, en refractores ligeros como el Travel Scope 70 DX o el LT 80AZ puede provocar cabeceo si no bloqueas el freno de altitud. Adelantar ligeramente el tubo o bajar la diagonal ayuda a equilibrar el centro de gravedad."
     },
     {
-      "q": "¿Dónde encuentro telescopios y accesorios compatibles verificados al mejor precio?",
-      "a": "En las tarjetas integradas de esta página tienes enlaces directos actualizados a Amazon Estados Unidos (amazon.com) con selector a Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "NASA Skywatching – Amateur Telescope & Moon Observation Guides",
-      "url": "https://science.nasa.gov/skywatching/"
+      "q": "¿Es mejor acercar el eje Z o usar zoom digital 1.5x para quitar el círculo negro?",
+      "a": "El zoom digital recorta los bordes oscuros a costa de perder resolución real. Ajustar correctamente el eje Z aprovecha todo el sensor nativo de 12 MP o 48 MP del teléfono con máxima nitidez y sin interpolación."
     }
   ],
   "related": [
-    "/astrofotografia-con-celular-para-principiantes/",
-    "/astrofotografia-con-celular-para-principiantes/como-evitar-que-el-celular-cambie-de-lente-solo-en-iphone-sin-deslizar-el-enfocador-por-el-peso/",
-    "/astrofotografia-con-celular-para-principiantes/como-evitar-que-el-celular-cambie-de-lente-solo-en-iphone-durante-cuarto-creciente-y-eclipse-lunar/",
-    "/astrofotografia-con-celular-para-principiantes/como-evitar-que-el-celular-cambie-de-lente-solo-en-iphone-desde-el-balcon-de-casa-en-minutos/"
+    "/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-desde-el-balcon-de-casa-en-minutos/",
+    "/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-usando-adaptador-de-3-ejes-nexyz/",
+    "/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-en-dobsonianos-heritage-130p-y-150p/",
+    "/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-con-ocular-zoom-8-24mm-y-barlow/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-ajustar-la-distancia-al-ocular-para-quitar-vineta-negra-sin-deslizar-el-enfocador-por-el-peso.webp"
 }

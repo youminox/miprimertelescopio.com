@@ -4,141 +4,122 @@
   "path": "/apertura-aumentos-y-tipos-de-telescopios/campo-visual-real-en-el-cielo-tfov-en-tubos-medios-de-650-a-900mm/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "campo visual real en el cielo tfov en tubos medios de 650 a 900mm",
   "title": "Cómo calcular cuánto trozo de cielo cabe en tu ocular (campo visual real) en tubos de 650 mm a 900 mm de distancia focal",
-  "seoTitle": "Cómo calcular cuánto trozo de cielo cabe en tu ocular (campo visual real) en tubos de 650 mm a 900 mm de distancia focal | MiPrimerTelescopio.com",
-  "metaDescription": "Guía práctica paso a paso sobre Cómo calcular cuánto trozo de cielo cabe en tu ocular (campo visual real) en tubos de 650 mm a 900 mm de distancia focal. Consejos de observación, apertura real y compatibilidad en Celestron, Sky-Watcher, Gskyer y Orion.",
-  "excerpt": "Explicación detallada sobre Cómo calcular cuánto trozo de cielo cabe en tu ocular (campo visual real) en tubos de 650 mm a 900 mm de distancia focal: explicación óptica de cómo calcular cuánto trozo de cielo cabe en tu ocular (campo visual real) en tubos de 650 mm a 900 mm de distancia focal.",
-  "quickAnswer": "Para dominar Cómo calcular cuánto trozo de cielo cabe en tu ocular (campo visual real) en tubos de 650 mm a 900 mm de distancia focal, revisa primero la apertura real de tu telescopio (70–200 mm), comienza siempre con tu ocular de menor aumento (20–25 mm) y confirma que cualquier mejora use el estándar de 1.25\" (31.7 mm). Siguiendo esta explicación óptica de cómo calcular cuánto trozo de cielo cabe en tu ocular (campo visual real) en tubos de 650 mm a 900 mm de distancia focal lograrás vistas claras desde casa en modelos Celestron, Sky-Watcher, Gskyer y Orion.",
+  "seoTitle": "Cómo calcular cuánto trozo de cielo cabe en tu ocular (campo visual real) en tubos de 650 mm a 900 mm de distancia focal | miprimertelescopio.com",
+  "metaDescription": "Calcula el campo visual real (TFOV) en telescopios de 650 mm a 900 mm como StarSense DX 130AZ, Heritage 150P y LT 80AZ.",
+  "excerpt": "Compara el campo visual real (TFOV) en telescopios de distancia focal media de 650 mm a 900 mm como DX 130AZ, Heritage 150P y LT 80AZ con oculares estándar y Zoom.",
+  "quickAnswer": "En tubos de **650 a 900 mm**, el **TFOV** con un ocular de **25 mm (52° AFOV)** oscila entre **2.00°** (**650 mm**) y **1.44°** (**900 mm**). Ese margen combina apuntado rápido en cúmulos con aumentos planetarios cómodos (**65x a 150x**) usando oculares de **10 mm o 6 mm**.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial amateur astronomy photography, Detailed close-up focusing on the 1.25-inch metal focuser, red-dot sight and smartphone adapter: optical glass coated telescope lens and precision focuser assembly under clean natural lighting, on a solid wooden patio table facing a clear waxing crescent Moon above the horizon, soft diffused overcast terrace daylight with natural optical color fidelity. Photorealistic multi-coated glass lenses, anodized metal tubes, natural lighting, no text, no letters, no logos, no watermarks.",
+    "prompt": "Wide environmental domestic interior shot on 24mm lens: realistic scene illustrating 'Cómo calcular cuánto trozo de cielo cabe en tu ocular (campo visual real) en tubos de 650 mm a 900 mm de distancia focal' (campo visual real en el cielo tfov en tubos medios de 650 a 900mm) for miprimertelescopio.com, featuring equipment in warm sand beige with matte black hardware, on a solid oak workbench in a tidy modern home space, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo calcular cuánto trozo de cielo cabe en tu ocular (campo visual real) en tubos de 650 mm a 900 mm de distancia focal"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender a fondo **Cómo calcular cuánto trozo de cielo cabe en tu ocular (campo visual real) en tubos de 650 mm a 900 mm de distancia focal** marca la diferencia entre abandonar un telescopio en el clóset o disfrutar noches inolvidables mirando la Luna, Saturno y Júpiter desde casa. En **MiPrimerTelescopio.com** elaboramos esta **explicación óptica de cómo calcular cuánto trozo de cielo cabe en tu ocular (campo visual real) en tubos de 650 mm a 900 mm de distancia focal** pensada para aficionados que usan o piensan comprar equipos **Celestron, Sky-Watcher, Gskyer u Orion** en **Amazon Estados Unidos**."
+      "text": "La mayoría de los telescopios recomendados para empezar desde un balcón o patio —desde el **Celestron StarSense Explorer DX 130AZ** (**650 mm**) y el **Sky-Watcher Heritage 150P** (**750 mm**) hasta el **StarSense LT 80AZ** (**900 mm**)— habitan en la franja media de **650 a 900 mm**. Entender cómo cambia el **campo visual real (TFOV)** en ese rango es decisivo dentro de nuestra guía de [apertura, aumentos y tipos de telescopios](/apertura-aumentos-y-tipos-de-telescopios/)."
     },
     {
       "type": "h2",
-      "text": "Claves ópticas y prácticas sobre Cómo calcular cuánto trozo de cielo cabe en tu ocular (campo visual real) en tubos de 650 mm a 900 mm de distancia focal"
+      "text": "Diferencia real entre 650 mm, 750 mm y 900 mm en el ocular"
     },
     {
       "type": "p",
-      "text": "Al aplicar correctamente esta **explicación óptica de cómo calcular cuánto trozo de cielo cabe en tu ocular (campo visual real) en tubos de 650 mm a 900 mm de distancia focal**, es fundamental considerar cuatro variables juntas: la **apertura real en milímetros (`70 mm`, `80 mm`, `114 mm`, `130 mm` o `150–200 mm`)**, el **aumento útil (`distancia focal del tubo ÷ ocular`, nunca más de `2× apertura`)**, la **estabilidad de la montura en tu espacio disponible** y la **compatibilidad `1.25\"`/`2\"` de oculares, Barlow, buscadores, adaptadores de celular y estuches**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla práctica de principiante antes de observar",
-      "text": "Empieza siempre apuntando con el ocular de número más alto (25 mm o 20 mm), ya que ofrece la vista más amplia, luminosa y fácil de enfocar. Solo cuando el astro esté centrado en el medio cambia al ocular de 10 mm o añade la Barlow 2x."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica en Celestron, Sky-Watcher, Gskyer y Orion"
+      "text": "Pasar de **650 mm** a **900 mm** de distancia focal representa un incremento del **38.5 %** en aumentos para cualquier ocular que insertes, y una reducción proporcional en el trozo de cielo visible. Mientras un tubo de **650 mm** con ocular de **25 mm (52° AFOV)** abre una ventana de **2.00°**, uno de **900 mm** la cierra a **1.44°**. Si buscas equilibrar esa versatilidad óptica con el espacio disponible en casa, revisa [cómo comparar peso y tamaño en reflectores de hogar](/apertura-aumentos-y-tipos-de-telescopios/como-funciona-un-reflector-newtoniano-y-dobsoniano-al-comparar-peso-y-tamano-en-casa/)."
     },
     {
       "type": "table",
-      "caption": "Compatibilidad y referencia práctica aplicada a Cómo calcular cuánto trozo de cielo cabe en tu ocular (campo visual real) en tubos de 650 mm a 900 mm de distancia focal",
       "headers": [
-        "Marca y Serie Principal",
-        "Modelos Referentes en Amazon EE. UU.",
-        "Qué Se Observa y Montaje",
-        "Estándar y Mejora Compatible"
+        "Focal del tubo",
+        "25 mm (52° AFOV)",
+        "Zoom 8–24 mm (en 16 mm / 48°)",
+        "10 mm (52° AFOV)",
+        "6 mm X-Cel LX (60° AFOV)"
       ],
       "rows": [
         [
-          "**Celestron**",
-          "[StarSense LT 80AZ](/telescopios-celestron/celestron-starsense-explorer-lt-80az-resena-que-se-ve-y-accesorios/) · AstroMaster 90AZ · NexStar 4SE/6SE",
-          "Cráteres lunares, Saturno y Júpiter con guiado por app o GoTo; armado rápido sin colimar en refractores",
-          "1.25\" universal · Zoom 8–24 mm, X-Cel LX, Barlow Omni 2x y NexYZ"
+          "650 mm (DX 130AZ / Heritage 130P)",
+          "26x — 2.00°",
+          "41x — 1.18°",
+          "65x — 0.80°",
+          "108x — 0.55°"
         ],
         [
-          "**Sky-Watcher**",
-          "[Heritage 130P](/telescopios-sky-watcher/sky-watcher-heritage-130p-dobsoniano-mesa-resena-y-compatibilidad/) / 150P · Virtuoso GTi · Classic 200P · Skymax 127",
-          "Máxima apertura para departamento (mesa plegable en 1 min) y detalles planetarios/nebulosas",
-          "1.25\" (y 2\" en Classic 200P) · Ocular 6mm 66°, colimador Cheshire y escudo anti-luz"
+          "750 mm (Heritage 150P)",
+          "30x — 1.73°",
+          "47x — 1.02°",
+          "75x — 0.69°",
+          "125x — 0.48°"
         ],
         [
-          "**Gskyer**",
-          "[Gskyer AZ70400 (70mm)](/telescopios-gskyer-y-orion/gskyer-az70400-telescopio-70mm-resena-honesta-y-mejoras/) · AZ80400 · AZ90600",
-          "Kits económicos con mochila ideales para Luna y primeras vistas planetarias de regalo",
-          "1.25\" estándar · Conviene mejorar el ocular básico con Plössl 9mm/15mm y filtro lunar"
-        ],
-        [
-          "**Orion**",
-          "[StarBlast 4.5 (114mm)](/telescopios-gskyer-y-orion/orion-starblast-4-5-astro-reflector-resena-familia-y-planetas/) · SkyScanner 100mm · SkyQuest XT6/XT8",
-          "Base de mesa prearmada muy firme para familias y balcones sin vibración de trípodes débiles",
-          "1.25\" estándar · Excelente pareja con Shorty 2x Barlow y buscador EZ Finder II"
+          "900 mm (LT 80AZ / AstroMaster 70AZ)",
+          "36x — 1.44°",
+          "56x — 0.85°",
+          "90x — 0.58°",
+          "150x — 0.40°"
         ]
-      ]
+      ],
+      "caption": "Comparativa de TFOV en tubos de 650 mm, 750 mm y 900 mm"
     },
     {
       "type": "h2",
-      "text": "Guía paso a paso: Cómo calcular cuánto trozo de cielo cabe en tu ocular (campo visual real) en tubos de 650 mm a 900 mm de distancia focal"
+      "text": "Cómo elegir oculares según la focal media de tu equipo"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Verifica el diámetro del enfocador y las condiciones del cielo",
-          "text": "Comprueba si tu equipo usa enfocador de 1.25\" (31.7 mm) o suma 2\" (50.8 mm), deja aclimatar el tubo 15–30 minutos al aire libre y evita mirar a través de ventanas cerradas o sobre techos calientes."
+          "name": "Para tubos de 650 mm (máxima versatilidad)",
+          "text": "El 25 mm cubre casi todo el cielo profundo básico (2.0°); añade una Barlow 2x o un ocular de 5–6 mm para alcanzar 108x–130x en Saturno y Júpiter."
         },
         {
-          "name": "Aplica el ajuste óptimo de ocular, enfoque o adaptador",
-          "text": "Sigue los criterios de esta explicación óptica de cómo calcular cuánto trozo de cielo cabe en tu ocular (campo visual real) en tubos de 650 mm a 900 mm de distancia focal, moviendo la rueda de enfoque con toques suaves hasta lograr estrellas puntuales como alfileres antes de juzgar la nitidez."
+          "name": "Para tubos de 750 mm (equilibrio todo terreno)",
+          "text": "Un Celestron Zoom 8–24 mm barre desde 1.60° (en 24 mm) hasta 0.64° (en 8 mm) con un simple giro en la oscuridad."
         },
         {
-          "name": "Evalúa si necesitas sumar un accesorio compatible",
-          "text": "Si notas reflejo molesto en la Luna usa un filtro lunar 1.25\"; si el campo se queda corto mejora el ocular de serie con un Plössl/Zoom; y para fotos lunares estables fija el teléfono con un adaptador de 3 ejes."
+          "name": "Para tubos de 900 mm (enfoque lunar y planetario)",
+          "text": "El 10 mm ya entrega 90x (0.58°), por lo que conviene invertir en un 32 mm Plössl (1.60°–1.85°) si deseas ganar campo en cúmulos estelares."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que frustran a principiantes (y cómo evitarlos)"
+      "text": "Tubo medio frente a diseños catadióptricos equivalentes"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Forzar aumentos imposibles desde la primera noche:** usar un ocular de 4 mm combinado con Barlow 3x oscurece y emborrona Saturno hasta volverlo imposible de seguir. Consulta nuestra guía de **[apertura real vs aumentos](/apertura-aumentos-y-tipos-de-telescopios/apertura-real-vs-aumento-falso-675x-como-calcular-aumentos/)**.",
-        "**Comprar accesorios sin revisar compatibilidad física:** revisa nuestra guía de **[compatibilidad de oculares, Barlow, buscadores, adaptadores y estuches](/compatibilidad-de-oculares-barlow-y-accesorios/guia-compatibilidad-oculares-1-25-y-2-pulgadas-barlow-y-adaptadores/)** antes de pedir.",
-        "**Descuidar la seguridad solar:** recuerda jamás mirar al Sol sin filtro frontal certificado ISO 12312-2."
-      ]
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "Esta franja de **650 a 900 mm** evita los extremos: ofrece aumentos planetarios respetables sin sacrificar la facilidad de apuntado que brinda un TFOV superior a **1.4°** en baja potencia. Si te interesa comparar cómo gestionan esta misma focal los tubos compactos cerrados, consulta [cómo funciona un Maksutov y Schmidt-Cassegrain en tubos medios de 650 a 900 mm](/apertura-aumentos-y-tipos-de-telescopios/como-funciona-un-maksutov-y-schmidt-cassegrain-en-tubos-medios-de-650-a-900mm/).",
+      "title": "El punto dulce para tu primer telescopio familiar"
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar qué telescopio, ocular, lente de Barlow o adaptador de celular en Amazon resuelve exactamente tu caso? Pregúntale gratis a nuestro Asesor Astronómico IA."
+      "text": "Consulta al Asesor IA para comparar modelos de 650 a 900 mm según tu espacio en balcón o verifica su disponibilidad actual en las tarjetas de Amazon integradas."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué telescopios permiten aplicar mejor Cómo calcular cuánto trozo de cielo cabe en tu ocular (campo visual real) en tubos de 650 mm a 900 mm de distancia focal?",
-      "a": "Cualquier telescopio astronómico serio de 70 mm a 200 mm con enfocador estándar de 1.25\" (como Celestron StarSense, Sky-Watcher Heritage/Skymax, Gskyer 70/90 mm u Orion StarBlast)."
+      "q": "¿Por qué la focal de 650 a 900 mm es la más recomendada para principiantes?",
+      "a": "Entre 650 mm y 900 mm obtienes campos de 1.44° a 2.00° para buscar objetos con comodidad y, al mismo tiempo, puedes alcanzar entre 90x y 150x en planetas sin depender de oculares extremos ni Barlows de mala calidad."
     },
     {
-      "q": "¿Necesito comprar accesorios costosos desde el primer día?",
-      "a": "No. Todos los kits recomendados de Celestron, Sky-Watcher, Gskyer y Orion incluyen al menos dos oculares y buscador de fábrica para estrenarlos la primera noche. Solo conviene sumar un filtro lunar, ocular Plössl/Zoom 1.25\" o adaptador NexYZ cuando ya hayas dominado la Luna y quieras dar el siguiente salto."
+      "q": "¿Qué campo visual ofrece el Celestron Zoom 8–24 mm en tubos de 650 a 900 mm?",
+      "a": "En un tubo de 650 mm entrega entre 27x (1.48° TFOV) y 81x (0.74° TFOV); en uno de 900 mm va de 37.5x (1.07°) a 112.5x (0.53°), adaptándose tanto a la Luna completa como a detalles planetarios sin cambiar de pieza."
     },
     {
-      "q": "¿Dónde encuentro telescopios y accesorios compatibles verificados al mejor precio?",
-      "a": "En las tarjetas integradas de esta página tienes enlaces directos actualizados a Amazon Estados Unidos (amazon.com) con selector a Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "NASA Skywatching – Amateur Telescope & Moon Observation Guides",
-      "url": "https://science.nasa.gov/skywatching/"
+      "q": "¿Un tubo de 900 mm sigue sirviendo para ver la Luna completa?",
+      "a": "Sí, con 900 mm de focal y un ocular de 25 mm obtienes 1.44° de TFOV, casi el triple del tamaño aparente de la Luna llena, y con el de 10 mm (0.58°) aún cabe justa dentro del campo."
     }
   ],
   "related": [
-    "/apertura-aumentos-y-tipos-de-telescopios/",
-    "/apertura-aumentos-y-tipos-de-telescopios/por-que-importa-mas-la-apertura-que-el-aumento-en-telescopios-de-70mm-y-80mm/",
-    "/apertura-aumentos-y-tipos-de-telescopios/por-que-importa-mas-la-apertura-que-el-aumento-en-telescopios-de-114mm-y-130mm/",
-    "/apertura-aumentos-y-tipos-de-telescopios/por-que-importa-mas-la-apertura-que-el-aumento-en-telescopios-de-150mm-y-200mm/"
+    "/apertura-aumentos-y-tipos-de-telescopios/como-funciona-un-reflector-newtoniano-y-dobsoniano-al-comparar-peso-y-tamano-en-casa/",
+    "/apertura-aumentos-y-tipos-de-telescopios/como-funciona-un-maksutov-y-schmidt-cassegrain-para-jupiter-y-saturno/",
+    "/apertura-aumentos-y-tipos-de-telescopios/como-funciona-un-maksutov-y-schmidt-cassegrain-en-telescopios-de-114mm-y-130mm/",
+    "/apertura-aumentos-y-tipos-de-telescopios/como-funciona-un-maksutov-y-schmidt-cassegrain-en-tubos-medios-de-650-a-900mm/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/campo-visual-real-en-el-cielo-tfov-en-tubos-medios-de-650-a-900mm.webp"
 }

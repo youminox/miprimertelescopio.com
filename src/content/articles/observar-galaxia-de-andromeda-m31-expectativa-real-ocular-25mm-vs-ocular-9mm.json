@@ -3,142 +3,116 @@
   "pillar": "que-se-puede-observar-luna-y-planetas",
   "path": "/que-se-puede-observar-luna-y-planetas/observar-galaxia-de-andromeda-m31-expectativa-real-ocular-25mm-vs-ocular-9mm/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "como se ve galaxia de andromeda m31 expectativa real ocular 25mm vs ocular 9mm",
   "title": "Cómo se ve la Galaxia de Andrómeda (M31) vista por el ojo humano cambiando entre ocular de 25 mm y ocular de 9 mm",
-  "seoTitle": "Cómo se ve la Galaxia de Andrómeda (M31) vista por el ojo humano cambiando entre ocular de 25 mm y ocular de 9 mm | MiPrimerTelescopio.com",
-  "metaDescription": "Guía práctica paso a paso sobre Cómo se ve la Galaxia de Andrómeda (M31) vista por el ojo humano cambiando entre ocular de 25 mm y ocular de 9 mm. Consejos de observación, apertura real y compatibilidad en Celestron, Sky-Watcher, Gskyer y Orion.",
-  "excerpt": "Explicación detallada sobre Cómo se ve la Galaxia de Andrómeda (M31) vista por el ojo humano cambiando entre ocular de 25 mm y ocular de 9 mm: guía de expectativa visual para observar la Galaxia de Andrómeda (M31) vista por el ojo humano cambiando entre ocular de 25 mm y ocular de 9 mm.",
-  "quickAnswer": "Para dominar Cómo se ve la Galaxia de Andrómeda (M31) vista por el ojo humano cambiando entre ocular de 25 mm y ocular de 9 mm, revisa primero la apertura real de tu telescopio (70–200 mm), comienza siempre con tu ocular de menor aumento (20–25 mm) y confirma que cualquier mejora use el estándar de 1.25\" (31.7 mm). Siguiendo esta guía de expectativa visual para observar la Galaxia de Andrómeda (M31) vista por el ojo humano cambiando entre ocular de 25 mm y ocular de 9 mm lograrás vistas claras desde casa en modelos Celestron, Sky-Watcher, Gskyer y Orion.",
-  "readingMinutes": 6,
+  "seoTitle": "Cómo se ve la Galaxia de Andrómeda (M31) vista por el ojo humano cambiando entre ocular de 25 mm y ocular de 9 mm | miprimertelescopio.com",
+  "metaDescription": "Cómo cambia la Galaxia de Andrómeda (M31) entre un ocular de 25 mm y uno de 9 mm: aumentos, pupila de salida, campo real y qué ocular elegir para verla mejor.",
+  "excerpt": "Descubre por qué cambiar del ocular de 25 mm al de 9 mm reduce el brillo y recorta la Galaxia de Andrómeda, y en qué casos concretos sí conviene usar aumentos medios.",
+  "quickAnswer": "Al cambiar de un ocular de **25 mm** a uno de **9 mm** en la **Galaxia de Andrómeda (M31)**, pierdes el halo amplio y las galaxias satélites porque el campo visual se encoge y la pupila de salida disminuye casi tres veces. El **25 mm** muestra la galaxia extendida y luminosa; el **9 mm** solo aísla el núcleo brillante.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial amateur astronomy photography, Wide editorial scene of a family apartment terrace set up for Moon and planet observation: backyard night observation setup pointing toward the Moon and planets above dark trees, on a modern city apartment balcony beside a folding chair and star planisphere, warm sunset golden-hour light streaming onto an apartment terrace. Photorealistic multi-coated glass lenses, anodized metal tubes, natural lighting, no text, no letters, no logos, no watermarks.",
+    "prompt": "High-angle 45-degree workbench/tabletop perspective on 28mm lens: realistic scene illustrating 'Cómo se ve la Galaxia de Andrómeda (M31) vista por el ojo humano cambiando entre ocular de 25 mm y ocular de 9 mm' (como se ve galaxia de andromeda m31 expectativa real ocular 25mm vs ocular 9mm) for miprimertelescopio.com, featuring equipment in terracotta copper accent with matte slate body, on a warm walnut table beside a sunlit window, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo se ve la Galaxia de Andrómeda (M31) vista por el ojo humano cambiando entre ocular de 25 mm y ocular de 9 mm"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender a fondo **Cómo se ve la Galaxia de Andrómeda (M31) vista por el ojo humano cambiando entre ocular de 25 mm y ocular de 9 mm** marca la diferencia entre abandonar un telescopio en el clóset o disfrutar noches inolvidables mirando la Luna, Saturno y Júpiter desde casa. En **MiPrimerTelescopio.com** elaboramos esta **guía de expectativa visual para observar la Galaxia de Andrómeda (M31) vista por el ojo humano cambiando entre ocular de 25 mm y ocular de 9 mm** pensada para aficionados que usan o piensan comprar equipos **Celestron, Sky-Watcher, Gskyer u Orion** en **Amazon Estados Unidos**."
+      "text": "La mayoría de telescopios de iniciación —desde un **Celestron StarSense LT 80AZ** hasta un **Heritage 130P** o un **Dobsoniano de 200 mm**— incluyen en la caja dos oculares clásicos: **25 mm** y **9 mm** (o **10 mm**). Cuando apuntas a la **Galaxia de Andrómeda (M31)** y cambias del primero al segundo esperando \"acercar\" la galaxia para verla mejor, ocurre exactamente lo contrario a lo que muchos principiantes imaginan: el espectáculo amplio desaparece y la imagen se vuelve mucho más tenue y cerrada."
     },
     {
       "type": "h2",
-      "text": "Claves ópticas y prácticas sobre Cómo se ve la Galaxia de Andrómeda (M31) vista por el ojo humano cambiando entre ocular de 25 mm y ocular de 9 mm"
+      "text": "Qué ocurre ópticamente al pasar de 25 mm a 9 mm frente a M31"
     },
     {
       "type": "p",
-      "text": "Al aplicar correctamente esta **guía de expectativa visual para observar la Galaxia de Andrómeda (M31) vista por el ojo humano cambiando entre ocular de 25 mm y ocular de 9 mm**, es fundamental considerar cuatro variables juntas: la **apertura real en milímetros (`70 mm`, `80 mm`, `114 mm`, `130 mm` o `150–200 mm`)**, el **aumento útil (`distancia focal del tubo ÷ ocular`, nunca más de `2× apertura`)**, la **estabilidad de la montura en tu espacio disponible** y la **compatibilidad `1.25\"`/`2\"` de oculares, Barlow, buscadores, adaptadores de celular y estuches**."
+      "text": "El ocular de **25 mm** entrega pocos aumentos, un campo visual generoso y una **pupila de salida** ancha que concentra el brillo superficial de una galaxia extensa en tu retina. Al insertar el ocular de **9 mm**, multiplicas los aumentos casi por **2.8 veces**, pero reduces el área del cielo que entra por el tubo y achicas la pupila de salida en la misma proporción. En un [telescopio de 130 mm](/que-se-puede-observar-luna-y-planetas/observar-luna-llena-vs-cuarto-creciente-telescopio-de-130mm/) (**650 mm** de focal), pasas de **26x** (donde entra el disco amplio y **M32**) a **72x**, quedando encerrado dentro del núcleo brillante mientras el halo difuso se vuelve casi invisible. Para objetos extensos, el cambio inverso al que funciona en la Luna o en [los anillos de Saturno en un 90 mm](/que-se-puede-observar-luna-y-planetas/observar-anillos-de-saturno-y-titan-telescopio-de-90mm-o-100mm/) es la regla de oro."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Parámetro óptico",
+        "Ocular de 25 mm",
+        "Ocular de 9 mm",
+        "Impacto visual en Andrómeda (M31)"
+      ],
+      "rows": [
+        [
+          "Aumentos totales",
+          "26x",
+          "72x",
+          "Con 25 mm encuadras contexto; con 9 mm solo ves el bulbo central"
+        ],
+        [
+          "Pupila de salida",
+          "5.0 mm",
+          "1.8 mm",
+          "El 25 mm entrega una imagen mucho más luminosa y cómoda al ojo"
+        ],
+        [
+          "Campo visual real (52° AFOV)",
+          "2.0°",
+          "0.72°",
+          "El 25 mm muestra halo + M32 + M110; el 9 mm recorta los bordes"
+        ],
+        [
+          "Uso recomendado en M31",
+          "Ocular principal para toda la sesión",
+          "Solo para inspeccionar el núcleo o la compacta M32",
+          "Útil únicamente si buscas contrastar el centro con el fondo más oscuro"
+        ]
+      ],
+      "caption": "Comparativa práctica de M31 cambiando entre ocular de 25 mm y 9 mm en un reflector típico de 650 mm (130 mm f/5)"
+    },
+    {
+      "type": "h2",
+      "text": "Cuándo sí tiene sentido probar un ocular más corto en Andrómeda"
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Regla práctica de principiante antes de observar",
-      "text": "Empieza siempre apuntando con el ocular de número más alto (25 mm o 20 mm), ya que ofrece la vista más amplia, luminosa y fácil de enfocar. Solo cuando el astro esté centrado en el medio cambia al ocular de 10 mm o añade la Barlow 2x."
+      "text": "Aunque el **25 mm** (o un **32 mm** gran angular) es el rey absoluto para disfrutar **M31** en su conjunto, el **9 mm** tiene una utilidad concreta desde [ciudad con contaminación lumínica](/que-se-puede-observar-luna-y-planetas/observar-luna-llena-vs-cuarto-creciente-ciudad-con-contaminacion-luminica/) o en equipos de gran apertura (**150–200 mm**): oscurece el fondo del cielo para separar el núcleo puntual de **M31** o confirmar si ese punto borroso junto al halo es realmente **M32** y no una estrella doble desenfocada. Si buscas versatilidad sin cambiar piezas en la oscuridad, un ocular **Zoom 8–24 mm** te permite encontrar el punto exacto de contraste girando el barril.",
+      "title": "El error del principiante: buscar más aumentos en galaxias grandes"
     },
     {
       "type": "h2",
-      "text": "Cómo aplica en Celestron, Sky-Watcher, Gskyer y Orion"
-    },
-    {
-      "type": "table",
-      "caption": "Compatibilidad y referencia práctica aplicada a Cómo se ve la Galaxia de Andrómeda (M31) vista por el ojo humano cambiando entre ocular de 25 mm y ocular de 9 mm",
-      "headers": [
-        "Marca y Serie Principal",
-        "Modelos Referentes en Amazon EE. UU.",
-        "Qué Se Observa y Montaje",
-        "Estándar y Mejora Compatible"
-      ],
-      "rows": [
-        [
-          "**Celestron**",
-          "[StarSense LT 80AZ](/telescopios-celestron/celestron-starsense-explorer-lt-80az-resena-que-se-ve-y-accesorios/) · AstroMaster 90AZ · NexStar 4SE/6SE",
-          "Cráteres lunares, Saturno y Júpiter con guiado por app o GoTo; armado rápido sin colimar en refractores",
-          "1.25\" universal · Zoom 8–24 mm, X-Cel LX, Barlow Omni 2x y NexYZ"
-        ],
-        [
-          "**Sky-Watcher**",
-          "[Heritage 130P](/telescopios-sky-watcher/sky-watcher-heritage-130p-dobsoniano-mesa-resena-y-compatibilidad/) / 150P · Virtuoso GTi · Classic 200P · Skymax 127",
-          "Máxima apertura para departamento (mesa plegable en 1 min) y detalles planetarios/nebulosas",
-          "1.25\" (y 2\" en Classic 200P) · Ocular 6mm 66°, colimador Cheshire y escudo anti-luz"
-        ],
-        [
-          "**Gskyer**",
-          "[Gskyer AZ70400 (70mm)](/telescopios-gskyer-y-orion/gskyer-az70400-telescopio-70mm-resena-honesta-y-mejoras/) · AZ80400 · AZ90600",
-          "Kits económicos con mochila ideales para Luna y primeras vistas planetarias de regalo",
-          "1.25\" estándar · Conviene mejorar el ocular básico con Plössl 9mm/15mm y filtro lunar"
-        ],
-        [
-          "**Orion**",
-          "[StarBlast 4.5 (114mm)](/telescopios-gskyer-y-orion/orion-starblast-4-5-astro-reflector-resena-familia-y-planetas/) · SkyScanner 100mm · SkyQuest XT6/XT8",
-          "Base de mesa prearmada muy firme para familias y balcones sin vibración de trípodes débiles",
-          "1.25\" estándar · Excelente pareja con Shorty 2x Barlow y buscador EZ Finder II"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Guía paso a paso: Cómo se ve la Galaxia de Andrómeda (M31) vista por el ojo humano cambiando entre ocular de 25 mm y ocular de 9 mm"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Verifica el diámetro del enfocador y las condiciones del cielo",
-          "text": "Comprueba si tu equipo usa enfocador de 1.25\" (31.7 mm) o suma 2\" (50.8 mm), deja aclimatar el tubo 15–30 minutos al aire libre y evita mirar a través de ventanas cerradas o sobre techos calientes."
-        },
-        {
-          "name": "Aplica el ajuste óptimo de ocular, enfoque o adaptador",
-          "text": "Sigue los criterios de esta guía de expectativa visual para observar la Galaxia de Andrómeda (M31) vista por el ojo humano cambiando entre ocular de 25 mm y ocular de 9 mm, moviendo la rueda de enfoque con toques suaves hasta lograr estrellas puntuales como alfileres antes de juzgar la nitidez."
-        },
-        {
-          "name": "Evalúa si necesitas sumar un accesorio compatible",
-          "text": "Si notas reflejo molesto en la Luna usa un filtro lunar 1.25\"; si el campo se queda corto mejora el ocular de serie con un Plössl/Zoom; y para fotos lunares estables fija el teléfono con un adaptador de 3 ejes."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que frustran a principiantes (y cómo evitarlos)"
+      "text": "Cómo elegir el ocular adecuado para M31 sin perder luz ni campo"
     },
     {
       "type": "ul",
       "items": [
-        "**Forzar aumentos imposibles desde la primera noche:** usar un ocular de 4 mm combinado con Barlow 3x oscurece y emborrona Saturno hasta volverlo imposible de seguir. Consulta nuestra guía de **[apertura real vs aumentos](/apertura-aumentos-y-tipos-de-telescopios/apertura-real-vs-aumento-falso-675x-como-calcular-aumentos/)**.",
-        "**Comprar accesorios sin revisar compatibilidad física:** revisa nuestra guía de **[compatibilidad de oculares, Barlow, buscadores, adaptadores y estuches](/compatibilidad-de-oculares-barlow-y-accesorios/guia-compatibilidad-oculares-1-25-y-2-pulgadas-barlow-y-adaptadores/)** antes de pedir.",
-        "**Descuidar la seguridad solar:** recuerda jamás mirar al Sol sin filtro frontal certificado ISO 12312-2."
+        "Deja el **25 mm** como punto de partida obligatorio; si tu telescopio supera los **1,000 mm** de focal, considera sumar un **32 mm** o **40 mm**.",
+        "Evita oculares por debajo de **12 mm** en refractores pequeños (**70–80 mm**) cuando observes galaxias, porque la pupila de salida cae por debajo de **1 mm** y la imagen se apaga.",
+        "Si quieres mejorar nitidez y comodidad ocular respecto a los Plössl básicos, evalúa un ocular **X-Cel LX** o un **Zoom 8–24 mm** compatibles con portaoculares de **1.25 pulgadas**."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar qué telescopio, ocular, lente de Barlow o adaptador de celular en Amazon resuelve exactamente tu caso? Pregúntale gratis a nuestro Asesor Astronómico IA."
+      "text": "Revisa las opciones de oculares de campo amplio, Zoom 8–24 mm y X-Cel LX en las tarjetas de Amazon de esta página, o consulta al Asesor IA para confirmar qué focales rinden mejor en tu telescopio."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué telescopios permiten aplicar mejor Cómo se ve la Galaxia de Andrómeda (M31) vista por el ojo humano cambiando entre ocular de 25 mm y ocular de 9 mm?",
-      "a": "Cualquier telescopio astronómico serio de 70 mm a 200 mm con enfocador estándar de 1.25\" (como Celestron StarSense, Sky-Watcher Heritage/Skymax, Gskyer 70/90 mm u Orion StarBlast)."
+      "q": "¿Por qué la Galaxia de Andrómeda se ve más oscura al poner el ocular de 9 mm?",
+      "a": "Porque el ojo percibe menos brillo superficial en objetos extensos cuando subes los aumentos y reduces la pupila de salida. El ocular de 9 mm concentra la luz en menos área del cielo y apaga el halo suave de Andrómeda, dejando visible solo el núcleo central."
     },
     {
-      "q": "¿Necesito comprar accesorios costosos desde el primer día?",
-      "a": "No. Todos los kits recomendados de Celestron, Sky-Watcher, Gskyer y Orion incluyen al menos dos oculares y buscador de fábrica para estrenarlos la primera noche. Solo conviene sumar un filtro lunar, ocular Plössl/Zoom 1.25\" o adaptador NexYZ cuando ya hayas dominado la Luna y quieras dar el siguiente salto."
+      "q": "¿Existe un ocular aún mejor que el de 25 mm para ver Andrómeda?",
+      "a": "Sí, los oculares Plössl de 32 mm (en portaoculares de 1.25 pulgadas) o los gran angulares de 2 pulgadas entre 30 mm y 38 mm ofrecen aún más campo real y luminosidad que el 25 mm de fábrica, permitiendo ver M31 junto a M32 y M110 con comodidad."
     },
     {
-      "q": "¿Dónde encuentro telescopios y accesorios compatibles verificados al mejor precio?",
-      "a": "En las tarjetas integradas de esta página tienes enlaces directos actualizados a Amazon Estados Unidos (amazon.com) con selector a Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "NASA Skywatching – Amateur Telescope & Moon Observation Guides",
-      "url": "https://science.nasa.gov/skywatching/"
+      "q": "¿Pasa lo mismo en la Luna o planetas al cambiar de 25 mm a 9 mm?",
+      "a": "Para la Luna, Júpiter y Saturno, cambiar de 25 mm a 9 mm es excelente porque son objetos pequeños y muy luminosos. Pero para nebulosas extensas y galaxias como M31, la regla se invierte y casi siempre gana el ocular de 25 mm o superior."
     }
   ],
   "related": [
-    "/que-se-puede-observar-luna-y-planetas/",
-    "/que-se-puede-observar-luna-y-planetas/observar-galaxia-de-andromeda-m31-expectativa-real-con-lente-de-barlow-2x/",
-    "/que-se-puede-observar-luna-y-planetas/observar-cumulo-globular-de-hercules-m13-telescopio-de-70mm/",
-    "/que-se-puede-observar-luna-y-planetas/observar-cumulo-globular-de-hercules-m13-telescopio-de-80mm/"
+    "/que-se-puede-observar-luna-y-planetas/observar-luna-llena-vs-cuarto-creciente-telescopio-de-130mm/",
+    "/que-se-puede-observar-luna-y-planetas/observar-luna-llena-vs-cuarto-creciente-ciudad-con-contaminacion-luminica/",
+    "/que-se-puede-observar-luna-y-planetas/observar-luna-llena-vs-cuarto-creciente-con-lente-de-barlow-2x/",
+    "/que-se-puede-observar-luna-y-planetas/observar-anillos-de-saturno-y-titan-telescopio-de-90mm-o-100mm/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/observar-galaxia-de-andromeda-m31-expectativa-real-ocular-25mm-vs-ocular-9mm.webp"
 }

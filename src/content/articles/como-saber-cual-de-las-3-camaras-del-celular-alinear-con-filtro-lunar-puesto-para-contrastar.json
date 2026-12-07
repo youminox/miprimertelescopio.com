@@ -4,141 +4,118 @@
   "path": "/astrofotografia-con-celular-para-principiantes/como-saber-cual-de-las-3-camaras-del-celular-alinear-con-filtro-lunar-puesto-para-contrastar/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como saber cual de las 3 camaras del celular alinear con filtro lunar puesto para contrastar",
   "title": "Cómo detectar cuál de las 3 cámaras traseras de tu celular alinear en el ocular sumando filtro lunar Neutral Density",
-  "seoTitle": "Cómo detectar cuál de las 3 cámaras traseras de tu celular alinear en el ocular sumando filtro lunar Neutral Density | MiPrimerTelescopio.com",
-  "metaDescription": "Guía práctica paso a paso sobre Cómo detectar cuál de las 3 cámaras traseras de tu celular alinear en el ocular sumando filtro lunar Neutral Density. Consejos de observación, apertura real y compatibilidad en Celestron, Sky-Watcher, Gskyer y Orion.",
-  "excerpt": "Explicación detallada sobre Cómo detectar cuál de las 3 cámaras traseras de tu celular alinear en el ocular sumando filtro lunar Neutral Density: tutorial móvil afocal sobre cómo detectar cuál de las 3 cámaras traseras de tu celular alinear en el ocular sumando filtro lunar Neutral Density.",
-  "quickAnswer": "Para dominar Cómo detectar cuál de las 3 cámaras traseras de tu celular alinear en el ocular sumando filtro lunar Neutral Density, revisa primero la apertura real de tu telescopio (70–200 mm), comienza siempre con tu ocular de menor aumento (20–25 mm) y confirma que cualquier mejora use el estándar de 1.25\" (31.7 mm). Siguiendo esta tutorial móvil afocal sobre cómo detectar cuál de las 3 cámaras traseras de tu celular alinear en el ocular sumando filtro lunar Neutral Density lograrás vistas claras desde casa en modelos Celestron, Sky-Watcher, Gskyer y Orion.",
-  "readingMinutes": 6,
+  "seoTitle": "Cómo detectar cuál de las 3 cámaras traseras de tu celular alinear en el ocular sumando filtro lunar Neutral Density | miprimertelescopio.com",
+  "metaDescription": "Cómo saber cuál de las 3 cámaras del celular alinear al usar filtro lunar Neutral Density sin perder el encuadre ni disparar el sensor incorrecto.",
+  "excerpt": "Aprende a detectar y mantener alineada la cámara principal 1x de tu celular al usar un filtro lunar Neutral Density, evitando que la caída de brillo active el sensor equivocado.",
+  "quickAnswer": "Para alinear tu celular con filtro lunar Neutral Density, identifica primero la cámara principal 1x en modo manual sin el filtro puesto. Centra el disco lunar brillante en el adaptador, bloquea el cambio automático de lente y recién entonces retira el ocular para enroscar el filtro ND13 o ND25 en el barrilete de 1.25 pulgadas.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial amateur astronomy photography, Side-profile silhouette and detail shot highlighting anodized optical tube, coated lens and mount: smartphone mounted cleanly over telescope eyepiece with crisp Moon photography preview and Bluetooth shutter, on a modern city apartment balcony beside a folding chair and star planisphere, warm sunset golden-hour light streaming onto an apartment terrace. Photorealistic multi-coated glass lenses, anodized metal tubes, natural lighting, no text, no letters, no logos, no watermarks.",
+    "prompt": "Split comparison composition showing two complementary setups side by side: realistic scene illustrating 'Cómo detectar cuál de las 3 cámaras traseras de tu celular alinear en el ocular sumando filtro lunar Neutral Density' (como saber cual de las 3 camaras del celular alinear con filtro lunar puesto para contrastar) for miprimertelescopio.com, featuring equipment in terracotta copper accent with matte slate body, in a well-organized domestic utility area with natural plants nearby, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo detectar cuál de las 3 cámaras traseras de tu celular alinear en el ocular sumando filtro lunar Neutral Density"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender a fondo **Cómo detectar cuál de las 3 cámaras traseras de tu celular alinear en el ocular sumando filtro lunar Neutral Density** marca la diferencia entre abandonar un telescopio en el clóset o disfrutar noches inolvidables mirando la Luna, Saturno y Júpiter desde casa. En **MiPrimerTelescopio.com** elaboramos esta **tutorial móvil afocal sobre cómo detectar cuál de las 3 cámaras traseras de tu celular alinear en el ocular sumando filtro lunar Neutral Density** pensada para aficionados que usan o piensan comprar equipos **Celestron, Sky-Watcher, Gskyer u Orion** en **Amazon Estados Unidos**."
+      "text": "Enroscar un filtro lunar **Neutral Density (ND13 o ND25)** en el barrilete de **1.25 pulgadas** es la forma más limpia de domar el resplandor de la Luna casi llena y recuperar contraste en los mares basálticos. Sin embargo, al reducir la transmisión de luz entre un **75 %** y un **87 %**, el módulo multicámara del teléfono suele confundirse: al ver menos brillo en la vista previa, el software intenta compensar cambiando de lente o activando el modo noche. Antes de culpar al filtro, repasa los principios básicos en el [hub de astrofotografía con celular para principiantes](/astrofotografia-con-celular-para-principiantes/)."
     },
     {
       "type": "h2",
-      "text": "Claves ópticas y prácticas sobre Cómo detectar cuál de las 3 cámaras traseras de tu celular alinear en el ocular sumando filtro lunar Neutral Density"
+      "text": "Cómo afecta un filtro Neutral Density a la detección de las tres cámaras traseras"
     },
     {
       "type": "p",
-      "text": "Al aplicar correctamente esta **tutorial móvil afocal sobre cómo detectar cuál de las 3 cámaras traseras de tu celular alinear en el ocular sumando filtro lunar Neutral Density**, es fundamental considerar cuatro variables juntas: la **apertura real en milímetros (`70 mm`, `80 mm`, `114 mm`, `130 mm` o `150–200 mm`)**, el **aumento útil (`distancia focal del tubo ÷ ocular`, nunca más de `2× apertura`)**, la **estabilidad de la montura en tu espacio disponible** y la **compatibilidad `1.25\"`/`2\"` de oculares, Barlow, buscadores, adaptadores de celular y estuches**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla práctica de principiante antes de observar",
-      "text": "Empieza siempre apuntando con el ocular de número más alto (25 mm o 20 mm), ya que ofrece la vista más amplia, luminosa y fácil de enfocar. Solo cuando el astro esté centrado en el medio cambia al ocular de 10 mm o añade la Barlow 2x."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica en Celestron, Sky-Watcher, Gskyer y Orion"
+      "text": "El sensor principal **1x** cuenta con mayor tamaño de píxel y apertura más luminosa (**f/1.6**–**f/1.8**) que el ultra gran angular o el teleobjetivo. Cuando colocas un filtro lunar ND, el círculo proyectado por el ocular sigue ahí, pero mucho más tenue. Si intentas localizar la cámara correcta con el filtro ya puesto y en total oscuridad, las cámaras secundarias muestran una pantalla prácticamente negra que hace pensar que el adaptador está mal colocado. Por ello, conviene dominar primero el ajuste mecánico con un [adaptador de 3 ejes tipo NexYZ](/astrofotografia-con-celular-para-principiantes/errores-tipicos-al-colocar-adaptador-celular-sobre-ocular-usando-adaptador-de-3-ejes-nexyz/)."
     },
     {
       "type": "table",
-      "caption": "Compatibilidad y referencia práctica aplicada a Cómo detectar cuál de las 3 cámaras traseras de tu celular alinear en el ocular sumando filtro lunar Neutral Density",
       "headers": [
-        "Marca y Serie Principal",
-        "Modelos Referentes en Amazon EE. UU.",
-        "Qué Se Observa y Montaje",
-        "Estándar y Mejora Compatible"
+        "Filtro instalado",
+        "Transmisión de luz aproximada",
+        "Reacción típica del celular en automático",
+        "Solución en la alineación"
       ],
       "rows": [
         [
-          "**Celestron**",
-          "[StarSense LT 80AZ](/telescopios-celestron/celestron-starsense-explorer-lt-80az-resena-que-se-ve-y-accesorios/) · AstroMaster 90AZ · NexStar 4SE/6SE",
-          "Cráteres lunares, Saturno y Júpiter con guiado por app o GoTo; armado rápido sin colimar en refractores",
-          "1.25\" universal · Zoom 8–24 mm, X-Cel LX, Barlow Omni 2x y NexYZ"
+          "Sin filtro lunar",
+          "100 %",
+          "Detecta el disco rápido pero sobreexpone cráteres",
+          "Alinear primero la lente 1x con luz clara"
         ],
         [
-          "**Sky-Watcher**",
-          "[Heritage 130P](/telescopios-sky-watcher/sky-watcher-heritage-130p-dobsoniano-mesa-resena-y-compatibilidad/) / 150P · Virtuoso GTi · Classic 200P · Skymax 127",
-          "Máxima apertura para departamento (mesa plegable en 1 min) y detalles planetarios/nebulosas",
-          "1.25\" (y 2\" en Classic 200P) · Ocular 6mm 66°, colimador Cheshire y escudo anti-luz"
+          "ND25 (25 % transmisión)",
+          "25 %",
+          "Aumenta ISO y puede activar modo macro/noche",
+          "Bloquear lente 1x antes de enroscar el filtro"
         ],
         [
-          "**Gskyer**",
-          "[Gskyer AZ70400 (70mm)](/telescopios-gskyer-y-orion/gskyer-az70400-telescopio-70mm-resena-honesta-y-mejoras/) · AZ80400 · AZ90600",
-          "Kits económicos con mochila ideales para Luna y primeras vistas planetarias de regalo",
-          "1.25\" estándar · Conviene mejorar el ocular básico con Plössl 9mm/15mm y filtro lunar"
-        ],
-        [
-          "**Orion**",
-          "[StarBlast 4.5 (114mm)](/telescopios-gskyer-y-orion/orion-starblast-4-5-astro-reflector-resena-familia-y-planetas/) · SkyScanner 100mm · SkyQuest XT6/XT8",
-          "Base de mesa prearmada muy firme para familias y balcones sin vibración de trípodes débiles",
-          "1.25\" estándar · Excelente pareja con Shorty 2x Barlow y buscador EZ Finder II"
+          "ND13 (13 % transmisión)",
+          "13 %",
+          "Pantalla muy tenue; dificulta encontrar el haz a ciegas",
+          "Centrar en 1x sin filtro y luego enroscar ND13"
         ]
-      ]
+      ],
+      "caption": "Respuesta de las cámaras del smartphone al usar filtro lunar ND13 o ND25"
     },
     {
       "type": "h2",
-      "text": "Guía paso a paso: Cómo detectar cuál de las 3 cámaras traseras de tu celular alinear en el ocular sumando filtro lunar Neutral Density"
+      "text": "Truco en tres pasos para no perder la alineación al añadir el filtro lunar"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Verifica el diámetro del enfocador y las condiciones del cielo",
-          "text": "Comprueba si tu equipo usa enfocador de 1.25\" (31.7 mm) o suma 2\" (50.8 mm), deja aclimatar el tubo 15–30 minutos al aire libre y evita mirar a través de ventanas cerradas o sobre techos calientes."
+          "name": "Detecta y centra la lente 1x sin el filtro roscado",
+          "text": "Identifica la cámara principal **1x** tapando cada lente en casa, monta el teléfono en el adaptador sobre el ocular limpio y centra la Luna brillante hasta ver el disco nítido en pantalla."
         },
         {
-          "name": "Aplica el ajuste óptimo de ocular, enfoque o adaptador",
-          "text": "Sigue los criterios de esta tutorial móvil afocal sobre cómo detectar cuál de las 3 cámaras traseras de tu celular alinear en el ocular sumando filtro lunar Neutral Density, moviendo la rueda de enfoque con toques suaves hasta lograr estrellas puntuales como alfileres antes de juzgar la nitidez."
+          "name": "Bloquea el sensor antes de atenuar la luz",
+          "text": "Activa el modo Pro o bloquea el cambio de cámara en tu teléfono para que la reducción posterior de brillo no fuerce un salto al sensor ultra gran angular."
         },
         {
-          "name": "Evalúa si necesitas sumar un accesorio compatible",
-          "text": "Si notas reflejo molesto en la Luna usa un filtro lunar 1.25\"; si el campo se queda corto mejora el ocular de serie con un Plössl/Zoom; y para fotos lunares estables fija el teléfono con un adaptador de 3 ejes."
+          "name": "Retira el ocular con el adaptador unido y enrosca el filtro ND",
+          "text": "Afloja el tornillo del portaocular, saca el conjunto ocular + adaptador manteniendo la alineación intacta, enrosca el filtro **ND13** o **ND25** en la rosca inferior de **1.25 pulgadas** y vuelve a insertarlo."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que frustran a principiantes (y cómo evitarlos)"
+      "text": "Evita confundir el reflejo verdoso del filtro con la pupila de salida"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Forzar aumentos imposibles desde la primera noche:** usar un ocular de 4 mm combinado con Barlow 3x oscurece y emborrona Saturno hasta volverlo imposible de seguir. Consulta nuestra guía de **[apertura real vs aumentos](/apertura-aumentos-y-tipos-de-telescopios/apertura-real-vs-aumento-falso-675x-como-calcular-aumentos/)**.",
-        "**Comprar accesorios sin revisar compatibilidad física:** revisa nuestra guía de **[compatibilidad de oculares, Barlow, buscadores, adaptadores y estuches](/compatibilidad-de-oculares-barlow-y-accesorios/guia-compatibilidad-oculares-1-25-y-2-pulgadas-barlow-y-adaptadores/)** antes de pedir.",
-        "**Descuidar la seguridad solar:** recuerda jamás mirar al Sol sin filtro frontal certificado ISO 12312-2."
-      ]
+      "type": "callout",
+      "variant": "tip",
+      "text": "Los filtros lunares recubiertos pueden generar un pequeño reflejo fantasma verdoso o grisáceo sobre la lente secundaria si el teléfono queda descentrado. Si observas una mancha tenue desplazada y no el disco lunar nítido, verifica que el orificio del soporte esté exactamente frente a la cámara **1x** y no frente al teleobjetivo. Si trabajas con tubos reflectores cortos o con **Zoom 8–24 mm**, revisa también cómo evitar el viñeteo en [combinación Zoom 8–24 mm y Barlow 2x](/astrofotografia-con-celular-para-principiantes/errores-tipicos-al-colocar-adaptador-celular-sobre-ocular-con-ocular-zoom-8-24mm-y-barlow/).",
+      "title": "Alinea primero sin filtro y enrosca después"
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar qué telescopio, ocular, lente de Barlow o adaptador de celular en Amazon resuelve exactamente tu caso? Pregúntale gratis a nuestro Asesor Astronómico IA."
+      "text": "Encuentra filtros lunares Neutral Density de 1.25 pulgadas y adaptadores de precisión en las tarjetas de Amazon integradas, o consulta a nuestro Asesor IA qué densidad (ND13 o ND25) conviene según la apertura de tu telescopio."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué telescopios permiten aplicar mejor Cómo detectar cuál de las 3 cámaras traseras de tu celular alinear en el ocular sumando filtro lunar Neutral Density?",
-      "a": "Cualquier telescopio astronómico serio de 70 mm a 200 mm con enfocador estándar de 1.25\" (como Celestron StarSense, Sky-Watcher Heritage/Skymax, Gskyer 70/90 mm u Orion StarBlast)."
+      "q": "¿Por qué es más difícil encontrar la cámara correcta con el filtro lunar ya puesto?",
+      "a": "Porque al atenuar hasta un 87 % del brillo lunar, el software en modo automático interpreta oscuridad y puede cambiar de cámara o activar exposiciones largas borrosas mientras buscas el centro óptico."
     },
     {
-      "q": "¿Necesito comprar accesorios costosos desde el primer día?",
-      "a": "No. Todos los kits recomendados de Celestron, Sky-Watcher, Gskyer y Orion incluyen al menos dos oculares y buscador de fábrica para estrenarlos la primera noche. Solo conviene sumar un filtro lunar, ocular Plössl/Zoom 1.25\" o adaptador NexYZ cuando ya hayas dominado la Luna y quieras dar el siguiente salto."
+      "q": "¿Aplica el mismo truco si uso un filtro lunar polarizador variable?",
+      "a": "Sí, tanto los filtros ND13/ND25 como los polarizadores variables reducen la luz que llega al sensor. Centrar primero la lente 1x sin filtro y enroscarlo después en el barrilete resuelve el problema por completo."
     },
     {
-      "q": "¿Dónde encuentro telescopios y accesorios compatibles verificados al mejor precio?",
-      "a": "En las tarjetas integradas de esta página tienes enlaces directos actualizados a Amazon Estados Unidos (amazon.com) con selector a Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "NASA Skywatching – Amateur Telescope & Moon Observation Guides",
-      "url": "https://science.nasa.gov/skywatching/"
+      "q": "¿Qué hago si mi celular sigue cambiando de lente al poner el filtro ND25?",
+      "a": "Debes centrar manualmente la lente 1x en el adaptador y activar el modo Pro/Manual o el bloqueo de macro para que la app no cambie de cámara por falta de luz."
     }
   ],
   "related": [
-    "/astrofotografia-con-celular-para-principiantes/",
-    "/astrofotografia-con-celular-para-principiantes/que-se-puede-fotografiar-con-exposicion-larga-10s-en-telescopio-con-filtro-lunar-puesto-para-contrastar/",
-    "/astrofotografia-con-celular-para-principiantes/que-se-puede-fotografiar-con-exposicion-larga-10s-en-telescopio-sin-deslizar-el-enfocador-por-el-peso/",
-    "/astrofotografia-con-celular-para-principiantes/que-se-puede-fotografiar-con-exposicion-larga-10s-en-telescopio-durante-cuarto-creciente-y-eclipse-lunar/"
+    "/astrofotografia-con-celular-para-principiantes/como-fotografiar-manchas-solares-seguras-con-filtro-iso-desde-el-balcon-de-casa-en-minutos/",
+    "/astrofotografia-con-celular-para-principiantes/errores-tipicos-al-colocar-adaptador-celular-sobre-ocular-usando-adaptador-de-3-ejes-nexyz/",
+    "/astrofotografia-con-celular-para-principiantes/errores-tipicos-al-colocar-adaptador-celular-sobre-ocular-en-dobsonianos-heritage-130p-y-150p/",
+    "/astrofotografia-con-celular-para-principiantes/errores-tipicos-al-colocar-adaptador-celular-sobre-ocular-con-ocular-zoom-8-24mm-y-barlow/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-saber-cual-de-las-3-camaras-del-celular-alinear-con-filtro-lunar-puesto-para-contrastar.webp"
 }

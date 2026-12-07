@@ -4,141 +4,104 @@
   "path": "/astrofotografia-con-celular-para-principiantes/como-bajar-iso-y-velocidad-para-no-quemar-la-luna-con-ocular-de-25mm-o-20mm/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como bajar iso y velocidad para no quemar la luna con ocular de 25mm o 20mm",
   "title": "Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sobre oculares cómodos de 20–25 mm",
-  "seoTitle": "Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sobre oculares cómodos de 20–25 mm | MiPrimerTelescopio.com",
-  "metaDescription": "Guía práctica paso a paso sobre Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sobre oculares cómodos de 20–25 mm. Consejos de observación, apertura real y compatibilidad en Celestron, Sky-Watcher, Gskyer y Orion.",
-  "excerpt": "Explicación detallada sobre Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sobre oculares cómodos de 20–25 mm: tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición sobre oculares cómodos de 20–25 mm.",
-  "quickAnswer": "Para dominar Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sobre oculares cómodos de 20–25 mm, revisa primero la apertura real de tu telescopio (70–200 mm), comienza siempre con tu ocular de menor aumento (20–25 mm) y confirma que cualquier mejora use el estándar de 1.25\" (31.7 mm). Siguiendo esta tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición sobre oculares cómodos de 20–25 mm lograrás vistas claras desde casa en modelos Celestron, Sky-Watcher, Gskyer y Orion.",
-  "readingMinutes": 6,
+  "seoTitle": "Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sobre oculares cómodos de 20–25 mm | miprimertelescopio.com",
+  "metaDescription": "Cómo bajar ISO y velocidad manual usando oculares de 20 mm o 25 mm para fotografiar la Luna completa sin zonas blancas ni sobreexposición.",
+  "excerpt": "Aprende por qué los oculares de 20–25 mm saturan el sensor del celular y cómo bajar el ISO y acelerar la obturación para fotografiar la Luna completa con gran nitidez.",
+  "quickAnswer": "Los oculares de **20 mm y 25 mm** entregan una pupila de salida muy brillante que quema la Luna si disparas en automático. Fija el **ISO en 50 o 100**, activa la **medición puntual** sobre la superficie iluminada y usa velocidades entre **1/250 s y 1/1000 s** para obtener el disco lunar completo y nítido.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial amateur astronomy photography, Oblique desk photography with soft optical reflections and crisp glass textures: smartphone mounted cleanly over telescope eyepiece with crisp Moon photography preview and Bluetooth shutter, next to a compact collapsible tabletop Dobsonian base on a steady terrace table, soft diffused overcast terrace daylight with natural optical color fidelity. Photorealistic multi-coated glass lenses, anodized metal tubes, natural lighting, no text, no letters, no logos, no watermarks.",
+    "prompt": "Side-profile technical detail shot on 85mm prime lens: realistic scene illustrating 'Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sobre oculares cómodos de 20–25 mm' (como bajar iso y velocidad para no quemar la luna con ocular de 25mm o 20mm) for miprimertelescopio.com, featuring equipment in graphite gray with subtle amber indicator details, in a bright family home interior with clean architectural lines, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sobre oculares cómodos de 20–25 mm"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender a fondo **Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sobre oculares cómodos de 20–25 mm** marca la diferencia entre abandonar un telescopio en el clóset o disfrutar noches inolvidables mirando la Luna, Saturno y Júpiter desde casa. En **MiPrimerTelescopio.com** elaboramos esta **tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición sobre oculares cómodos de 20–25 mm** pensada para aficionados que usan o piensan comprar equipos **Celestron, Sky-Watcher, Gskyer u Orion** en **Amazon Estados Unidos**."
+      "text": "Los oculares de **20 mm y 25 mm** que vienen de serie en casi todos los telescopios de iniciación —desde el **Celestron StarSense Explorer LT 80AZ** hasta el **Sky-Watcher Heritage 130P**— ofrecen una pupila de salida generosa y un alivio ocular muy cómodo. Sin embargo, esa misma amplitud entrega una imagen extremadamente brillante al sensor del celular, haciendo que la Luna llena o el cuarto creciente se quemen al instante si no domas el **ISO** y la **velocidad de obturación**. Si aún luchas con el brillo general, repasa primero [cómo sacar fotos a la Luna sin que salga quemada y borrosa](/astrofotografia-con-celular-para-principiantes/como-sacar-fotos-a-la-luna-con-celular-y-adaptador-sin-quemarla/)."
     },
     {
       "type": "h2",
-      "text": "Claves ópticas y prácticas sobre Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sobre oculares cómodos de 20–25 mm"
-    },
-    {
-      "type": "p",
-      "text": "Al aplicar correctamente esta **tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición sobre oculares cómodos de 20–25 mm**, es fundamental considerar cuatro variables juntas: la **apertura real en milímetros (`70 mm`, `80 mm`, `114 mm`, `130 mm` o `150–200 mm`)**, el **aumento útil (`distancia focal del tubo ÷ ocular`, nunca más de `2× apertura`)**, la **estabilidad de la montura en tu espacio disponible** y la **compatibilidad `1.25\"`/`2\"` de oculares, Barlow, buscadores, adaptadores de celular y estuches**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla práctica de principiante antes de observar",
-      "text": "Empieza siempre apuntando con el ocular de número más alto (25 mm o 20 mm), ya que ofrece la vista más amplia, luminosa y fácil de enfocar. Solo cuando el astro esté centrado en el medio cambia al ocular de 10 mm o añade la Barlow 2x."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica en Celestron, Sky-Watcher, Gskyer y Orion"
+      "text": "Por qué un ocular de 20–25 mm entrega tanta luz al sensor"
     },
     {
       "type": "table",
-      "caption": "Compatibilidad y referencia práctica aplicada a Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sobre oculares cómodos de 20–25 mm",
       "headers": [
-        "Marca y Serie Principal",
-        "Modelos Referentes en Amazon EE. UU.",
-        "Qué Se Observa y Montaje",
-        "Estándar y Mejora Compatible"
+        "Ocular utilizado",
+        "Luminosidad aparente",
+        "ISO ideal",
+        "Velocidad de obturación"
       ],
       "rows": [
         [
-          "**Celestron**",
-          "[StarSense LT 80AZ](/telescopios-celestron/celestron-starsense-explorer-lt-80az-resena-que-se-ve-y-accesorios/) · AstroMaster 90AZ · NexStar 4SE/6SE",
-          "Cráteres lunares, Saturno y Júpiter con guiado por app o GoTo; armado rápido sin colimar en refractores",
-          "1.25\" universal · Zoom 8–24 mm, X-Cel LX, Barlow Omni 2x y NexYZ"
+          "25 mm (estándar en kits)",
+          "Muy alta (pupila amplia)",
+          "50 – 100",
+          "1/320 s – 1/1000 s"
         ],
         [
-          "**Sky-Watcher**",
-          "[Heritage 130P](/telescopios-sky-watcher/sky-watcher-heritage-130p-dobsoniano-mesa-resena-y-compatibilidad/) / 150P · Virtuoso GTi · Classic 200P · Skymax 127",
-          "Máxima apertura para departamento (mesa plegable en 1 min) y detalles planetarios/nebulosas",
-          "1.25\" (y 2\" en Classic 200P) · Ocular 6mm 66°, colimador Cheshire y escudo anti-luz"
-        ],
-        [
-          "**Gskyer**",
-          "[Gskyer AZ70400 (70mm)](/telescopios-gskyer-y-orion/gskyer-az70400-telescopio-70mm-resena-honesta-y-mejoras/) · AZ80400 · AZ90600",
-          "Kits económicos con mochila ideales para Luna y primeras vistas planetarias de regalo",
-          "1.25\" estándar · Conviene mejorar el ocular básico con Plössl 9mm/15mm y filtro lunar"
-        ],
-        [
-          "**Orion**",
-          "[StarBlast 4.5 (114mm)](/telescopios-gskyer-y-orion/orion-starblast-4-5-astro-reflector-resena-familia-y-planetas/) · SkyScanner 100mm · SkyQuest XT6/XT8",
-          "Base de mesa prearmada muy firme para familias y balcones sin vibración de trípodes débiles",
-          "1.25\" estándar · Excelente pareja con Shorty 2x Barlow y buscador EZ Finder II"
+          "20 mm (imagen erecta o Plössl)",
+          "Alta",
+          "50 – 100",
+          "1/250 s – 1/800 s"
         ]
-      ]
+      ],
+      "caption": "Relación entre ocular de baja potencia, pupila de salida y parámetros manuales en el celular"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Al usar un ocular de **25 mm** en un telescopio corto, el disco lunar ocupa solo una porción central del campo negro. Si dejas la medición matricial activada, el celular intenta iluminar todo ese anillo negro alrededor de la Luna y dispara la exposición hasta quemar el disco completo. Cambia siempre a **medición puntual** o ajusta manualmente el **ISO a 50–100** y la velocidad por encima de **1/320 s** antes de disparar. Recuerda además cuidar la tensión de la abrazadera revisando los [errores típicos al equilibrar el peso del teléfono en el tubo](/astrofotografia-con-celular-para-principiantes/errores-tipicos-al-colocar-adaptador-celular-sobre-ocular-sin-deslizar-el-enfocador-por-el-peso/).",
+      "title": "El peligro del fondo negro alrededor del disco lunar"
     },
     {
       "type": "h2",
-      "text": "Guía paso a paso: Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sobre oculares cómodos de 20–25 mm"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Verifica el diámetro del enfocador y las condiciones del cielo",
-          "text": "Comprueba si tu equipo usa enfocador de 1.25\" (31.7 mm) o suma 2\" (50.8 mm), deja aclimatar el tubo 15–30 minutos al aire libre y evita mirar a través de ventanas cerradas o sobre techos calientes."
-        },
-        {
-          "name": "Aplica el ajuste óptimo de ocular, enfoque o adaptador",
-          "text": "Sigue los criterios de esta tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición sobre oculares cómodos de 20–25 mm, moviendo la rueda de enfoque con toques suaves hasta lograr estrellas puntuales como alfileres antes de juzgar la nitidez."
-        },
-        {
-          "name": "Evalúa si necesitas sumar un accesorio compatible",
-          "text": "Si notas reflejo molesto en la Luna usa un filtro lunar 1.25\"; si el campo se queda corto mejora el ocular de serie con un Plössl/Zoom; y para fotos lunares estables fija el teléfono con un adaptador de 3 ejes."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que frustran a principiantes (y cómo evitarlos)"
+      "text": "Pasos para exponer con precisión sobre oculares de 20–25 mm"
     },
     {
       "type": "ul",
       "items": [
-        "**Forzar aumentos imposibles desde la primera noche:** usar un ocular de 4 mm combinado con Barlow 3x oscurece y emborrona Saturno hasta volverlo imposible de seguir. Consulta nuestra guía de **[apertura real vs aumentos](/apertura-aumentos-y-tipos-de-telescopios/apertura-real-vs-aumento-falso-675x-como-calcular-aumentos/)**.",
-        "**Comprar accesorios sin revisar compatibilidad física:** revisa nuestra guía de **[compatibilidad de oculares, Barlow, buscadores, adaptadores y estuches](/compatibilidad-de-oculares-barlow-y-accesorios/guia-compatibilidad-oculares-1-25-y-2-pulgadas-barlow-y-adaptadores/)** antes de pedir.",
-        "**Descuidar la seguridad solar:** recuerda jamás mirar al Sol sin filtro frontal certificado ISO 12312-2."
+        "Coloca el ocular de **25 mm o 20 mm** y enfoca a simple vista antes de montar el adaptador.",
+        "Alinea la cámara principal evitando el cambio automático de lente, tal como explicamos en [cómo alinear las cámaras con adaptador de 3 ejes NexYZ](/astrofotografia-con-celular-para-principiantes/como-saber-cual-de-las-3-camaras-del-celular-alinear-usando-adaptador-de-3-ejes-nexyz/).",
+        "En modo Pro, baja el **ISO al mínimo (50 o 100)** y bloquea el enfoque del teléfono en infinito.",
+        "Sube la velocidad progresivamente desde **1/250 s** hasta que el terminador muestre relieve nítido y las zonas claras no parpadeen en la alerta de altas luces."
       ]
     },
     {
+      "type": "h2",
+      "text": "Cómo aprovechar el recorte óptico sin perder exposición correcta"
+    },
+    {
+      "type": "p",
+      "text": "Una técnica muy efectiva sobre oculares de **25 mm** consiste en capturar la Luna completa perfectamente expuesta a **ISO 50** y **1/500 s** en formato RAW o máxima resolución, y luego hacer un ligero recorte en edición en lugar de forzar el zoom digital antes de disparar. Así conservas la máxima velocidad de obturación, evitas fotos trepidadas y obtienes una imagen nítida tanto en refractores como en reflectores; puedes comprobar cómo alinear el sensor en tubos de espejo en nuestra guía para [Dobsonianos Heritage 130P y 150P](/astrofotografia-con-celular-para-principiantes/como-saber-cual-de-las-3-camaras-del-celular-alinear-en-dobsonianos-heritage-130p-y-150p/)."
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar qué telescopio, ocular, lente de Barlow o adaptador de celular en Amazon resuelve exactamente tu caso? Pregúntale gratis a nuestro Asesor Astronómico IA."
+      "text": "Descubre los oculares Plössl de 20 mm y 25 mm compatibles con tu telescopio en las tarjetas de Amazon integradas en esta página, o pide consejo a nuestro Asesor IA sobre adaptadores cómodos para tu celular."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué telescopios permiten aplicar mejor Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sobre oculares cómodos de 20–25 mm?",
-      "a": "Cualquier telescopio astronómico serio de 70 mm a 200 mm con enfocador estándar de 1.25\" (como Celestron StarSense, Sky-Watcher Heritage/Skymax, Gskyer 70/90 mm u Orion StarBlast)."
+      "q": "¿Por qué la Luna se quema más fácil con el ocular de 25 mm que con el de 10 mm?",
+      "a": "Porque tienen poca ampliación y generan una pupila de salida muy ancha, concentrando toda la luz captada por el telescopio en un disco pequeño y extremadamente brillante para el sensor del teléfono."
     },
     {
-      "q": "¿Necesito comprar accesorios costosos desde el primer día?",
-      "a": "No. Todos los kits recomendados de Celestron, Sky-Watcher, Gskyer y Orion incluyen al menos dos oculares y buscador de fábrica para estrenarlos la primera noche. Solo conviene sumar un filtro lunar, ocular Plössl/Zoom 1.25\" o adaptador NexYZ cuando ya hayas dominado la Luna y quieras dar el siguiente salto."
+      "q": "¿Conviene usar zoom digital 2x o 3x sobre el ocular de 25 mm para que la Luna ocupe más pantalla?",
+      "a": "No uses el zoom digital del celular al fotografiar; es mejor fijar ISO 50–100 y 1/500 s con el 1x nativo de la cámara principal y recortar después, o cambiar a un ocular de menor milimetraje si buscas más detalle."
     },
     {
-      "q": "¿Dónde encuentro telescopios y accesorios compatibles verificados al mejor precio?",
-      "a": "En las tarjetas integradas de esta página tienes enlaces directos actualizados a Amazon Estados Unidos (amazon.com) con selector a Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "NASA Skywatching – Amateur Telescope & Moon Observation Guides",
-      "url": "https://science.nasa.gov/skywatching/"
+      "q": "¿Puedo fotografiar la Luna entera en una sola toma con el ocular de 25 mm?",
+      "a": "Sí, con un ocular de 20 o 25 mm en telescopios de 650 mm a 1,000 mm de focal la Luna cabe entera en el encuadre, lo que facilita medir la luz y obtener un mosaico natural en una sola toma."
     }
   ],
   "related": [
-    "/astrofotografia-con-celular-para-principiantes/",
-    "/astrofotografia-con-celular-para-principiantes/como-fotografiar-manchas-solares-seguras-con-filtro-iso-con-ocular-de-25mm-o-20mm/",
-    "/astrofotografia-con-celular-para-principiantes/como-fotografiar-manchas-solares-seguras-con-filtro-iso-con-ocular-zoom-8-24mm-y-barlow/",
-    "/astrofotografia-con-celular-para-principiantes/como-fotografiar-manchas-solares-seguras-con-filtro-iso-con-filtro-lunar-puesto-para-contrastar/"
+    "/astrofotografia-con-celular-para-principiantes/errores-tipicos-al-colocar-adaptador-celular-sobre-ocular-sin-deslizar-el-enfocador-por-el-peso/",
+    "/astrofotografia-con-celular-para-principiantes/como-sacar-fotos-a-la-luna-con-celular-y-adaptador-sin-quemarla/",
+    "/astrofotografia-con-celular-para-principiantes/como-saber-cual-de-las-3-camaras-del-celular-alinear-usando-adaptador-de-3-ejes-nexyz/",
+    "/astrofotografia-con-celular-para-principiantes/como-saber-cual-de-las-3-camaras-del-celular-alinear-en-dobsonianos-heritage-130p-y-150p/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-bajar-iso-y-velocidad-para-no-quemar-la-luna-con-ocular-de-25mm-o-20mm.webp"
 }

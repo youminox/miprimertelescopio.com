@@ -4,141 +4,122 @@
   "path": "/observacion-desde-casa-balcon-y-ciudad/como-medir-el-balcon-para-que-no-choque-el-tubo-largo-aprovechando-apps-planetario-stellarium-movil/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como medir el balcon para que no choque el tubo largo aprovechando apps planetario stellarium movil",
   "title": "Cómo medir el ancho de tu balcón antes de elegir un tubo largo frente a uno corto apoyándote en apps gratuitas como Stellarium",
-  "seoTitle": "Cómo medir el ancho de tu balcón antes de elegir un tubo largo frente a uno corto apoyándote en apps gratuitas como Stellarium | MiPrimerTelescopio.com",
-  "metaDescription": "Guía práctica paso a paso sobre Cómo medir el ancho de tu balcón antes de elegir un tubo largo frente a uno corto apoyándote en apps gratuitas como Stellarium. Consejos de observación, apertura real y compatibilidad en Celestron, Sky-Watcher, Gskyer y Orion.",
-  "excerpt": "Explicación detallada sobre Cómo medir el ancho de tu balcón antes de elegir un tubo largo frente a uno corto apoyándote en apps gratuitas como Stellarium: solución práctica para cómo medir el ancho de tu balcón antes de elegir un tubo largo frente a uno corto apoyándote en apps gratuitas como Stellarium.",
-  "quickAnswer": "Para dominar Cómo medir el ancho de tu balcón antes de elegir un tubo largo frente a uno corto apoyándote en apps gratuitas como Stellarium, revisa primero la apertura real de tu telescopio (70–200 mm), comienza siempre con tu ocular de menor aumento (20–25 mm) y confirma que cualquier mejora use el estándar de 1.25\" (31.7 mm). Siguiendo esta solución práctica para cómo medir el ancho de tu balcón antes de elegir un tubo largo frente a uno corto apoyándote en apps gratuitas como Stellarium lograrás vistas claras desde casa en modelos Celestron, Sky-Watcher, Gskyer y Orion.",
+  "seoTitle": "Cómo medir el ancho de tu balcón antes de elegir un tubo largo frente a uno corto apoyándote en apps gratuitas como Stellarium | miprimertelescopio.com",
+  "metaDescription": "Combina Stellarium móvil y cinta métrica para saber si un tubo largo choca en tu balcón según el arco real de planetas y estrellas desde casa.",
+  "excerpt": "Usa Stellarium móvil y una varilla de prueba para medir en qué ángulos reales de tu balcón chocaría un tubo largo antes de elegir telescopio.",
+  "quickAnswer": "Usa Stellarium móvil en tu balcón para anotar el acimut y la altura mínima en grados donde ves cielo libre, y luego prueba esos ángulos con una varilla de 95 cm frente a otra de 45 cm. Si al apuntar entre 15° y 35° la varilla larga toca la pared o el vidrio, necesitas un tubo corto.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial amateur astronomy photography, Eye-level realistic home astronomy action photograph with authentic hands-on framing: telescopes stored neatly inside a bright apartment corner beside a folded tripod and eyepiece pouch, on a solid wooden patio table facing a clear waxing crescent Moon above the horizon, soft diffused overcast terrace daylight with natural optical color fidelity. Photorealistic multi-coated glass lenses, anodized metal tubes, natural lighting, no text, no letters, no logos, no watermarks.",
+    "prompt": "Diagonal isometric product-in-use composition in modern home setting: realistic scene illustrating 'Cómo medir el ancho de tu balcón antes de elegir un tubo largo frente a uno corto apoyándote en apps gratuitas como Stellarium' (como medir el balcon para que no choque el tubo largo aprovechando apps planetario stellarium movil) for miprimertelescopio.com, featuring equipment in matte charcoal black with brushed aluminum accents, on a matte dark-gray technical mat with measuring tools nearby, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo medir el ancho de tu balcón antes de elegir un tubo largo frente a uno corto apoyándote en apps gratuitas como Stellarium"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender a fondo **Cómo medir el ancho de tu balcón antes de elegir un tubo largo frente a uno corto apoyándote en apps gratuitas como Stellarium** marca la diferencia entre abandonar un telescopio en el clóset o disfrutar noches inolvidables mirando la Luna, Saturno y Júpiter desde casa. En **MiPrimerTelescopio.com** elaboramos esta **solución práctica para cómo medir el ancho de tu balcón antes de elegir un tubo largo frente a uno corto apoyándote en apps gratuitas como Stellarium** pensada para aficionados que usan o piensan comprar equipos **Celestron, Sky-Watcher, Gskyer u Orion** en **Amazon Estados Unidos**."
+      "text": "Medir un balcón con cinta métrica te dice si el telescopio cabe físicamente, pero no te muestra qué porción del cielo es visible ni en qué ángulos exactos va a trabajar el tubo. Al combinar la cinta métrica con la app gratuita **Stellarium** en tu celular (usando la brújula y el modo de sensores), puedes simular la trayectoria de la Luna, Júpiter y Saturno desde tu propia baranda antes de decidir entre un tubo largo y uno corto."
     },
     {
       "type": "h2",
-      "text": "Claves ópticas y prácticas sobre Cómo medir el ancho de tu balcón antes de elegir un tubo largo frente a uno corto apoyándote en apps gratuitas como Stellarium"
-    },
-    {
-      "type": "p",
-      "text": "Al aplicar correctamente esta **solución práctica para cómo medir el ancho de tu balcón antes de elegir un tubo largo frente a uno corto apoyándote en apps gratuitas como Stellarium**, es fundamental considerar cuatro variables juntas: la **apertura real en milímetros (`70 mm`, `80 mm`, `114 mm`, `130 mm` o `150–200 mm`)**, el **aumento útil (`distancia focal del tubo ÷ ocular`, nunca más de `2× apertura`)**, la **estabilidad de la montura en tu espacio disponible** y la **compatibilidad `1.25\"`/`2\"` de oculares, Barlow, buscadores, adaptadores de celular y estuches**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla práctica de principiante antes de observar",
-      "text": "Empieza siempre apuntando con el ocular de número más alto (25 mm o 20 mm), ya que ofrece la vista más amplia, luminosa y fácil de enfocar. Solo cuando el astro esté centrado en el medio cambia al ocular de 10 mm o añade la Barlow 2x."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica en Celestron, Sky-Watcher, Gskyer y Orion"
-    },
-    {
-      "type": "table",
-      "caption": "Compatibilidad y referencia práctica aplicada a Cómo medir el ancho de tu balcón antes de elegir un tubo largo frente a uno corto apoyándote en apps gratuitas como Stellarium",
-      "headers": [
-        "Marca y Serie Principal",
-        "Modelos Referentes en Amazon EE. UU.",
-        "Qué Se Observa y Montaje",
-        "Estándar y Mejora Compatible"
-      ],
-      "rows": [
-        [
-          "**Celestron**",
-          "[StarSense LT 80AZ](/telescopios-celestron/celestron-starsense-explorer-lt-80az-resena-que-se-ve-y-accesorios/) · AstroMaster 90AZ · NexStar 4SE/6SE",
-          "Cráteres lunares, Saturno y Júpiter con guiado por app o GoTo; armado rápido sin colimar en refractores",
-          "1.25\" universal · Zoom 8–24 mm, X-Cel LX, Barlow Omni 2x y NexYZ"
-        ],
-        [
-          "**Sky-Watcher**",
-          "[Heritage 130P](/telescopios-sky-watcher/sky-watcher-heritage-130p-dobsoniano-mesa-resena-y-compatibilidad/) / 150P · Virtuoso GTi · Classic 200P · Skymax 127",
-          "Máxima apertura para departamento (mesa plegable en 1 min) y detalles planetarios/nebulosas",
-          "1.25\" (y 2\" en Classic 200P) · Ocular 6mm 66°, colimador Cheshire y escudo anti-luz"
-        ],
-        [
-          "**Gskyer**",
-          "[Gskyer AZ70400 (70mm)](/telescopios-gskyer-y-orion/gskyer-az70400-telescopio-70mm-resena-honesta-y-mejoras/) · AZ80400 · AZ90600",
-          "Kits económicos con mochila ideales para Luna y primeras vistas planetarias de regalo",
-          "1.25\" estándar · Conviene mejorar el ocular básico con Plössl 9mm/15mm y filtro lunar"
-        ],
-        [
-          "**Orion**",
-          "[StarBlast 4.5 (114mm)](/telescopios-gskyer-y-orion/orion-starblast-4-5-astro-reflector-resena-familia-y-planetas/) · SkyScanner 100mm · SkyQuest XT6/XT8",
-          "Base de mesa prearmada muy firme para familias y balcones sin vibración de trípodes débiles",
-          "1.25\" estándar · Excelente pareja con Shorty 2x Barlow y buscador EZ Finder II"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Guía paso a paso: Cómo medir el ancho de tu balcón antes de elegir un tubo largo frente a uno corto apoyándote en apps gratuitas como Stellarium"
+      "text": "Método en 4 pasos: de la pantalla de Stellarium a la cinta métrica"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Verifica el diámetro del enfocador y las condiciones del cielo",
-          "text": "Comprueba si tu equipo usa enfocador de 1.25\" (31.7 mm) o suma 2\" (50.8 mm), deja aclimatar el tubo 15–30 minutos al aire libre y evita mirar a través de ventanas cerradas o sobre techos calientes."
+          "name": "Activa la orientación en tiempo real en Stellarium móvil",
+          "text": "Párate en el punto exacto donde iría el trípode y apunta el celular hacia el borde izquierdo, derecho y superior de tu campo de visión libre entre edificios."
         },
         {
-          "name": "Aplica el ajuste óptimo de ocular, enfoque o adaptador",
-          "text": "Sigue los criterios de esta solución práctica para cómo medir el ancho de tu balcón antes de elegir un tubo largo frente a uno corto apoyándote en apps gratuitas como Stellarium, moviendo la rueda de enfoque con toques suaves hasta lograr estrellas puntuales como alfileres antes de juzgar la nitidez."
+          "name": "Anota el acimut y la altura mínima útil en grados",
+          "text": "Registra, por ejemplo, que ves cielo despejado entre **110° y 230°** de acimut y por encima de **20°** de altura; ese es el arco real donde girará tu telescopio."
         },
         {
-          "name": "Evalúa si necesitas sumar un accesorio compatible",
-          "text": "Si notas reflejo molesto en la Luna usa un filtro lunar 1.25\"; si el campo se queda corto mejora el ocular de serie con un Plössl/Zoom; y para fotos lunares estables fija el teléfono con un adaptador de 3 ejes."
+          "name": "Simula el largo del tubo con una varilla o palo de escoba",
+          "text": "Corta o marca un listón de **95 cm** (tubo refractor) y otro de **45 cm** (tubo corto). Sostén el centro a **110 cm** del suelo y apunta a los ángulos anotados en Stellarium."
+        },
+        {
+          "name": "Detecta colisiones antes de comprar",
+          "text": "Si al apuntar a **25°** hacia el acimut **120°** la parte trasera de la varilla larga toca la pared o tu pecho queda pegado al vidrio, ese balcón exige un diseño corto."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que frustran a principiantes (y cómo evitarlos)"
+      "text": "Qué ángulos de Stellarium ponen a prueba el largo del tubo"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Forzar aumentos imposibles desde la primera noche:** usar un ocular de 4 mm combinado con Barlow 3x oscurece y emborrona Saturno hasta volverlo imposible de seguir. Consulta nuestra guía de **[apertura real vs aumentos](/apertura-aumentos-y-tipos-de-telescopios/apertura-real-vs-aumento-falso-675x-como-calcular-aumentos/)**.",
-        "**Comprar accesorios sin revisar compatibilidad física:** revisa nuestra guía de **[compatibilidad de oculares, Barlow, buscadores, adaptadores y estuches](/compatibilidad-de-oculares-barlow-y-accesorios/guia-compatibilidad-oculares-1-25-y-2-pulgadas-barlow-y-adaptadores/)** antes de pedir.",
-        "**Descuidar la seguridad solar:** recuerda jamás mirar al Sol sin filtro frontal certificado ISO 12312-2."
-      ]
+      "type": "table",
+      "headers": [
+        "Rango en Stellarium",
+        "Posición del tubo óptico",
+        "Comportamiento de tubo largo (90–100 cm)",
+        "Comportamiento de tubo corto (33–65 cm)"
+      ],
+      "rows": [
+        [
+          "Altura baja (15°–30°)",
+          "Casi horizontal",
+          "Máxima ocupación de fondo; alto riesgo de choque trasero",
+          "Gira libremente sin invadir el espacio trasero"
+        ],
+        [
+          "Altura media (35°–60°)",
+          "Inclinación diagonal cómoda",
+          "Exige 40 cm detrás del ocular para observar sentado",
+          "Permite postura lateral o sentada con mínimo margen"
+        ],
+        [
+          "Altura alta (65°–85°)",
+          "Casi vertical",
+          "La cola baja hacia el suelo; el techo del balcón puede tapar el cielo",
+          "Cabe incluso bajo aleros parciales sin golpear arriba"
+        ]
+      ],
+      "caption": "Relación entre las coordenadas de Stellarium y la ocupación física del telescopio en balcón"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "En **Stellarium móvil**, puedes activar la cuadrícula acimutal para leer de inmediato los grados exactos de altura de cualquier planeta. Si el planeta cruza tu ventana de cielo a **22°** de altura, recuerda que estarás observando con el tubo casi horizontal.",
+      "title": "Activa la cuadrícula acimutal en la app"
+    },
+    {
+      "type": "h2",
+      "text": "Del mapa virtual en el celular al montaje real en casa"
+    },
+    {
+      "type": "p",
+      "text": "Esta comprobación previa evita el error clásico de comprar un refractor largo para descubrir que solo puedes usarlo en dos ángulos sin chocar. Si tu prueba en Stellarium muestra una ventana de cielo estrecha o baja, te conviene revisar nuestra guía para [mantener orden y silencio nocturno con accesorios compactos](/observacion-desde-casa-balcon-y-ciudad/como-usar-mesa-firme-o-banqueta-para-dobson-en-balcon-junto-a-accesorios-silenciosos-y-compactos/) o ver cómo [bloquear farolas en balcones y azoteas compartidas](/observacion-desde-casa-balcon-y-ciudad/como-bloquear-farolas-vecinas-con-parasol-casero-en-azoteas-comunes-de-edificio/), además de explorar todo el [hub de observación desde casa, balcón y ciudad](/observacion-desde-casa-balcon-y-ciudad/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar qué telescopio, ocular, lente de Barlow o adaptador de celular en Amazon resuelve exactamente tu caso? Pregúntale gratis a nuestro Asesor Astronómico IA."
+      "text": "Compara las dimensiones reales de los modelos compactos y refractores en las tarjetas de Amazon de esta página, o consulta al Asesor IA indicándole los grados libres que viste en Stellarium."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué telescopios permiten aplicar mejor Cómo medir el ancho de tu balcón antes de elegir un tubo largo frente a uno corto apoyándote en apps gratuitas como Stellarium?",
-      "a": "Cualquier telescopio astronómico serio de 70 mm a 200 mm con enfocador estándar de 1.25\" (como Celestron StarSense, Sky-Watcher Heritage/Skymax, Gskyer 70/90 mm u Orion StarBlast)."
+      "q": "¿Necesito la versión de pago de Stellarium para medir los ángulos del balcón?",
+      "a": "No es necesario; la app gratuita Stellarium móvil tiene una versión sin costo que muestra estrellas, planetas, la Luna y la cuadrícula de altura y acimut en tiempo real usando los sensores de tu teléfono."
     },
     {
-      "q": "¿Necesito comprar accesorios costosos desde el primer día?",
-      "a": "No. Todos los kits recomendados de Celestron, Sky-Watcher, Gskyer y Orion incluyen al menos dos oculares y buscador de fábrica para estrenarlos la primera noche. Solo conviene sumar un filtro lunar, ocular Plössl/Zoom 1.25\" o adaptador NexYZ cuando ya hayas dominado la Luna y quieras dar el siguiente salto."
+      "q": "¿Qué tan precisa es la brújula del celular cerca de barandas metálicas?",
+      "a": "Las estructuras metálicas de las barandas pueden desviar ligeramente la brújula magnética del teléfono; aléjate medio metro del metal al tomar la lectura inicial de acimut o usa una referencia visual como la salida de la Luna."
     },
     {
-      "q": "¿Dónde encuentro telescopios y accesorios compatibles verificados al mejor precio?",
-      "a": "En las tarjetas integradas de esta página tienes enlaces directos actualizados a Amazon Estados Unidos (amazon.com) con selector a Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "NASA Skywatching – Amateur Telescope & Moon Observation Guides",
-      "url": "https://science.nasa.gov/skywatching/"
+      "q": "¿El sistema StarSense de Celestron sufre interferencias con el metal del balcón?",
+      "a": "Sí, modelos como el StarSense Explorer LT 80AZ o DX 130AZ usan la cámara del celular para analizar el cielo real (plate solving), por lo que funcionan incluso junto a barandas metálicas donde la brújula tradicional falla."
     }
   ],
   "related": [
-    "/observacion-desde-casa-balcon-y-ciudad/",
-    "/observacion-desde-casa-balcon-y-ciudad/adaptacion-a-la-oscuridad-y-uso-de-linterna-roja-con-contaminacion-luminica-moderada-suburbana/",
-    "/observacion-desde-casa-balcon-y-ciudad/adaptacion-a-la-oscuridad-y-uso-de-linterna-roja-aprovechando-apps-planetario-stellarium-movil/",
-    "/observacion-desde-casa-balcon-y-ciudad/adaptacion-a-la-oscuridad-y-uso-de-linterna-roja-cuando-saturno-y-jupiter-estan-bajos/"
+    "/observacion-desde-casa-balcon-y-ciudad/como-usar-mesa-firme-o-banqueta-para-dobson-en-balcon-junto-a-accesorios-silenciosos-y-compactos/",
+    "/observacion-desde-casa-balcon-y-ciudad/como-bloquear-farolas-vecinas-con-parasol-casero-en-azoteas-comunes-de-edificio/",
+    "/observacion-desde-casa-balcon-y-ciudad/como-bloquear-farolas-vecinas-con-parasol-casero-usando-dobsonianos-plegables-de-130-a-150mm/",
+    "/observacion-desde-casa-balcon-y-ciudad/como-bloquear-farolas-vecinas-con-parasol-casero-en-inviernos-humedos-y-ciudades-costeras/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-medir-el-balcon-para-que-no-choque-el-tubo-largo-aprovechando-apps-planetario-stellarium-movil.webp"
 }

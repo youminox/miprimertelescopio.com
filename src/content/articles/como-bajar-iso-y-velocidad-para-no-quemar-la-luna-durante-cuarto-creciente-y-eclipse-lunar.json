@@ -4,141 +4,79 @@
   "path": "/astrofotografia-con-celular-para-principiantes/como-bajar-iso-y-velocidad-para-no-quemar-la-luna-durante-cuarto-creciente-y-eclipse-lunar/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como bajar iso y velocidad para no quemar la luna durante cuarto creciente y eclipse lunar",
   "title": "Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición durante fases lunares crecientes y eclipses",
-  "seoTitle": "Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición durante fases lunares crecientes y eclipses | MiPrimerTelescopio.com",
-  "metaDescription": "Guía práctica paso a paso sobre Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición durante fases lunares crecientes y eclipses. Consejos de observación, apertura real y compatibilidad en Celestron, Sky-Watcher, Gskyer y Orion.",
-  "excerpt": "Explicación detallada sobre Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición durante fases lunares crecientes y eclipses: tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición durante fases lunares crecientes y eclipses.",
-  "quickAnswer": "Para dominar Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición durante fases lunares crecientes y eclipses, revisa primero la apertura real de tu telescopio (70–200 mm), comienza siempre con tu ocular de menor aumento (20–25 mm) y confirma que cualquier mejora use el estándar de 1.25\" (31.7 mm). Siguiendo esta tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición durante fases lunares crecientes y eclipses lograrás vistas claras desde casa en modelos Celestron, Sky-Watcher, Gskyer y Orion.",
-  "readingMinutes": 6,
+  "seoTitle": "Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición durante fases lunares crecientes y eclipses | miprimertelescopio.com",
+  "metaDescription": "Guía de ISO y velocidad manual para fotografiar la Luna en cuarto creciente y durante eclipses lunares con celular sin quemar cráteres ni perder la Luna roja.",
+  "excerpt": "Domina la exposición manual en cada fase lunar: ajusta ISO y velocidad para el terminador en cuarto creciente y adapta tu celular durante un eclipse lunar total.",
+  "quickAnswer": "En **cuarto creciente**, usa **ISO 100** y **1/160 s – 1/320 s** midiendo sobre el terminador para resaltar sombras de cráteres. En **Luna llena**, acelera a **1/500 s – 1/1000 s** con **ISO 50**. Durante la **totalidad de un eclipse lunar**, retira filtros y sube el **ISO a 800–1600** con velocidades lentas de **1/4 s a 1 s**.",
+  "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial amateur astronomy photography, Eye-level realistic home astronomy action photograph with authentic hands-on framing: smartphone mounted cleanly over telescope eyepiece with crisp Moon photography preview and Bluetooth shutter, inside a compact sunlit apartment corner demonstrating small storage footprint, soft diffused overcast terrace daylight with natural optical color fidelity. Photorealistic multi-coated glass lenses, anodized metal tubes, natural lighting, no text, no letters, no logos, no watermarks.",
+    "prompt": "Macro texture and build-quality detail shot with shallow depth of field: realistic scene illustrating 'Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición durante fases lunares crecientes y eclipses' (como bajar iso y velocidad para no quemar la luna durante cuarto creciente y eclipse lunar) for miprimertelescopio.com, featuring equipment in warm sand beige with matte black hardware, beside a neat storage shelf in a sunlit modern room, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición durante fases lunares crecientes y eclipses"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender a fondo **Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición durante fases lunares crecientes y eclipses** marca la diferencia entre abandonar un telescopio en el clóset o disfrutar noches inolvidables mirando la Luna, Saturno y Júpiter desde casa. En **MiPrimerTelescopio.com** elaboramos esta **tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición durante fases lunares crecientes y eclipses** pensada para aficionados que usan o piensan comprar equipos **Celestron, Sky-Watcher, Gskyer u Orion** en **Amazon Estados Unidos**."
+      "text": "El brillo de la Luna no crece de forma lineal entre una fase y otra: una **Luna llena** refleja aproximadamente diez veces más luz que un **cuarto creciente**, y durante un **eclipse lunar total** la luminosidad cae miles de veces hasta teñirse de rojo cobrizo. Si intentas usar los mismos parámetros manuales durante todo el mes o a lo largo de un eclipse, terminarás quemando el cuarto creciente o capturando un cuadro negro durante la totalidad. Encuentra la base completa del equipo en nuestro [hub de astrofotografía con celular para principiantes](/astrofotografia-con-celular-para-principiantes/)."
     },
     {
       "type": "h2",
-      "text": "Claves ópticas y prácticas sobre Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición durante fases lunares crecientes y eclipses"
-    },
-    {
-      "type": "p",
-      "text": "Al aplicar correctamente esta **tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición durante fases lunares crecientes y eclipses**, es fundamental considerar cuatro variables juntas: la **apertura real en milímetros (`70 mm`, `80 mm`, `114 mm`, `130 mm` o `150–200 mm`)**, el **aumento útil (`distancia focal del tubo ÷ ocular`, nunca más de `2× apertura`)**, la **estabilidad de la montura en tu espacio disponible** y la **compatibilidad `1.25\"`/`2\"` de oculares, Barlow, buscadores, adaptadores de celular y estuches**."
+      "text": "Tabla dinámica de ISO y obturación por fase y etapas de un eclipse"
     },
     {
       "type": "callout",
-      "variant": "tip",
-      "title": "Regla práctica de principiante antes de observar",
-      "text": "Empieza siempre apuntando con el ocular de número más alto (25 mm o 20 mm), ya que ofrece la vista más amplia, luminosa y fácil de enfocar. Solo cuando el astro esté centrado en el medio cambia al ocular de 10 mm o añade la Barlow 2x."
+      "variant": "etiqueta",
+      "text": "Durante las fases parciales de un **eclipse lunar**, el contraste entre la parte aún iluminada por el Sol y la región sumergida en la umbra terrestre es tan extremo que ningún sensor puede exponer ambas a la vez en un solo disparo. Si expones para la zona brillante con **ISO 100 y 1/500 s**, la sombra se verá negra; si subes la exposición para ver el tono rojizo de la sombra, quemarás la media luna brillante. Dispara dos tomas separadas en modo Pro o espera a la fase de totalidad para subir el **ISO a 800–1600**. Antes de que comience el fenómeno, asegúrate de saber [cómo alinear las 3 cámaras traseras en iPhone](/astrofotografia-con-celular-para-principiantes/como-saber-cual-de-las-3-camaras-del-celular-alinear-con-iphone-pro-y-camara-principal/).",
+      "title": "El reto del alto contraste en eclipses parciales"
     },
     {
       "type": "h2",
-      "text": "Cómo aplica en Celestron, Sky-Watcher, Gskyer y Orion"
+      "text": "Cómo adaptar los ajustes minuto a minuto en cuarto creciente y eclipses"
     },
     {
-      "type": "table",
-      "caption": "Compatibilidad y referencia práctica aplicada a Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición durante fases lunares crecientes y eclipses",
-      "headers": [
-        "Marca y Serie Principal",
-        "Modelos Referentes en Amazon EE. UU.",
-        "Qué Se Observa y Montaje",
-        "Estándar y Mejora Compatible"
-      ],
-      "rows": [
-        [
-          "**Celestron**",
-          "[StarSense LT 80AZ](/telescopios-celestron/celestron-starsense-explorer-lt-80az-resena-que-se-ve-y-accesorios/) · AstroMaster 90AZ · NexStar 4SE/6SE",
-          "Cráteres lunares, Saturno y Júpiter con guiado por app o GoTo; armado rápido sin colimar en refractores",
-          "1.25\" universal · Zoom 8–24 mm, X-Cel LX, Barlow Omni 2x y NexYZ"
-        ],
-        [
-          "**Sky-Watcher**",
-          "[Heritage 130P](/telescopios-sky-watcher/sky-watcher-heritage-130p-dobsoniano-mesa-resena-y-compatibilidad/) / 150P · Virtuoso GTi · Classic 200P · Skymax 127",
-          "Máxima apertura para departamento (mesa plegable en 1 min) y detalles planetarios/nebulosas",
-          "1.25\" (y 2\" en Classic 200P) · Ocular 6mm 66°, colimador Cheshire y escudo anti-luz"
-        ],
-        [
-          "**Gskyer**",
-          "[Gskyer AZ70400 (70mm)](/telescopios-gskyer-y-orion/gskyer-az70400-telescopio-70mm-resena-honesta-y-mejoras/) · AZ80400 · AZ90600",
-          "Kits económicos con mochila ideales para Luna y primeras vistas planetarias de regalo",
-          "1.25\" estándar · Conviene mejorar el ocular básico con Plössl 9mm/15mm y filtro lunar"
-        ],
-        [
-          "**Orion**",
-          "[StarBlast 4.5 (114mm)](/telescopios-gskyer-y-orion/orion-starblast-4-5-astro-reflector-resena-familia-y-planetas/) · SkyScanner 100mm · SkyQuest XT6/XT8",
-          "Base de mesa prearmada muy firme para familias y balcones sin vibración de trípodes débiles",
-          "1.25\" estándar · Excelente pareja con Shorty 2x Barlow y buscador EZ Finder II"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Guía paso a paso: Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición durante fases lunares crecientes y eclipses"
-    },
-    {
-      "type": "steps",
+      "type": "ol",
       "items": [
-        {
-          "name": "Verifica el diámetro del enfocador y las condiciones del cielo",
-          "text": "Comprueba si tu equipo usa enfocador de 1.25\" (31.7 mm) o suma 2\" (50.8 mm), deja aclimatar el tubo 15–30 minutos al aire libre y evita mirar a través de ventanas cerradas o sobre techos calientes."
-        },
-        {
-          "name": "Aplica el ajuste óptimo de ocular, enfoque o adaptador",
-          "text": "Sigue los criterios de esta tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición durante fases lunares crecientes y eclipses, moviendo la rueda de enfoque con toques suaves hasta lograr estrellas puntuales como alfileres antes de juzgar la nitidez."
-        },
-        {
-          "name": "Evalúa si necesitas sumar un accesorio compatible",
-          "text": "Si notas reflejo molesto en la Luna usa un filtro lunar 1.25\"; si el campo se queda corto mejora el ocular de serie con un Plössl/Zoom; y para fotos lunares estables fija el teléfono con un adaptador de 3 ejes."
-        }
+        "En **cuarto creciente**, apunta el medidor puntual justo al **terminador** (la línea entre día y noche lunar) y usa **ISO 100** con **1/160 s – 1/320 s** para destacar sombras largas de cráteres.",
+        "A medida que avanza la fase hacia **Luna gibosa**, mantén el **ISO en 50–100** y acelera la obturación a **1/500 s – 1/1000 s** sin tocar el ISO.",
+        "En la **totalidad de un eclipse lunar**, retira cualquier filtro lunar, abre la velocidad a **1/2 s – 2 s** (solo con montura motorizada estable) o usa **1/15 s** con **ISO 1600** en trípodes manuales."
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que frustran a principiantes (y cómo evitarlos)"
+      "text": "Qué soporte y óptica facilitan estos cambios rápidos"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Forzar aumentos imposibles desde la primera noche:** usar un ocular de 4 mm combinado con Barlow 3x oscurece y emborrona Saturno hasta volverlo imposible de seguir. Consulta nuestra guía de **[apertura real vs aumentos](/apertura-aumentos-y-tipos-de-telescopios/apertura-real-vs-aumento-falso-675x-como-calcular-aumentos/)**.",
-        "**Comprar accesorios sin revisar compatibilidad física:** revisa nuestra guía de **[compatibilidad de oculares, Barlow, buscadores, adaptadores y estuches](/compatibilidad-de-oculares-barlow-y-accesorios/guia-compatibilidad-oculares-1-25-y-2-pulgadas-barlow-y-adaptadores/)** antes de pedir.",
-        "**Descuidar la seguridad solar:** recuerda jamás mirar al Sol sin filtro frontal certificado ISO 12312-2."
-      ]
+      "type": "p",
+      "text": "Para no perder el encuadre mientras modificas la velocidad entre la fase parcial y la totalidad de un eclipse, resulta muy útil trabajar con una montura de seguimiento como explicamos en [cómo alinear las cámaras en tubos Maksutov y NexStar](/astrofotografia-con-celular-para-principiantes/como-saber-cual-de-las-3-camaras-del-celular-alinear-en-maksutov-y-nexstar-goto/). Si utilizas un soporte sencillo, revisa antes los pasos en [cómo alinear con adaptador básico de un eje](/astrofotografia-con-celular-para-principiantes/como-saber-cual-de-las-3-camaras-del-celular-alinear-usando-adaptador-simple-de-pinza/) y recuerda retirar cualquier accesorio oscuro según nuestra guía para [usar o quitar el filtro lunar Neutral Density](/astrofotografia-con-celular-para-principiantes/como-saber-cual-de-las-3-camaras-del-celular-alinear-con-filtro-lunar-puesto-para-contrastar/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar qué telescopio, ocular, lente de Barlow o adaptador de celular en Amazon resuelve exactamente tu caso? Pregúntale gratis a nuestro Asesor Astronómico IA."
+      "text": "Revisa la disponibilidad actual de telescopios motorizados y adaptadores estables para eclipses en las tarjetas de Amazon integradas en esta página, o consulta con el Asesor IA cómo preparar tu equipo antes de la próxima luna creciente."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué telescopios permiten aplicar mejor Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición durante fases lunares crecientes y eclipses?",
-      "a": "Cualquier telescopio astronómico serio de 70 mm a 200 mm con enfocador estándar de 1.25\" (como Celestron StarSense, Sky-Watcher Heritage/Skymax, Gskyer 70/90 mm u Orion StarBlast)."
+      "q": "¿Por qué necesito velocidades mucho más rápidas en Luna llena que en cuarto creciente?",
+      "a": "La Luna llena refleja unas diez veces más luz que el cuarto creciente debido al efecto de oposición solar (desaparecen las sombras), por lo que en Luna llena debes usar velocidades bastante más rápidas o un filtro lunar ND."
     },
     {
-      "q": "¿Necesito comprar accesorios costosos desde el primer día?",
-      "a": "No. Todos los kits recomendados de Celestron, Sky-Watcher, Gskyer y Orion incluyen al menos dos oculares y buscador de fábrica para estrenarlos la primera noche. Solo conviene sumar un filtro lunar, ocular Plössl/Zoom 1.25\" o adaptador NexYZ cuando ya hayas dominado la Luna y quieras dar el siguiente salto."
+      "q": "¿Se puede fotografiar la Luna roja de un eclipse total con celular y telescopio?",
+      "a": "Sí, con un celular en modo Pro subiendo el ISO a 800–1600 y bajando la velocidad a 1/4 s–1 s puedes captar el tono rojizo, pero necesitarás una montura motorizada o ráfagas cortas con ISO alto para evitar que salga movida."
     },
     {
-      "q": "¿Dónde encuentro telescopios y accesorios compatibles verificados al mejor precio?",
-      "a": "En las tarjetas integradas de esta página tienes enlaces directos actualizados a Amazon Estados Unidos (amazon.com) con selector a Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "NASA Skywatching – Amateur Telescope & Moon Observation Guides",
-      "url": "https://science.nasa.gov/skywatching/"
+      "q": "¿Cuál es la mejor fase lunar para fotografiar cráteres con celular sin que se queme la imagen?",
+      "a": "En cuarto creciente, la línea del terminador ofrece sombras alargadas que revelan el relieve de cráteres y cordilleras; exponer con ISO 100 y 1/160 s–1/320 s justo sobre esa zona entrega las fotos más espectaculares."
     }
   ],
   "related": [
-    "/astrofotografia-con-celular-para-principiantes/",
-    "/astrofotografia-con-celular-para-principiantes/como-fotografiar-manchas-solares-seguras-con-filtro-iso-durante-cuarto-creciente-y-eclipse-lunar/",
-    "/astrofotografia-con-celular-para-principiantes/como-fotografiar-manchas-solares-seguras-con-filtro-iso-desde-el-balcon-de-casa-en-minutos/",
-    "/astrofotografia-con-celular-para-principiantes/errores-tipicos-al-colocar-adaptador-celular-sobre-ocular-con-iphone-pro-y-camara-principal/"
+    "/astrofotografia-con-celular-para-principiantes/como-saber-cual-de-las-3-camaras-del-celular-alinear-con-iphone-pro-y-camara-principal/",
+    "/astrofotografia-con-celular-para-principiantes/como-saber-cual-de-las-3-camaras-del-celular-alinear-usando-adaptador-simple-de-pinza/",
+    "/astrofotografia-con-celular-para-principiantes/como-saber-cual-de-las-3-camaras-del-celular-alinear-en-maksutov-y-nexstar-goto/",
+    "/astrofotografia-con-celular-para-principiantes/como-saber-cual-de-las-3-camaras-del-celular-alinear-con-filtro-lunar-puesto-para-contrastar/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-bajar-iso-y-velocidad-para-no-quemar-la-luna-durante-cuarto-creciente-y-eclipse-lunar.webp"
 }

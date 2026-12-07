@@ -3,142 +3,85 @@
   "pillar": "que-se-puede-observar-luna-y-planetas",
   "path": "/que-se-puede-observar-luna-y-planetas/observar-luna-llena-vs-cuarto-creciente-telescopio-de-90mm-o-100mm/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "como se ve luna llena vs cuarto creciente telescopio de 90mm o 100mm",
   "title": "Cómo se ve diferencia visual entre Luna llena y cuarto creciente con una apertura de 90 mm a 102 mm (AstroMaster 90 / SkyScanner)",
-  "seoTitle": "Cómo se ve diferencia visual entre Luna llena y cuarto creciente con una apertura de 90 mm a 102 mm (AstroMaster 90 / SkyScanner) | MiPrimerTelescopio.com",
-  "metaDescription": "Guía práctica paso a paso sobre Cómo se ve diferencia visual entre Luna llena y cuarto creciente con una apertura de 90 mm a 102 mm (AstroMaster 90 / SkyScanner). Consejos de observación, apertura real y compatibilidad en Celestron, Sky-Watcher, Gskyer y Orion.",
-  "excerpt": "Explicación detallada sobre Cómo se ve diferencia visual entre Luna llena y cuarto creciente con una apertura de 90 mm a 102 mm (AstroMaster 90 / SkyScanner): guía de expectativa visual para observar diferencia visual entre Luna llena y cuarto creciente con una apertura de 90 mm a 102 mm (AstroMaster 90 / SkyScanner).",
-  "quickAnswer": "Para dominar Cómo se ve diferencia visual entre Luna llena y cuarto creciente con una apertura de 90 mm a 102 mm (AstroMaster 90 / SkyScanner), revisa primero la apertura real de tu telescopio (70–200 mm), comienza siempre con tu ocular de menor aumento (20–25 mm) y confirma que cualquier mejora use el estándar de 1.25\" (31.7 mm). Siguiendo esta guía de expectativa visual para observar diferencia visual entre Luna llena y cuarto creciente con una apertura de 90 mm a 102 mm (AstroMaster 90 / SkyScanner) lograrás vistas claras desde casa en modelos Celestron, Sky-Watcher, Gskyer y Orion.",
+  "seoTitle": "Cómo se ve diferencia visual entre Luna llena y cuarto creciente con una apertura de 90 mm a 102 mm (AstroMaster 90 / SkyScanner) | miprimertelescopio.com",
+  "metaDescription": "Luna llena vs cuarto creciente con telescopios de 90 mm a 102 mm (AstroMaster 90AZ / SkyScanner): nitidez en cráteres, aumentos y filtros lunares.",
+  "excerpt": "Compara Luna llena y cuarto creciente en aperturas de 90 mm a 102 mm (AstroMaster 90AZ y SkyScanner): aumentos nativos, contraste y accesorios clave.",
+  "quickAnswer": "Con **90 mm a 102 mm**, el **cuarto creciente** resuelve cráteres complejos y terrazas entre **80x y 140x**; el **AstroMaster 90AZ** alcanza **100x** de fábrica, mientras el **SkyScanner 100** necesita un ocular de **5 mm** o Barlow **2x**. En **Luna llena**, el brillo exige filtro neutro para apreciar los rayos sin fatiga.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial amateur astronomy photography, Side-profile silhouette and detail shot highlighting anodized optical tube, coated lens and mount: backyard night observation setup pointing toward the Moon and planets above dark trees, alongside a dovetail rail, Cheshire collimator and silica gel care pouch, warm sunset golden-hour light streaming onto an apartment terrace. Photorealistic multi-coated glass lenses, anodized metal tubes, natural lighting, no text, no letters, no logos, no watermarks.",
+    "prompt": "Top-down flat-lay knolling arrangement with accessories: realistic scene illustrating 'Cómo se ve diferencia visual entre Luna llena y cuarto creciente con una apertura de 90 mm a 102 mm (AstroMaster 90 / SkyScanner)' (como se ve luna llena vs cuarto creciente telescopio de 90mm o 100mm) for miprimertelescopio.com, featuring equipment in graphite gray with subtle amber indicator details, on a clean stone countertop with neatly arranged accessories, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo se ve diferencia visual entre Luna llena y cuarto creciente con una apertura de 90 mm a 102 mm (AstroMaster 90 / SkyScanner)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender a fondo **Cómo se ve diferencia visual entre Luna llena y cuarto creciente con una apertura de 90 mm a 102 mm (AstroMaster 90 / SkyScanner)** marca la diferencia entre abandonar un telescopio en el clóset o disfrutar noches inolvidables mirando la Luna, Saturno y Júpiter desde casa. En **MiPrimerTelescopio.com** elaboramos esta **guía de expectativa visual para observar diferencia visual entre Luna llena y cuarto creciente con una apertura de 90 mm a 102 mm (AstroMaster 90 / SkyScanner)** pensada para aficionados que usan o piensan comprar equipos **Celestron, Sky-Watcher, Gskyer u Orion** en **Amazon Estados Unidos**."
+      "text": "Pasar a una apertura entre **90 mm y 102 mm** abre dos caminos ópticos muy distintos según el diseño del tubo: la focal larga de un refractor como el **Celestron AstroMaster 90AZ** (**1,000 mm**, **f/11.1**) frente a la focal corta de un reflector compacto de mesa como el **Orion SkyScanner 100 mm** (**400 mm**, **f/4**). Al comparar **Luna llena** y **cuarto creciente**, ambos tubos entregan una resolución similar cercana a **1.2 segundos de arco**, pero el comportamiento de sus aumentos y su contraste difieren notablemente."
     },
     {
       "type": "h2",
-      "text": "Claves ópticas y prácticas sobre Cómo se ve diferencia visual entre Luna llena y cuarto creciente con una apertura de 90 mm a 102 mm (AstroMaster 90 / SkyScanner)"
+      "text": "Cuarto creciente en 90–102 mm: contraste refractor vs. campo amplio reflector"
     },
     {
       "type": "p",
-      "text": "Al aplicar correctamente esta **guía de expectativa visual para observar diferencia visual entre Luna llena y cuarto creciente con una apertura de 90 mm a 102 mm (AstroMaster 90 / SkyScanner)**, es fundamental considerar cuatro variables juntas: la **apertura real en milímetros (`70 mm`, `80 mm`, `114 mm`, `130 mm` o `150–200 mm`)**, el **aumento útil (`distancia focal del tubo ÷ ocular`, nunca más de `2× apertura`)**, la **estabilidad de la montura en tu espacio disponible** y la **compatibilidad `1.25\"`/`2\"` de oculares, Barlow, buscadores, adaptadores de celular y estuches**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla práctica de principiante antes de observar",
-      "text": "Empieza siempre apuntando con el ocular de número más alto (25 mm o 20 mm), ya que ofrece la vista más amplia, luminosa y fácil de enfocar. Solo cuando el astro esté centrado en el medio cambia al ocular de 10 mm o añade la Barlow 2x."
+      "text": "En **cuarto creciente**, el **AstroMaster 90AZ** saca ventaja inmediata con sus oculares incluidos de **20 mm** (**50x**) y **10 mm** (**100x**): su tubo largo ofrece un plano focal relajado donde los bordes de **Copérnico**, **Eratóstenes** y los **Montes Apeninos** muestran un contraste seco y sin aberración cromática evidente. El **Orion SkyScanner 100 mm**, con su espejo parabólico **f/4**, arranca en **20x** con ocular de **20 mm** y **40x** con **10 mm**; muestra la Luna entera flotando en un campo amplio muy luminoso, pero pide una **Barlow 2x** o un ocular de **5 mm** para alcanzar los **80x** donde el relieve lunar empieza a mostrar detalles internos. Esa diferencia óptica se repite cuando observas [Marte en oposición con 90 a 102 mm](/que-se-puede-observar-luna-y-planetas/observar-marte-en-oposicion-y-casquete-polar-telescopio-de-90mm-o-100mm/) o pruebas [Venus con una Barlow 2x](/que-se-puede-observar-luna-y-planetas/observar-fases-de-venus-al-atardecer-con-lente-de-barlow-2x/)."
     },
     {
       "type": "h2",
-      "text": "Cómo aplica en Celestron, Sky-Watcher, Gskyer y Orion"
+      "text": "Luna llena en 90–102 mm: control del brillo y búsqueda de rayos"
     },
     {
-      "type": "table",
-      "caption": "Compatibilidad y referencia práctica aplicada a Cómo se ve diferencia visual entre Luna llena y cuarto creciente con una apertura de 90 mm a 102 mm (AstroMaster 90 / SkyScanner)",
-      "headers": [
-        "Marca y Serie Principal",
-        "Modelos Referentes en Amazon EE. UU.",
-        "Qué Se Observa y Montaje",
-        "Estándar y Mejora Compatible"
-      ],
-      "rows": [
-        [
-          "**Celestron**",
-          "[StarSense LT 80AZ](/telescopios-celestron/celestron-starsense-explorer-lt-80az-resena-que-se-ve-y-accesorios/) · AstroMaster 90AZ · NexStar 4SE/6SE",
-          "Cráteres lunares, Saturno y Júpiter con guiado por app o GoTo; armado rápido sin colimar en refractores",
-          "1.25\" universal · Zoom 8–24 mm, X-Cel LX, Barlow Omni 2x y NexYZ"
-        ],
-        [
-          "**Sky-Watcher**",
-          "[Heritage 130P](/telescopios-sky-watcher/sky-watcher-heritage-130p-dobsoniano-mesa-resena-y-compatibilidad/) / 150P · Virtuoso GTi · Classic 200P · Skymax 127",
-          "Máxima apertura para departamento (mesa plegable en 1 min) y detalles planetarios/nebulosas",
-          "1.25\" (y 2\" en Classic 200P) · Ocular 6mm 66°, colimador Cheshire y escudo anti-luz"
-        ],
-        [
-          "**Gskyer**",
-          "[Gskyer AZ70400 (70mm)](/telescopios-gskyer-y-orion/gskyer-az70400-telescopio-70mm-resena-honesta-y-mejoras/) · AZ80400 · AZ90600",
-          "Kits económicos con mochila ideales para Luna y primeras vistas planetarias de regalo",
-          "1.25\" estándar · Conviene mejorar el ocular básico con Plössl 9mm/15mm y filtro lunar"
-        ],
-        [
-          "**Orion**",
-          "[StarBlast 4.5 (114mm)](/telescopios-gskyer-y-orion/orion-starblast-4-5-astro-reflector-resena-familia-y-planetas/) · SkyScanner 100mm · SkyQuest XT6/XT8",
-          "Base de mesa prearmada muy firme para familias y balcones sin vibración de trípodes débiles",
-          "1.25\" estándar · Excelente pareja con Shorty 2x Barlow y buscador EZ Finder II"
-        ]
-      ]
+      "type": "p",
+      "text": "Al llegar la **Luna llena**, la apertura de **90 mm a 102 mm** concentra suficiente energía luminosa para resultar incómoda a bajos aumentos. En el **SkyScanner 100 mm f/4**, la **pupila de salida de 5 mm** a **20x** entrega una imagen deslumbrante que obliga a usar un filtro lunar neutro de **1.25\"** para distinguir con calma los sistemas de rayos de **Kepler** y **Tycho**. En el **AstroMaster 90AZ**, subir a **100x** reduce la pupila de salida a **0.9 mm**, atenuando el brillo de forma natural mientras inspeccionas cráteres de impacto recientes cerca del borde del limbo, una técnica útil también si pasas a [observaciones urbanas de Venus](/que-se-puede-observar-luna-y-planetas/observar-fases-de-venus-al-atardecer-ciudad-con-contaminacion-luminica/)."
     },
     {
       "type": "h2",
-      "text": "Guía paso a paso: Cómo se ve diferencia visual entre Luna llena y cuarto creciente con una apertura de 90 mm a 102 mm (AstroMaster 90 / SkyScanner)"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Verifica el diámetro del enfocador y las condiciones del cielo",
-          "text": "Comprueba si tu equipo usa enfocador de 1.25\" (31.7 mm) o suma 2\" (50.8 mm), deja aclimatar el tubo 15–30 minutos al aire libre y evita mirar a través de ventanas cerradas o sobre techos calientes."
-        },
-        {
-          "name": "Aplica el ajuste óptimo de ocular, enfoque o adaptador",
-          "text": "Sigue los criterios de esta guía de expectativa visual para observar diferencia visual entre Luna llena y cuarto creciente con una apertura de 90 mm a 102 mm (AstroMaster 90 / SkyScanner), moviendo la rueda de enfoque con toques suaves hasta lograr estrellas puntuales como alfileres antes de juzgar la nitidez."
-        },
-        {
-          "name": "Evalúa si necesitas sumar un accesorio compatible",
-          "text": "Si notas reflejo molesto en la Luna usa un filtro lunar 1.25\"; si el campo se queda corto mejora el ocular de serie con un Plössl/Zoom; y para fotos lunares estables fija el teléfono con un adaptador de 3 ejes."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que frustran a principiantes (y cómo evitarlos)"
+      "text": "Claves prácticas para aprovechar 90 mm y 102 mm en la Luna"
     },
     {
       "type": "ul",
       "items": [
-        "**Forzar aumentos imposibles desde la primera noche:** usar un ocular de 4 mm combinado con Barlow 3x oscurece y emborrona Saturno hasta volverlo imposible de seguir. Consulta nuestra guía de **[apertura real vs aumentos](/apertura-aumentos-y-tipos-de-telescopios/apertura-real-vs-aumento-falso-675x-como-calcular-aumentos/)**.",
-        "**Comprar accesorios sin revisar compatibilidad física:** revisa nuestra guía de **[compatibilidad de oculares, Barlow, buscadores, adaptadores y estuches](/compatibilidad-de-oculares-barlow-y-accesorios/guia-compatibilidad-oculares-1-25-y-2-pulgadas-barlow-y-adaptadores/)** antes de pedir.",
-        "**Descuidar la seguridad solar:** recuerda jamás mirar al Sol sin filtro frontal certificado ISO 12312-2."
+        "**En el AstroMaster 90AZ, usa el control lento vertical con suavidad**: su trípode de acero aporta mayor firmeza que las series de aluminio ligero a **100x–140x**.",
+        "**En el SkyScanner 100 mm, apoya la base sobre una mesa sólida**: evita mesas plegables de camping que vibran cada vez que tocas el enfocador.",
+        "**Añade un ocular de 6 mm o Barlow 2x al 100 mm**: sin ese complemento, el cuarto creciente se verá pequeño y muy brillante.",
+        "**Mantén el prisma de imagen erecta del 90AZ**: permite leer mapas lunares impresos sin tener que invertir las direcciones mentalmente."
       ]
     },
     {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Un espejo parabólico corto **f/4** como el del **SkyScanner 100** es más exigente con la calidad de los oculares en los bordes del campo. Coloca el cráter que estás estudiando siempre en el centro exacto del ocular para obtener la máxima nitidez.",
+      "title": "Centro dulce en reflectores f/4"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar qué telescopio, ocular, lente de Barlow o adaptador de celular en Amazon resuelve exactamente tu caso? Pregúntale gratis a nuestro Asesor Astronómico IA."
+      "text": "Revisa en las tarjetas de Amazon el Celestron AstroMaster 90AZ, el Orion SkyScanner 100 mm y filtros lunares compatibles, o consulta al Asesor IA para decidir entre trípode de acero o formato de mesa."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué telescopios permiten aplicar mejor Cómo se ve diferencia visual entre Luna llena y cuarto creciente con una apertura de 90 mm a 102 mm (AstroMaster 90 / SkyScanner)?",
-      "a": "Cualquier telescopio astronómico serio de 70 mm a 200 mm con enfocador estándar de 1.25\" (como Celestron StarSense, Sky-Watcher Heritage/Skymax, Gskyer 70/90 mm u Orion StarBlast)."
+      "q": "¿Qué telescopio rinde mejor en la Luna: el AstroMaster 90AZ o el SkyScanner 100?",
+      "a": "Para observar la Luna y planetas a altos aumentos, el AstroMaster 90AZ es más cómodo de fábrica porque sus 1,000 mm de focal dan 100x con un simple ocular de 10 mm y apenas muestran aberración cromática."
     },
     {
-      "q": "¿Necesito comprar accesorios costosos desde el primer día?",
-      "a": "No. Todos los kits recomendados de Celestron, Sky-Watcher, Gskyer y Orion incluyen al menos dos oculares y buscador de fábrica para estrenarlos la primera noche. Solo conviene sumar un filtro lunar, ocular Plössl/Zoom 1.25\" o adaptador NexYZ cuando ya hayas dominado la Luna y quieras dar el siguiente salto."
+      "q": "¿Qué ventaja tiene el prisma de imagen erecta del AstroMaster 90AZ en la Luna?",
+      "a": "La principal ventaja es que la orientación de los cráteres y mares coincide con lo que ves a simple vista, facilitando el uso de mapas lunares o apps sin confusiones de izquierda-derecha."
     },
     {
-      "q": "¿Dónde encuentro telescopios y accesorios compatibles verificados al mejor precio?",
-      "a": "En las tarjetas integradas de esta página tienes enlaces directos actualizados a Amazon Estados Unidos (amazon.com) con selector a Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "NASA Skywatching – Amateur Telescope & Moon Observation Guides",
-      "url": "https://science.nasa.gov/skywatching/"
+      "q": "¿Hasta cuántos aumentos puedo llegar en cuarto creciente con 90 mm o 100 mm?",
+      "a": "Con una apertura de 90 mm a 102 mm, el límite práctico ronda entre 180x y 200x en noches muy estables, aunque el punto más nítido y descansado suele situarse entre 90x y 140x."
     }
   ],
   "related": [
-    "/que-se-puede-observar-luna-y-planetas/",
-    "/que-se-puede-observar-luna-y-planetas/observar-luna-llena-vs-cuarto-creciente-telescopio-de-114mm-parabolico/",
-    "/que-se-puede-observar-luna-y-planetas/observar-luna-llena-vs-cuarto-creciente-telescopio-de-130mm/",
-    "/que-se-puede-observar-luna-y-planetas/observar-luna-llena-vs-cuarto-creciente-telescopio-de-150mm/"
+    "/que-se-puede-observar-luna-y-planetas/observar-fases-de-venus-al-atardecer-telescopio-de-130mm/",
+    "/que-se-puede-observar-luna-y-planetas/observar-fases-de-venus-al-atardecer-ciudad-con-contaminacion-luminica/",
+    "/que-se-puede-observar-luna-y-planetas/observar-fases-de-venus-al-atardecer-con-lente-de-barlow-2x/",
+    "/que-se-puede-observar-luna-y-planetas/observar-marte-en-oposicion-y-casquete-polar-telescopio-de-90mm-o-100mm/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/observar-luna-llena-vs-cuarto-creciente-telescopio-de-90mm-o-100mm.webp"
 }

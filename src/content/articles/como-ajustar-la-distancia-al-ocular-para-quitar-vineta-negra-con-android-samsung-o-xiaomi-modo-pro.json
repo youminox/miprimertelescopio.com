@@ -4,141 +4,110 @@
   "path": "/astrofotografia-con-celular-para-principiantes/como-ajustar-la-distancia-al-ocular-para-quitar-vineta-negra-con-android-samsung-o-xiaomi-modo-pro/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como ajustar la distancia al ocular para quitar vineta negra con android samsung o xiaomi modo pro",
   "title": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con Android (usando modo Pro / RAW)",
-  "seoTitle": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con Android (usando modo Pro / RAW) | MiPrimerTelescopio.com",
-  "metaDescription": "Guía práctica paso a paso sobre Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con Android (usando modo Pro / RAW). Consejos de observación, apertura real y compatibilidad en Celestron, Sky-Watcher, Gskyer y Orion.",
-  "excerpt": "Explicación detallada sobre Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con Android (usando modo Pro / RAW): tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) con Android (usando modo Pro / RAW).",
-  "quickAnswer": "Para dominar Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con Android (usando modo Pro / RAW), revisa primero la apertura real de tu telescopio (70–200 mm), comienza siempre con tu ocular de menor aumento (20–25 mm) y confirma que cualquier mejora use el estándar de 1.25\" (31.7 mm). Siguiendo esta tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) con Android (usando modo Pro / RAW) lograrás vistas claras desde casa en modelos Celestron, Sky-Watcher, Gskyer y Orion.",
+  "seoTitle": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con Android (usando modo Pro / RAW) | miprimertelescopio.com",
+  "metaDescription": "Configura el Modo Pro en Samsung y Xiaomi para fijar la cámara 1x, ajustar la distancia Z del adaptador y quitar el viñeteo negro en telescopios.",
+  "excerpt": "Aprende a fijar el lente principal 1x en Modo Pro de Samsung y Xiaomi para impedir saltos de cámara y calibrar la profundidad Z hasta eliminar el viñeteo negro.",
+  "quickAnswer": "Para eliminar el viñeteo en Android debes abrir el Modo Pro, seleccionar manualmente la lente principal Wide (1x) para evitar saltos de cámara, fijar el enfoque en infinito (∞) y ajustar la profundidad Z del adaptador entre 6 mm y 18 mm según el alivio ocular de tu ocular hasta expandir el círculo de luz.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial amateur astronomy photography, Detailed close-up focusing on the 1.25-inch metal focuser, red-dot sight and smartphone adapter: smartphone mounted cleanly over telescope eyepiece with crisp Moon photography preview and Bluetooth shutter, on a dark slate observation mat with brass focus knobs and coated objective cap open, soft diffused overcast terrace daylight with natural optical color fidelity. Photorealistic multi-coated glass lenses, anodized metal tubes, natural lighting, no text, no letters, no logos, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con Android (usando modo Pro / RAW)' (como ajustar la distancia al ocular para quitar vineta negra con android samsung o xiaomi modo pro) for miprimertelescopio.com, featuring equipment in matte charcoal black with brushed aluminum accents, on a light terrazzo surface in a contemporary living space, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con Android (usando modo Pro / RAW)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender a fondo **Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con Android (usando modo Pro / RAW)** marca la diferencia entre abandonar un telescopio en el clóset o disfrutar noches inolvidables mirando la Luna, Saturno y Júpiter desde casa. En **MiPrimerTelescopio.com** elaboramos esta **tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) con Android (usando modo Pro / RAW)** pensada para aficionados que usan o piensan comprar equipos **Celestron, Sky-Watcher, Gskyer u Orion** en **Amazon Estados Unidos**."
+      "text": "Quienes fotografían la Luna o Júpiter con un Samsung Galaxy S, Ultra o un Xiaomi de gama media-alta suelen toparse con un fallo desconcertante: apenas acercan el teléfono al ocular, la imagen salta de una cámara a otra y aparece un túnel negro imposible de centrar. En Android, la única forma fiable de calibrar la **profundidad Z** sin pelearte con la inteligencia artificial del teléfono es abandonar el modo Foto automático y trabajar dentro del **Modo Pro**. Así aprovecharás de verdad la [astrofotografía con celular para principiantes](/astrofotografia-con-celular-para-principiantes/) sin perder tiempo valioso bajo el cielo nocturno."
     },
     {
       "type": "h2",
-      "text": "Claves ópticas y prácticas sobre Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con Android (usando modo Pro / RAW)"
+      "text": "El problema de los múltiples sensores en Samsung y Xiaomi"
     },
     {
       "type": "p",
-      "text": "Al aplicar correctamente esta **tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) con Android (usando modo Pro / RAW)**, es fundamental considerar cuatro variables juntas: la **apertura real en milímetros (`70 mm`, `80 mm`, `114 mm`, `130 mm` o `150–200 mm`)**, el **aumento útil (`distancia focal del tubo ÷ ocular`, nunca más de `2× apertura`)**, la **estabilidad de la montura en tu espacio disponible** y la **compatibilidad `1.25\"`/`2\"` de oculares, Barlow, buscadores, adaptadores de celular y estuches**."
+      "text": "Los móviles Android actuales integran tres o cuatro lentes traseras y un algoritmo de **enfoque automático inteligente** que conmuta entre el sensor principal (**Wide / 1x**) y el ultra gran angular (**UW**) o teleobjetivo cuando detecta poca iluminación. Al aproximar el móvil en el eje Z hacia un ocular como el de **25 mm**, el software interpreta que el tubo oscuro es una escena nocturna y cambia al sensor secundario, que queda descentrado respecto a la pupila de salida. Incluso si utilizas un [adaptador simple de pinza](/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-usando-adaptador-simple-de-pinza/), el eje óptico se arruina en cuanto el teléfono cambia de lente por su cuenta."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Parámetro del Modo Pro",
+        "Samsung Galaxy (One UI)",
+        "Xiaomi (HyperOS / MIUI)",
+        "Efecto en la calibración Z"
+      ],
+      "rows": [
+        [
+          "Selección de lente",
+          "Fijar en W (Wide 1x)",
+          "Fijar en WIDE (Principal)",
+          "Impide el salto automático al sensor macro o teleobjetivo"
+        ],
+        [
+          "Enfoque manual (MF)",
+          "Deslizar hacia el icono de montaña (∞)",
+          "Ajustar entre 90 y 100 (∞)",
+          "Evita que la cámara enfoque el borde de goma del ocular"
+        ],
+        [
+          "Medición / ISO",
+          "ISO 100–400 para Luna, 800 para planetas",
+          "ISO 100–400 con foco peaking activo",
+          "Muestra el contorno exacto de la pupila de salida sin quemar la imagen"
+        ]
+      ],
+      "caption": "Ajustes clave en Modo Pro para evitar viñeteo y saltos de cámara en Android"
+    },
+    {
+      "type": "h2",
+      "text": "Ajuste fino de la distancia Z y bloqueo de enfoque a infinito"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Abre la cámara nativa y desliza hasta Modo Pro (o Más > Pro). Selecciona explícitamente el lente Wide (1x) para desactivar la conmutación automática.",
+        "Pasa el enfoque de Auto a Manual y llévalo al máximo (icono de montaña o infinito). A partir de ese momento, toda la nitidez dependerá únicamente de la rueda enfocadora de tu telescopio.",
+        "Con el ocular instalado, acerca o aleja el teléfono perpendicularmente en el eje Z. En oculares de 20 mm o 25 mm mantén entre 14 mm y 18 mm de separación; en oculares de 10 mm acércate hasta quedar a unos 6 mm a 8 mm del cristal.",
+        "Si observas una sombra creciente en un costado del círculo luminoso, no es falta de distancia Z sino desalineación lateral en X o Y; corrige suavemente la pinza hasta centrar el halo blanco."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Para quienes capturan desde casa, el Modo Pro ofrece una ventaja adicional: permite guardar en formato **RAW (DNG)** o ajustar la velocidad de obturación a **1/250 s** para congelar la turbulencia atmosférica. Al trabajar [desde el balcón de casa en pocos minutos](/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-desde-el-balcon-de-casa-en-minutos/), verás en tiempo real cómo el círculo iluminado se limpia de reflejos parásitos en cuanto aciertas con la distancia de la pupila de salida."
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Regla práctica de principiante antes de observar",
-      "text": "Empieza siempre apuntando con el ocular de número más alto (25 mm o 20 mm), ya que ofrece la vista más amplia, luminosa y fácil de enfocar. Solo cuando el astro esté centrado en el medio cambia al ocular de 10 mm o añade la Barlow 2x."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica en Celestron, Sky-Watcher, Gskyer y Orion"
-    },
-    {
-      "type": "table",
-      "caption": "Compatibilidad y referencia práctica aplicada a Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con Android (usando modo Pro / RAW)",
-      "headers": [
-        "Marca y Serie Principal",
-        "Modelos Referentes en Amazon EE. UU.",
-        "Qué Se Observa y Montaje",
-        "Estándar y Mejora Compatible"
-      ],
-      "rows": [
-        [
-          "**Celestron**",
-          "[StarSense LT 80AZ](/telescopios-celestron/celestron-starsense-explorer-lt-80az-resena-que-se-ve-y-accesorios/) · AstroMaster 90AZ · NexStar 4SE/6SE",
-          "Cráteres lunares, Saturno y Júpiter con guiado por app o GoTo; armado rápido sin colimar en refractores",
-          "1.25\" universal · Zoom 8–24 mm, X-Cel LX, Barlow Omni 2x y NexYZ"
-        ],
-        [
-          "**Sky-Watcher**",
-          "[Heritage 130P](/telescopios-sky-watcher/sky-watcher-heritage-130p-dobsoniano-mesa-resena-y-compatibilidad/) / 150P · Virtuoso GTi · Classic 200P · Skymax 127",
-          "Máxima apertura para departamento (mesa plegable en 1 min) y detalles planetarios/nebulosas",
-          "1.25\" (y 2\" en Classic 200P) · Ocular 6mm 66°, colimador Cheshire y escudo anti-luz"
-        ],
-        [
-          "**Gskyer**",
-          "[Gskyer AZ70400 (70mm)](/telescopios-gskyer-y-orion/gskyer-az70400-telescopio-70mm-resena-honesta-y-mejoras/) · AZ80400 · AZ90600",
-          "Kits económicos con mochila ideales para Luna y primeras vistas planetarias de regalo",
-          "1.25\" estándar · Conviene mejorar el ocular básico con Plössl 9mm/15mm y filtro lunar"
-        ],
-        [
-          "**Orion**",
-          "[StarBlast 4.5 (114mm)](/telescopios-gskyer-y-orion/orion-starblast-4-5-astro-reflector-resena-familia-y-planetas/) · SkyScanner 100mm · SkyQuest XT6/XT8",
-          "Base de mesa prearmada muy firme para familias y balcones sin vibración de trípodes débiles",
-          "1.25\" estándar · Excelente pareja con Shorty 2x Barlow y buscador EZ Finder II"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Guía paso a paso: Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con Android (usando modo Pro / RAW)"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Verifica el diámetro del enfocador y las condiciones del cielo",
-          "text": "Comprueba si tu equipo usa enfocador de 1.25\" (31.7 mm) o suma 2\" (50.8 mm), deja aclimatar el tubo 15–30 minutos al aire libre y evita mirar a través de ventanas cerradas o sobre techos calientes."
-        },
-        {
-          "name": "Aplica el ajuste óptimo de ocular, enfoque o adaptador",
-          "text": "Sigue los criterios de esta tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) con Android (usando modo Pro / RAW), moviendo la rueda de enfoque con toques suaves hasta lograr estrellas puntuales como alfileres antes de juzgar la nitidez."
-        },
-        {
-          "name": "Evalúa si necesitas sumar un accesorio compatible",
-          "text": "Si notas reflejo molesto en la Luna usa un filtro lunar 1.25\"; si el campo se queda corto mejora el ocular de serie con un Plössl/Zoom; y para fotos lunares estables fija el teléfono con un adaptador de 3 ejes."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que frustran a principiantes (y cómo evitarlos)"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Forzar aumentos imposibles desde la primera noche:** usar un ocular de 4 mm combinado con Barlow 3x oscurece y emborrona Saturno hasta volverlo imposible de seguir. Consulta nuestra guía de **[apertura real vs aumentos](/apertura-aumentos-y-tipos-de-telescopios/apertura-real-vs-aumento-falso-675x-como-calcular-aumentos/)**.",
-        "**Comprar accesorios sin revisar compatibilidad física:** revisa nuestra guía de **[compatibilidad de oculares, Barlow, buscadores, adaptadores y estuches](/compatibilidad-de-oculares-barlow-y-accesorios/guia-compatibilidad-oculares-1-25-y-2-pulgadas-barlow-y-adaptadores/)** antes de pedir.",
-        "**Descuidar la seguridad solar:** recuerda jamás mirar al Sol sin filtro frontal certificado ISO 12312-2."
-      ]
+      "text": "En Samsung Galaxy con Good Lock (módulo Camera Assistant) o en Xiaomi dentro de los ajustes de cámara, desactiva el Optimizador de escenas y la mejora automática de enfoque cercano. De lo contrario, incluso si vuelves brevemente al modo de video estándar, el teléfono intentará cambiar de lente al detectar la oscuridad del barrilete.",
+      "title": "Desactiva el cambio automático de lente en video"
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar qué telescopio, ocular, lente de Barlow o adaptador de celular en Amazon resuelve exactamente tu caso? Pregúntale gratis a nuestro Asesor Astronómico IA."
+      "text": "¿Buscas un adaptador compatible con módulos de cámara grandes de Samsung Ultra o Xiaomi Pro? Consulta a nuestro Asesor IA o revisa los modelos disponibles en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué telescopios permiten aplicar mejor Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) con Android (usando modo Pro / RAW)?",
-      "a": "Cualquier telescopio astronómico serio de 70 mm a 200 mm con enfocador estándar de 1.25\" (como Celestron StarSense, Sky-Watcher Heritage/Skymax, Gskyer 70/90 mm u Orion StarBlast)."
+      "q": "¿Disparar en RAW en Android elimina el círculo negro alrededor de la Luna?",
+      "a": "El formato RAW no cambia la geometría óptica del adaptador, pero te permite trabajar con el sensor principal sin el recorte ni el procesamiento agresivo del modo automático, revelando mejor si existe un ligero viñeteo en las esquinas para corregirlo en el eje Z."
     },
     {
-      "q": "¿Necesito comprar accesorios costosos desde el primer día?",
-      "a": "No. Todos los kits recomendados de Celestron, Sky-Watcher, Gskyer y Orion incluyen al menos dos oculares y buscador de fábrica para estrenarlos la primera noche. Solo conviene sumar un filtro lunar, ocular Plössl/Zoom 1.25\" o adaptador NexYZ cuando ya hayas dominado la Luna y quieras dar el siguiente salto."
+      "q": "¿Cómo alinear el eje Z si el módulo de cámaras de mi Xiaomi o Samsung sobresale mucho?",
+      "a": "Los módulos sobresalientes como el del Galaxy S24 Ultra o Xiaomi 14 Ultra suelen inclinarse en pinzas estrechas. Apoya la mordaza por debajo del módulo de cámaras y verifica que la trasera del teléfono quede totalmente paralela al plano del ocular."
     },
     {
-      "q": "¿Dónde encuentro telescopios y accesorios compatibles verificados al mejor precio?",
-      "a": "En las tarjetas integradas de esta página tienes enlaces directos actualizados a Amazon Estados Unidos (amazon.com) con selector a Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "NASA Skywatching – Amateur Telescope & Moon Observation Guides",
-      "url": "https://science.nasa.gov/skywatching/"
+      "q": "¿Qué hago si al pasar de foto a video vuelve el círculo negro en Android?",
+      "a": "Cambia el ajuste de video a Modo Video Pro si tu teléfono lo incluye y bloquea la lente Wide 1x. Así mantendrás exactamente la misma posición Z que calibraste en fotografía sin que el sistema salte al teleobjetivo."
     }
   ],
   "related": [
-    "/astrofotografia-con-celular-para-principiantes/",
-    "/astrofotografia-con-celular-para-principiantes/como-evitar-que-el-celular-cambie-de-lente-solo-en-iphone-con-android-samsung-o-xiaomi-modo-pro/",
-    "/astrofotografia-con-celular-para-principiantes/como-evitar-que-el-celular-cambie-de-lente-solo-en-iphone-usando-adaptador-de-3-ejes-nexyz/",
-    "/astrofotografia-con-celular-para-principiantes/como-evitar-que-el-celular-cambie-de-lente-solo-en-iphone-usando-adaptador-simple-de-pinza/"
+    "/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-usando-adaptador-simple-de-pinza/",
+    "/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-en-maksutov-y-nexstar-goto/",
+    "/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-con-filtro-lunar-puesto-para-contrastar/",
+    "/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-desde-el-balcon-de-casa-en-minutos/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-ajustar-la-distancia-al-ocular-para-quitar-vineta-negra-con-android-samsung-o-xiaomi-modo-pro.webp"
 }

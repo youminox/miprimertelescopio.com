@@ -4,141 +4,110 @@
   "path": "/astrofotografia-con-celular-para-principiantes/que-se-puede-fotografiar-con-exposicion-larga-10s-en-telescopio-durante-cuarto-creciente-y-eclipse-lunar/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "que se puede fotografiar con exposicion larga 10s en telescopio durante cuarto creciente y eclipse lunar",
   "title": "Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial durante fases lunares crecientes y eclipses",
-  "seoTitle": "Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial durante fases lunares crecientes y eclipses | MiPrimerTelescopio.com",
-  "metaDescription": "Guía práctica paso a paso sobre Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial durante fases lunares crecientes y eclipses. Consejos de observación, apertura real y compatibilidad en Celestron, Sky-Watcher, Gskyer y Orion.",
-  "excerpt": "Explicación detallada sobre Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial durante fases lunares crecientes y eclipses: tutorial móvil afocal sobre qué puedes fotografiar con modo noche / 10 segundos y qué requiere montura ecuatorial durante fases lunares crecientes y eclipses.",
-  "quickAnswer": "Para dominar Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial durante fases lunares crecientes y eclipses, revisa primero la apertura real de tu telescopio (70–200 mm), comienza siempre con tu ocular de menor aumento (20–25 mm) y confirma que cualquier mejora use el estándar de 1.25\" (31.7 mm). Siguiendo esta tutorial móvil afocal sobre qué puedes fotografiar con modo noche / 10 segundos y qué requiere montura ecuatorial durante fases lunares crecientes y eclipses lograrás vistas claras desde casa en modelos Celestron, Sky-Watcher, Gskyer y Orion.",
+  "seoTitle": "Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial durante fases lunares crecientes y eclipses | miprimertelescopio.com",
+  "metaDescription": "Qué fotografiar en cuarto creciente y eclipse lunar sin quemar los cráteres con modo Noche 10 s y cuándo hace falta montura ecuatorial con seguimiento lunar.",
+  "excerpt": "Aprende qué tiempos usar en cuarto creciente (cráteres vs. luz cenicienta) y eclipses lunares totales sin quemar la foto, y cuándo hace falta montura ecuatorial con ritmo lunar.",
+  "quickAnswer": "En cuarto creciente, los cráteres exigen 1/125–1/250 s y la luz cenicienta 1–2 s; el modo Noche de 10 s quema el disco por completo. Durante la totalidad de un eclipse lunar bastan 1 a 4 segundos a ISO 800–1600 en trípode manual, reservando las tomas de 10 s o más para monturas ecuatoriales o GoTo en modo de seguimiento lunar.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial amateur astronomy photography, Three-quarter editorial studio angle from slightly above on an observation bench (50mm lens): smartphone mounted cleanly over telescope eyepiece with crisp Moon photography preview and Bluetooth shutter, on a solid wooden patio table facing a clear waxing crescent Moon above the horizon, soft diffused overcast terrace daylight with natural optical color fidelity. Photorealistic multi-coated glass lenses, anodized metal tubes, natural lighting, no text, no letters, no logos, no watermarks.",
+    "prompt": "Top-down flat-lay knolling arrangement with accessories: realistic scene illustrating 'Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial durante fases lunares crecientes y eclipses' (que se puede fotografiar con exposicion larga 10s en telescopio durante cuarto creciente y eclipse lunar) for miprimertelescopio.com, featuring equipment in terracotta copper accent with matte slate body, in a clean modern garage or studio corner with slate flooring, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial durante fases lunares crecientes y eclipses"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender a fondo **Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial durante fases lunares crecientes y eclipses** marca la diferencia entre abandonar un telescopio en el clóset o disfrutar noches inolvidables mirando la Luna, Saturno y Júpiter desde casa. En **MiPrimerTelescopio.com** elaboramos esta **tutorial móvil afocal sobre qué puedes fotografiar con modo noche / 10 segundos y qué requiere montura ecuatorial durante fases lunares crecientes y eclipses** pensada para aficionados que usan o piensan comprar equipos **Celestron, Sky-Watcher, Gskyer u Orion** en **Amazon Estados Unidos**."
+      "text": "La Luna cambia radicalmente de luminosidad según su fase: en **cuarto creciente**, la zona iluminada brilla con fuerza mientras el limbo oscuro apenas refleja un resplandor tenue llamado **luz cenicienta**; en cambio, durante la totalidad de un **eclipse lunar**, su brillo cae unas **10,000 veces**. Intentar fotografiar ambos escenarios con el mismo modo Noche de **10 segundos** garantiza cráteres quemados o borrosos, como explicamos en nuestro [hub de astrofotografía con celular](/astrofotografia-con-celular-para-principiantes/)."
     },
     {
       "type": "h2",
-      "text": "Claves ópticas y prácticas sobre Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial durante fases lunares crecientes y eclipses"
-    },
-    {
-      "type": "p",
-      "text": "Al aplicar correctamente esta **tutorial móvil afocal sobre qué puedes fotografiar con modo noche / 10 segundos y qué requiere montura ecuatorial durante fases lunares crecientes y eclipses**, es fundamental considerar cuatro variables juntas: la **apertura real en milímetros (`70 mm`, `80 mm`, `114 mm`, `130 mm` o `150–200 mm`)**, el **aumento útil (`distancia focal del tubo ÷ ocular`, nunca más de `2× apertura`)**, la **estabilidad de la montura en tu espacio disponible** y la **compatibilidad `1.25\"`/`2\"` de oculares, Barlow, buscadores, adaptadores de celular y estuches**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla práctica de principiante antes de observar",
-      "text": "Empieza siempre apuntando con el ocular de número más alto (25 mm o 20 mm), ya que ofrece la vista más amplia, luminosa y fácil de enfocar. Solo cuando el astro esté centrado en el medio cambia al ocular de 10 mm o añade la Barlow 2x."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica en Celestron, Sky-Watcher, Gskyer y Orion"
+      "text": "Tiempos exactos para cuarto creciente vs. eclipse lunar total sin motor"
     },
     {
       "type": "table",
-      "caption": "Compatibilidad y referencia práctica aplicada a Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial durante fases lunares crecientes y eclipses",
       "headers": [
-        "Marca y Serie Principal",
-        "Modelos Referentes en Amazon EE. UU.",
-        "Qué Se Observa y Montaje",
-        "Estándar y Mejora Compatible"
+        "Escenario lunar",
+        "Exposición correcta en trípode manual",
+        "Qué pasa si fuerzas 10 s sin seguimiento ecuatorial"
       ],
       "rows": [
         [
-          "**Celestron**",
-          "[StarSense LT 80AZ](/telescopios-celestron/celestron-starsense-explorer-lt-80az-resena-que-se-ve-y-accesorios/) · AstroMaster 90AZ · NexStar 4SE/6SE",
-          "Cráteres lunares, Saturno y Júpiter con guiado por app o GoTo; armado rápido sin colimar en refractores",
-          "1.25\" universal · Zoom 8–24 mm, X-Cel LX, Barlow Omni 2x y NexYZ"
+          "Cráteres en el terminador (cuarto creciente)",
+          "1/125 s a 1/250 s (ISO 100)",
+          "Blanco puro sin relieve y doble borde por deriva"
         ],
         [
-          "**Sky-Watcher**",
-          "[Heritage 130P](/telescopios-sky-watcher/sky-watcher-heritage-130p-dobsoniano-mesa-resena-y-compatibilidad/) / 150P · Virtuoso GTi · Classic 200P · Skymax 127",
-          "Máxima apertura para departamento (mesa plegable en 1 min) y detalles planetarios/nebulosas",
-          "1.25\" (y 2\" en Classic 200P) · Ocular 6mm 66°, colimador Cheshire y escudo anti-luz"
+          "Luz cenicienta (parte oscura en creciente)",
+          "1 s a 2 s (ISO 800–1600)",
+          "El disco lunar se desplaza y emborrona el limbo"
         ],
         [
-          "**Gskyer**",
-          "[Gskyer AZ70400 (70mm)](/telescopios-gskyer-y-orion/gskyer-az70400-telescopio-70mm-resena-honesta-y-mejoras/) · AZ80400 · AZ90600",
-          "Kits económicos con mochila ideales para Luna y primeras vistas planetarias de regalo",
-          "1.25\" estándar · Conviene mejorar el ocular básico con Plössl 9mm/15mm y filtro lunar"
+          "Fase parcial de eclipse lunar",
+          "1/60 s a 1/125 s (ISO 100–200)",
+          "Satura la parte iluminada y oculta el tono cobrizo"
         ],
         [
-          "**Orion**",
-          "[StarBlast 4.5 (114mm)](/telescopios-gskyer-y-orion/orion-starblast-4-5-astro-reflector-resena-familia-y-planetas/) · SkyScanner 100mm · SkyQuest XT6/XT8",
-          "Base de mesa prearmada muy firme para familias y balcones sin vibración de trípodes débiles",
-          "1.25\" estándar · Excelente pareja con Shorty 2x Barlow y buscador EZ Finder II"
+          "Totalidad de eclipse (Luna de sangre)",
+          "1 s a 4 s (ISO 800–1600)",
+          "Estrellas de fondo y cráteres salen movidos en 10 s"
         ]
+      ],
+      "caption": "Parámetros de exposición recomendados según fase lunar y tipo de montura"
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "En un **iPhone**, el cambio automático al lente macro o la exposición nocturna automática pueden arruinar la Luna roja durante un eclipse. Bloquea el sensor principal **1x** y fija el enfoque al infinito tal como detallamos en nuestra guía para [iPhone Pro bloqueando el modo macro](/astrofotografia-con-celular-para-principiantes/como-fotografiar-conjuncion-luna-venus-y-jupiter-con-movil-con-iphone-pro-y-camara-principal/).",
+      "title": "Bloquea el lente principal 1x antes de la totalidad del eclipse"
+    },
+    {
+      "type": "h2",
+      "text": "Flujo rápido para capturar ambas caras de la Luna sin quemar la imagen"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Para el cuarto creciente en HDR:** toma una foto rápida a **1/200 s** para los cráteres del terminador y otra de **1.5 segundos** a **ISO 800** para la luz cenicienta sin mover el telescopio.",
+        "**Para la totalidad del eclipse:** retira cualquier filtro lunar y usa **2 segundos** con **ISO 1600** en ocular de **25 mm**; conseguirás el tono cobrizo con estrellas puntuales alrededor.",
+        "**Si usas GoTo o seguimiento:** recuerda que los tubos [Maksutov y NexStar GoTo](/astrofotografia-con-celular-para-principiantes/como-fotografiar-conjuncion-luna-venus-y-jupiter-con-movil-en-maksutov-y-nexstar-goto/) permiten seleccionar velocidad de seguimiento **Lunar** en el mando para compensar el movimiento propio de la Luna."
       ]
     },
     {
       "type": "h2",
-      "text": "Guía paso a paso: Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial durante fases lunares crecientes y eclipses"
+      "text": "Cuándo necesitas montura ecuatorial con velocidad lunar en un eclipse"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Verifica el diámetro del enfocador y las condiciones del cielo",
-          "text": "Comprueba si tu equipo usa enfocador de 1.25\" (31.7 mm) o suma 2\" (50.8 mm), deja aclimatar el tubo 15–30 minutos al aire libre y evita mirar a través de ventanas cerradas o sobre techos calientes."
-        },
-        {
-          "name": "Aplica el ajuste óptimo de ocular, enfoque o adaptador",
-          "text": "Sigue los criterios de esta tutorial móvil afocal sobre qué puedes fotografiar con modo noche / 10 segundos y qué requiere montura ecuatorial durante fases lunares crecientes y eclipses, moviendo la rueda de enfoque con toques suaves hasta lograr estrellas puntuales como alfileres antes de juzgar la nitidez."
-        },
-        {
-          "name": "Evalúa si necesitas sumar un accesorio compatible",
-          "text": "Si notas reflejo molesto en la Luna usa un filtro lunar 1.25\"; si el campo se queda corto mejora el ocular de serie con un Plössl/Zoom; y para fotos lunares estables fija el teléfono con un adaptador de 3 ejes."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que frustran a principiantes (y cómo evitarlos)"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Forzar aumentos imposibles desde la primera noche:** usar un ocular de 4 mm combinado con Barlow 3x oscurece y emborrona Saturno hasta volverlo imposible de seguir. Consulta nuestra guía de **[apertura real vs aumentos](/apertura-aumentos-y-tipos-de-telescopios/apertura-real-vs-aumento-falso-675x-como-calcular-aumentos/)**.",
-        "**Comprar accesorios sin revisar compatibilidad física:** revisa nuestra guía de **[compatibilidad de oculares, Barlow, buscadores, adaptadores y estuches](/compatibilidad-de-oculares-barlow-y-accesorios/guia-compatibilidad-oculares-1-25-y-2-pulgadas-barlow-y-adaptadores/)** antes de pedir.",
-        "**Descuidar la seguridad solar:** recuerda jamás mirar al Sol sin filtro frontal certificado ISO 12312-2."
-      ]
+      "type": "p",
+      "text": "Si quieres combinar en una sola toma larga de **10 a 15 segundos** el disco rojo profundo de un eclipse lunar muy oscuro junto con las estrellas tenues de la Vía Láctea o cúmulos vecinos (como las Pléyades durante una ocultación), un trípode manual no sirve: la Luna se mueve incluso a distinto ritmo que las estrellas. Necesitarás una **montura ecuatorial motorizada** configurada en **seguimiento lunar** (o guiado sobre el propio borde lunar) para mantener los cráteres definidos durante toda la exposición."
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar qué telescopio, ocular, lente de Barlow o adaptador de celular en Amazon resuelve exactamente tu caso? Pregúntale gratis a nuestro Asesor Astronómico IA."
+      "text": "¿Estás preparando tu equipo para el próximo eclipse o fase creciente? Consulta al Asesor IA del portal o verifica el stock actual de telescopios y adaptadores en las tarjetas de Amazon integradas."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué telescopios permiten aplicar mejor Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial durante fases lunares crecientes y eclipses?",
-      "a": "Cualquier telescopio astronómico serio de 70 mm a 200 mm con enfocador estándar de 1.25\" (como Celestron StarSense, Sky-Watcher Heritage/Skymax, Gskyer 70/90 mm u Orion StarBlast)."
+      "q": "¿Por qué no puedo usar 10 segundos para sacar la luz cenicienta en cuarto creciente?",
+      "a": "Porque el lado iluminado es millones de veces más brillante que el lado en sombra. En 10 segundos la parte iluminada estalla en blanco puro y la Luna se desplaza varios píxeles. Es mejor usar 1 a 2 segundos para la luz cenicienta y fusionarla con una toma de 1/200 s."
     },
     {
-      "q": "¿Necesito comprar accesorios costosos desde el primer día?",
-      "a": "No. Todos los kits recomendados de Celestron, Sky-Watcher, Gskyer y Orion incluyen al menos dos oculares y buscador de fábrica para estrenarlos la primera noche. Solo conviene sumar un filtro lunar, ocular Plössl/Zoom 1.25\" o adaptador NexYZ cuando ya hayas dominado la Luna y quieras dar el siguiente salto."
+      "q": "¿Necesito montura ecuatorial obligatoriamente para fotografiar un eclipse lunar total?",
+      "a": "No necesariamente. Si usas un ocular de 25 mm en un telescopio de focal moderada, exposiciones de 1.5 a 3 segundos a ISO 1600 capturan muy bien el color rojo de la totalidad sin trazos molestos. Solo para 10 segundos o más necesitas seguimiento lunar."
     },
     {
-      "q": "¿Dónde encuentro telescopios y accesorios compatibles verificados al mejor precio?",
-      "a": "En las tarjetas integradas de esta página tienes enlaces directos actualizados a Amazon Estados Unidos (amazon.com) con selector a Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "NASA Skywatching – Amateur Telescope & Moon Observation Guides",
-      "url": "https://science.nasa.gov/skywatching/"
+      "q": "¿Qué diferencia hay entre seguimiento sideral y seguimiento lunar en la montura?",
+      "a": "La Luna se desplaza hacia el este respecto a las estrellas de fondo a su propio ritmo orbital, ligeramente más lento que la velocidad sideral aparente. Por eso las monturas GoTo y ecuatoriales avanzadas ofrecen un modo específico de seguimiento lunar."
     }
   ],
   "related": [
-    "/astrofotografia-con-celular-para-principiantes/",
-    "/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-durante-cuarto-creciente-y-eclipse-lunar/",
-    "/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-desde-el-balcon-de-casa-en-minutos/",
-    "/astrofotografia-con-celular-para-principiantes/como-ajustar-la-distancia-al-ocular-para-quitar-vineta-negra-con-iphone-pro-y-camara-principal/"
+    "/astrofotografia-con-celular-para-principiantes/como-fotografiar-conjuncion-luna-venus-y-jupiter-con-movil-con-iphone-pro-y-camara-principal/",
+    "/astrofotografia-con-celular-para-principiantes/como-fotografiar-conjuncion-luna-venus-y-jupiter-con-movil-usando-adaptador-simple-de-pinza/",
+    "/astrofotografia-con-celular-para-principiantes/como-fotografiar-conjuncion-luna-venus-y-jupiter-con-movil-en-maksutov-y-nexstar-goto/",
+    "/astrofotografia-con-celular-para-principiantes/como-fotografiar-conjuncion-luna-venus-y-jupiter-con-movil-con-filtro-lunar-puesto-para-contrastar/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/que-se-puede-fotografiar-con-exposicion-larga-10s-en-telescopio-durante-cuarto-creciente-y-eclipse-lunar.webp"
 }

@@ -4,141 +4,118 @@
   "path": "/astrofotografia-con-celular-para-principiantes/como-ajustar-la-distancia-al-ocular-para-quitar-vineta-negra-durante-cuarto-creciente-y-eclipse-lunar/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como ajustar la distancia al ocular para quitar vineta negra durante cuarto creciente y eclipse lunar",
   "title": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) durante fases lunares crecientes y eclipses",
-  "seoTitle": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) durante fases lunares crecientes y eclipses | MiPrimerTelescopio.com",
-  "metaDescription": "Guía práctica paso a paso sobre Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) durante fases lunares crecientes y eclipses. Consejos de observación, apertura real y compatibilidad en Celestron, Sky-Watcher, Gskyer y Orion.",
-  "excerpt": "Explicación detallada sobre Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) durante fases lunares crecientes y eclipses: tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) durante fases lunares crecientes y eclipses.",
-  "quickAnswer": "Para dominar Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) durante fases lunares crecientes y eclipses, revisa primero la apertura real de tu telescopio (70–200 mm), comienza siempre con tu ocular de menor aumento (20–25 mm) y confirma que cualquier mejora use el estándar de 1.25\" (31.7 mm). Siguiendo esta tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) durante fases lunares crecientes y eclipses lograrás vistas claras desde casa en modelos Celestron, Sky-Watcher, Gskyer y Orion.",
+  "seoTitle": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) durante fases lunares crecientes y eclipses | miprimertelescopio.com",
+  "metaDescription": "Aprende a ajustar la profundidad Z del adaptador de celular para quitar la viñeta negra en cuarto creciente y eclipses lunares sin quemar cráteres.",
+  "excerpt": "Elimina el aro negro de viñeteo ajustando el eje Z de tu adaptador en cuartos crecientes y eclipses lunares para lograr exposición equilibrada y cráteres nítidos.",
+  "quickAnswer": "Para eliminar el viñeteo en cuartos crecientes y eclipses, calibra el eje Z antes de la fase crítica hasta que el disco iluminado cubra las esquinas sin sombra negra. Así evitas que el fotómetro del móvil sobreexponga los cráteres por culpa de un borde oscuro artificial y mantienes limpio el contraste del terminador.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial amateur astronomy photography, Oblique desk photography with soft optical reflections and crisp glass textures: smartphone mounted cleanly over telescope eyepiece with crisp Moon photography preview and Bluetooth shutter, on a dark slate observation mat with brass focus knobs and coated objective cap open, soft diffused overcast terrace daylight with natural optical color fidelity. Photorealistic multi-coated glass lenses, anodized metal tubes, natural lighting, no text, no letters, no logos, no watermarks.",
+    "prompt": "Close-up ergonomic grip and control panel perspective in crisp daylight: realistic scene illustrating 'Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) durante fases lunares crecientes y eclipses' (como ajustar la distancia al ocular para quitar vineta negra durante cuarto creciente y eclipse lunar) for miprimertelescopio.com, featuring equipment in arctic white with warm stone-gray details, in a well-organized domestic utility area with natural plants nearby, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) durante fases lunares crecientes y eclipses"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender a fondo **Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) durante fases lunares crecientes y eclipses** marca la diferencia entre abandonar un telescopio en el clóset o disfrutar noches inolvidables mirando la Luna, Saturno y Júpiter desde casa. En **MiPrimerTelescopio.com** elaboramos esta **tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) durante fases lunares crecientes y eclipses** pensada para aficionados que usan o piensan comprar equipos **Celestron, Sky-Watcher, Gskyer u Orion** en **Amazon Estados Unidos**."
+      "text": "Durante un cuarto creciente o un eclipse lunar total, la diferencia de brillo entre el cielo oscuro y el disco lunar engaña al sensor del teléfono. Si además dejas un anillo negro de viñeteo rodeando la imagen por una mala distancia Z, el fotómetro de la cámara promedia esa oscuridad artificial y sobreexpone los cráteres hasta quemarlos en blanco puro."
     },
     {
       "type": "h2",
-      "text": "Claves ópticas y prácticas sobre Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) durante fases lunares crecientes y eclipses"
+      "text": "Por qué el viñeteo arruina la exposición en fases crecientes y eclipses"
     },
     {
       "type": "p",
-      "text": "Al aplicar correctamente esta **tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) durante fases lunares crecientes y eclipses**, es fundamental considerar cuatro variables juntas: la **apertura real en milímetros (`70 mm`, `80 mm`, `114 mm`, `130 mm` o `150–200 mm`)**, el **aumento útil (`distancia focal del tubo ÷ ocular`, nunca más de `2× apertura`)**, la **estabilidad de la montura en tu espacio disponible** y la **compatibilidad `1.25\"`/`2\"` de oculares, Barlow, buscadores, adaptadores de celular y estuches**."
+      "text": "Cuando la cámara está demasiado lejos del ocular en el eje Z, la pupila de salida del telescopio —que suele medir entre **2 y 4 mm** con un ocular de **25 mm**— no llena el cono de entrada de la lente principal del móvil. El resultado es un círculo iluminado en el centro rodeado de negro absoluto. En un cuarto creciente, el sistema automático intenta rescatar luz de ese borde negro y quema el terminador lunar; en la fase de totalidad de un eclipse lunar, ese mismo aro negro recorta la tenue luz cobriza y genera halos internos molestos."
+    },
+    {
+      "type": "p",
+      "text": "La solución pasa por clavar la profundidad Z antes de que avance el eclipse o caiga la noche. Si utilizas un **iPhone**, conviene revisar nuestra guía sobre [cómo bloquear el modo macro y disparar sin vibraciones en iPhone](/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-con-iphone-pro-y-camara-principal/), ya que al acercar el eje Z el teléfono suele saltar automáticamente al lente ultra gran angular y reintroducir viñeteo severo."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Evento lunar",
+        "Ocular sugerido",
+        "Ajuste Z respecto al vidrio",
+        "Control de brillo recomendado"
+      ],
+      "rows": [
+        [
+          "Cuarto creciente (alto contraste)",
+          "25 mm o Zoom 8–24 mm en 18 mm",
+          "12 a 15 mm (ojera plegada)",
+          "Filtro lunar ND o bajar EV a -1.5"
+        ],
+        [
+          "Luna llena (brillo máximo)",
+          "25 mm con filtro lunar 13%",
+          "10 a 14 mm sin tocar el cristal",
+          "ISO 50–100 y velocidad 1/250 s"
+        ],
+        [
+          "Eclipse lunar total (Luna roja)",
+          "25 mm o 20 mm (campo amplio)",
+          "13 a 16 mm (máxima pupila limpia)",
+          "ISO 800–1600 y 1/2 s a 1 s en GoTo"
+        ]
+      ],
+      "caption": "Distancia Z óptima y ajustes recomendados según la fase lunar"
+    },
+    {
+      "type": "h2",
+      "text": "Método rápido para alinear el eje Z antes de la totalidad del eclipse"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Aprovecha los **30 minutos previos** al eclipse o cuando la Luna creciente aún está alta para calibrar el eje Z con luz crepuscular.",
+        "Centra un cráter brillante como **Tycho** o **Copérnico** y acerca el teléfono en Z hasta que las sombras de las esquinas desaparezcan por completo.",
+        "Si notas reflejos fantasma en los bordes durante el cuarto creciente, enrosca un filtro neutro en el barrilete del ocular; te explicamos cómo combinarlo en [disparo estable con filtro lunar de densidad neutra](/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-con-filtro-lunar-puesto-para-contrastar/).",
+        "Aprieta la contratuerca del eje Z y evita desmontar el teléfono del adaptador durante las distintas fases del eclipse."
+      ]
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Regla práctica de principiante antes de observar",
-      "text": "Empieza siempre apuntando con el ocular de número más alto (25 mm o 20 mm), ya que ofrece la vista más amplia, luminosa y fácil de enfocar. Solo cuando el astro esté centrado en el medio cambia al ocular de 10 mm o añade la Barlow 2x."
+      "text": "Un eclipse lunar completo dura más de **3 horas** y la Luna cambia mucho de altura en el cielo. En telescopios computarizados como el **Celestron NexStar 6SE**, la rotación del tubo no afecta al eje Z si la diagonal de 90° está bien apretada, pero conviene revisar la alineación X/Y cada 45 minutos.",
+      "title": "Cuidado con los cambios de inclinación durante un eclipse"
     },
     {
       "type": "h2",
-      "text": "Cómo aplica en Celestron, Sky-Watcher, Gskyer y Orion"
+      "text": "Estabilidad y seguimiento mientras el disco lunar cruza el campo"
     },
     {
-      "type": "table",
-      "caption": "Compatibilidad y referencia práctica aplicada a Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) durante fases lunares crecientes y eclipses",
-      "headers": [
-        "Marca y Serie Principal",
-        "Modelos Referentes en Amazon EE. UU.",
-        "Qué Se Observa y Montaje",
-        "Estándar y Mejora Compatible"
-      ],
-      "rows": [
-        [
-          "**Celestron**",
-          "[StarSense LT 80AZ](/telescopios-celestron/celestron-starsense-explorer-lt-80az-resena-que-se-ve-y-accesorios/) · AstroMaster 90AZ · NexStar 4SE/6SE",
-          "Cráteres lunares, Saturno y Júpiter con guiado por app o GoTo; armado rápido sin colimar en refractores",
-          "1.25\" universal · Zoom 8–24 mm, X-Cel LX, Barlow Omni 2x y NexYZ"
-        ],
-        [
-          "**Sky-Watcher**",
-          "[Heritage 130P](/telescopios-sky-watcher/sky-watcher-heritage-130p-dobsoniano-mesa-resena-y-compatibilidad/) / 150P · Virtuoso GTi · Classic 200P · Skymax 127",
-          "Máxima apertura para departamento (mesa plegable en 1 min) y detalles planetarios/nebulosas",
-          "1.25\" (y 2\" en Classic 200P) · Ocular 6mm 66°, colimador Cheshire y escudo anti-luz"
-        ],
-        [
-          "**Gskyer**",
-          "[Gskyer AZ70400 (70mm)](/telescopios-gskyer-y-orion/gskyer-az70400-telescopio-70mm-resena-honesta-y-mejoras/) · AZ80400 · AZ90600",
-          "Kits económicos con mochila ideales para Luna y primeras vistas planetarias de regalo",
-          "1.25\" estándar · Conviene mejorar el ocular básico con Plössl 9mm/15mm y filtro lunar"
-        ],
-        [
-          "**Orion**",
-          "[StarBlast 4.5 (114mm)](/telescopios-gskyer-y-orion/orion-starblast-4-5-astro-reflector-resena-familia-y-planetas/) · SkyScanner 100mm · SkyQuest XT6/XT8",
-          "Base de mesa prearmada muy firme para familias y balcones sin vibración de trípodes débiles",
-          "1.25\" estándar · Excelente pareja con Shorty 2x Barlow y buscador EZ Finder II"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Guía paso a paso: Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) durante fases lunares crecientes y eclipses"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Verifica el diámetro del enfocador y las condiciones del cielo",
-          "text": "Comprueba si tu equipo usa enfocador de 1.25\" (31.7 mm) o suma 2\" (50.8 mm), deja aclimatar el tubo 15–30 minutos al aire libre y evita mirar a través de ventanas cerradas o sobre techos calientes."
-        },
-        {
-          "name": "Aplica el ajuste óptimo de ocular, enfoque o adaptador",
-          "text": "Sigue los criterios de esta tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) durante fases lunares crecientes y eclipses, moviendo la rueda de enfoque con toques suaves hasta lograr estrellas puntuales como alfileres antes de juzgar la nitidez."
-        },
-        {
-          "name": "Evalúa si necesitas sumar un accesorio compatible",
-          "text": "Si notas reflejo molesto en la Luna usa un filtro lunar 1.25\"; si el campo se queda corto mejora el ocular de serie con un Plössl/Zoom; y para fotos lunares estables fija el teléfono con un adaptador de 3 ejes."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que frustran a principiantes (y cómo evitarlos)"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Forzar aumentos imposibles desde la primera noche:** usar un ocular de 4 mm combinado con Barlow 3x oscurece y emborrona Saturno hasta volverlo imposible de seguir. Consulta nuestra guía de **[apertura real vs aumentos](/apertura-aumentos-y-tipos-de-telescopios/apertura-real-vs-aumento-falso-675x-como-calcular-aumentos/)**.",
-        "**Comprar accesorios sin revisar compatibilidad física:** revisa nuestra guía de **[compatibilidad de oculares, Barlow, buscadores, adaptadores y estuches](/compatibilidad-de-oculares-barlow-y-accesorios/guia-compatibilidad-oculares-1-25-y-2-pulgadas-barlow-y-adaptadores/)** antes de pedir.",
-        "**Descuidar la seguridad solar:** recuerda jamás mirar al Sol sin filtro frontal certificado ISO 12312-2."
-      ]
+      "type": "p",
+      "text": "Una vez eliminada la viñeta negra en profundidad Z, el siguiente enemigo en eclipses lunares totales es la trepidación por exposiciones largas de hasta **1 segundo**. En monturas motorizadas puedes mantener la Luna centrada sin tocar el tubo; descubre cómo optimizarlo en nuestra guía para [tomar fotos sin vibraciones en tubos Maksutov y NexStar](/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-en-maksutov-y-nexstar-goto/). Si observas con un refractor manual, dispara siempre con temporizador de 3 segundos en ráfagas cortas entre fase y fase."
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar qué telescopio, ocular, lente de Barlow o adaptador de celular en Amazon resuelve exactamente tu caso? Pregúntale gratis a nuestro Asesor Astronómico IA."
+      "text": "Revisa la disponibilidad actual de adaptadores de 3 ejes, filtros lunares y telescopios con seguimiento en las tarjetas de Amazon de esta página, o consulta con nuestro Asesor IA para armar tu equipo antes del próximo eclipse."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué telescopios permiten aplicar mejor Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) durante fases lunares crecientes y eclipses?",
-      "a": "Cualquier telescopio astronómico serio de 70 mm a 200 mm con enfocador estándar de 1.25\" (como Celestron StarSense, Sky-Watcher Heritage/Skymax, Gskyer 70/90 mm u Orion StarBlast)."
+      "q": "¿Tengo que cambiar la profundidad Z si paso de un ocular de 25 mm a uno de 10 mm durante el eclipse?",
+      "a": "Sí, suele ser necesario reajustar entre 2 y 4 mm el eje Z porque cada ocular tiene un alivio ocular distinto. Un ocular de 25 mm exige más separación que uno de 10 mm para llenar el sensor sin bordes oscuros."
     },
     {
-      "q": "¿Necesito comprar accesorios costosos desde el primer día?",
-      "a": "No. Todos los kits recomendados de Celestron, Sky-Watcher, Gskyer y Orion incluyen al menos dos oculares y buscador de fábrica para estrenarlos la primera noche. Solo conviene sumar un filtro lunar, ocular Plössl/Zoom 1.25\" o adaptador NexYZ cuando ya hayas dominado la Luna y quieras dar el siguiente salto."
+      "q": "¿Por qué desaparece la viñeta de un lado pero sigue apareciendo una media luna negra en el borde opuesto?",
+      "a": "Ocurre porque el smartphone está ligeramente desplazado en los ejes X o Y respecto al centro del ocular, aunque la distancia Z sea correcta. Mueve las perillas laterales milímetro a milímetro hasta centrar la luz."
     },
     {
-      "q": "¿Dónde encuentro telescopios y accesorios compatibles verificados al mejor precio?",
-      "a": "En las tarjetas integradas de esta página tienes enlaces directos actualizados a Amazon Estados Unidos (amazon.com) con selector a Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "NASA Skywatching – Amateur Telescope & Moon Observation Guides",
-      "url": "https://science.nasa.gov/skywatching/"
+      "q": "¿Debo dejar puesto el filtro lunar durante la fase total de un eclipse?",
+      "a": "Durante la totalidad la Luna es cientos de veces más tenue que en cuarto creciente, por lo que conviene retirar el filtro lunar para no perder señal y aprovechar toda la luz captada por el espejo o lente."
     }
   ],
   "related": [
-    "/astrofotografia-con-celular-para-principiantes/",
-    "/astrofotografia-con-celular-para-principiantes/como-evitar-que-el-celular-cambie-de-lente-solo-en-iphone-durante-cuarto-creciente-y-eclipse-lunar/",
-    "/astrofotografia-con-celular-para-principiantes/como-evitar-que-el-celular-cambie-de-lente-solo-en-iphone-desde-el-balcon-de-casa-en-minutos/",
-    "/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-con-iphone-pro-y-camara-principal/"
+    "/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-con-iphone-pro-y-camara-principal/",
+    "/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-usando-adaptador-simple-de-pinza/",
+    "/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-en-maksutov-y-nexstar-goto/",
+    "/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-con-filtro-lunar-puesto-para-contrastar/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-ajustar-la-distancia-al-ocular-para-quitar-vineta-negra-durante-cuarto-creciente-y-eclipse-lunar.webp"
 }

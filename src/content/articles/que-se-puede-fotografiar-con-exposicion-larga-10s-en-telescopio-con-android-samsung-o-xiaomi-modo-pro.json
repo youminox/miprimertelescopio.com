@@ -4,141 +4,132 @@
   "path": "/astrofotografia-con-celular-para-principiantes/que-se-puede-fotografiar-con-exposicion-larga-10s-en-telescopio-con-android-samsung-o-xiaomi-modo-pro/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "que se puede fotografiar con exposicion larga 10s en telescopio con android samsung o xiaomi modo pro",
   "title": "Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial con Android (usando modo Pro / RAW)",
-  "seoTitle": "Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial con Android (usando modo Pro / RAW) | MiPrimerTelescopio.com",
-  "metaDescription": "Guía práctica paso a paso sobre Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial con Android (usando modo Pro / RAW). Consejos de observación, apertura real y compatibilidad en Celestron, Sky-Watcher, Gskyer y Orion.",
-  "excerpt": "Explicación detallada sobre Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial con Android (usando modo Pro / RAW): tutorial móvil afocal sobre qué puedes fotografiar con modo noche / 10 segundos y qué requiere montura ecuatorial con Android (usando modo Pro / RAW).",
-  "quickAnswer": "Para dominar Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial con Android (usando modo Pro / RAW), revisa primero la apertura real de tu telescopio (70–200 mm), comienza siempre con tu ocular de menor aumento (20–25 mm) y confirma que cualquier mejora use el estándar de 1.25\" (31.7 mm). Siguiendo esta tutorial móvil afocal sobre qué puedes fotografiar con modo noche / 10 segundos y qué requiere montura ecuatorial con Android (usando modo Pro / RAW) lograrás vistas claras desde casa en modelos Celestron, Sky-Watcher, Gskyer y Orion.",
-  "readingMinutes": 6,
+  "seoTitle": "Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial con Android (usando modo Pro / RAW) | miprimertelescopio.com",
+  "metaDescription": "Qué puedes fotografiar con exposición de 10 segundos usando modo Pro y RAW en Android (Samsung/Xiaomi) a través de tu telescopio y cuándo necesitas montura…",
+  "excerpt": "Aprende a usar el modo Pro y RAW de Android (Samsung y Xiaomi) en exposiciones de hasta 10 segundos con telescopio: qué objetos se logran y dónde empieza el límite de la montura ecuatorial.",
+  "quickAnswer": "Con el **modo Pro (RAW)** de **Samsung o Xiaomi**, las exposiciones de **4 s a 10 s** a **ISO 800–1600** con ocular de **25 mm** capturan cúmulos abiertos, el centro de **M42 (Orión)** y núcleos galácticos brillantes. Para brazos espirales tenues y tomas largas sin estelas ni rotación de campo, es necesaria una **montura ecuatorial**.",
+  "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial amateur astronomy photography, Oblique desk photography with soft optical reflections and crisp glass textures: smartphone mounted cleanly over telescope eyepiece with crisp Moon photography preview and Bluetooth shutter, on a solid wooden patio table facing a clear waxing crescent Moon above the horizon, soft diffused overcast terrace daylight with natural optical color fidelity. Photorealistic multi-coated glass lenses, anodized metal tubes, natural lighting, no text, no letters, no logos, no watermarks.",
+    "prompt": "Diagonal isometric product-in-use composition in modern home setting: realistic scene illustrating 'Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial con Android (usando modo Pro / RAW)' (que se puede fotografiar con exposicion larga 10s en telescopio con android samsung o xiaomi modo pro) for miprimertelescopio.com, featuring equipment in terracotta copper accent with matte slate body, on a solid oak workbench in a tidy modern home space, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial con Android (usando modo Pro / RAW)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender a fondo **Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial con Android (usando modo Pro / RAW)** marca la diferencia entre abandonar un telescopio en el clóset o disfrutar noches inolvidables mirando la Luna, Saturno y Júpiter desde casa. En **MiPrimerTelescopio.com** elaboramos esta **tutorial móvil afocal sobre qué puedes fotografiar con modo noche / 10 segundos y qué requiere montura ecuatorial con Android (usando modo Pro / RAW)** pensada para aficionados que usan o piensan comprar equipos **Celestron, Sky-Watcher, Gskyer u Orion** en **Amazon Estados Unidos**."
+      "text": "Los teléfonos Android de gama media y alta —especialmente **Samsung Galaxy (modo Pro / Expert RAW)** y **Xiaomi (modo Pro)**— permiten fijar manualmente **10 segundos de obturación**, **ISO 1600** y archivo **DNG (RAW)** sin procesar. Al acoplarlos a un telescopio de iniciación, esa libertad evita que el software nocturno invente texturas o borre estrellas débiles, pero también expone de inmediato el movimiento de la Tierra si no respetas los límites de aumento y distancia focal frente a una montura ecuatorial. Empieza repasando las bases en el [hub de astrofotografía con celular para principiantes](/astrofotografia-con-celular-para-principiantes/)."
     },
     {
       "type": "h2",
-      "text": "Claves ópticas y prácticas sobre Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial con Android (usando modo Pro / RAW)"
+      "text": "Configuración exacta del modo Pro / RAW en Samsung y Xiaomi"
     },
     {
       "type": "p",
-      "text": "Al aplicar correctamente esta **tutorial móvil afocal sobre qué puedes fotografiar con modo noche / 10 segundos y qué requiere montura ecuatorial con Android (usando modo Pro / RAW)**, es fundamental considerar cuatro variables juntas: la **apertura real en milímetros (`70 mm`, `80 mm`, `114 mm`, `130 mm` o `150–200 mm`)**, el **aumento útil (`distancia focal del tubo ÷ ocular`, nunca más de `2× apertura`)**, la **estabilidad de la montura en tu espacio disponible** y la **compatibilidad `1.25\"`/`2\"` de oculares, Barlow, buscadores, adaptadores de celular y estuches**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla práctica de principiante antes de observar",
-      "text": "Empieza siempre apuntando con el ocular de número más alto (25 mm o 20 mm), ya que ofrece la vista más amplia, luminosa y fácil de enfocar. Solo cuando el astro esté centrado en el medio cambia al ocular de 10 mm o añade la Barlow 2x."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica en Celestron, Sky-Watcher, Gskyer y Orion"
-    },
-    {
-      "type": "table",
-      "caption": "Compatibilidad y referencia práctica aplicada a Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial con Android (usando modo Pro / RAW)",
-      "headers": [
-        "Marca y Serie Principal",
-        "Modelos Referentes en Amazon EE. UU.",
-        "Qué Se Observa y Montaje",
-        "Estándar y Mejora Compatible"
-      ],
-      "rows": [
-        [
-          "**Celestron**",
-          "[StarSense LT 80AZ](/telescopios-celestron/celestron-starsense-explorer-lt-80az-resena-que-se-ve-y-accesorios/) · AstroMaster 90AZ · NexStar 4SE/6SE",
-          "Cráteres lunares, Saturno y Júpiter con guiado por app o GoTo; armado rápido sin colimar en refractores",
-          "1.25\" universal · Zoom 8–24 mm, X-Cel LX, Barlow Omni 2x y NexYZ"
-        ],
-        [
-          "**Sky-Watcher**",
-          "[Heritage 130P](/telescopios-sky-watcher/sky-watcher-heritage-130p-dobsoniano-mesa-resena-y-compatibilidad/) / 150P · Virtuoso GTi · Classic 200P · Skymax 127",
-          "Máxima apertura para departamento (mesa plegable en 1 min) y detalles planetarios/nebulosas",
-          "1.25\" (y 2\" en Classic 200P) · Ocular 6mm 66°, colimador Cheshire y escudo anti-luz"
-        ],
-        [
-          "**Gskyer**",
-          "[Gskyer AZ70400 (70mm)](/telescopios-gskyer-y-orion/gskyer-az70400-telescopio-70mm-resena-honesta-y-mejoras/) · AZ80400 · AZ90600",
-          "Kits económicos con mochila ideales para Luna y primeras vistas planetarias de regalo",
-          "1.25\" estándar · Conviene mejorar el ocular básico con Plössl 9mm/15mm y filtro lunar"
-        ],
-        [
-          "**Orion**",
-          "[StarBlast 4.5 (114mm)](/telescopios-gskyer-y-orion/orion-starblast-4-5-astro-reflector-resena-familia-y-planetas/) · SkyScanner 100mm · SkyQuest XT6/XT8",
-          "Base de mesa prearmada muy firme para familias y balcones sin vibración de trípodes débiles",
-          "1.25\" estándar · Excelente pareja con Shorty 2x Barlow y buscador EZ Finder II"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Guía paso a paso: Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial con Android (usando modo Pro / RAW)"
+      "text": "Antes de acoplar el móvil al ocular, abre la cámara en **Modo Pro**, activa el guardado en **RAW + JPEG** (para conservar un archivo de **12 bits** editable sin compresión agresiva) y lleva el deslizador de enfoque manual hasta el icono de **montaña (infinito)**, retrocediendo un toque mínimo si notas que tu ojo tiene graduación distinta. Fija el balance de blancos en **4500K–5000K** para evitar cielos artificialmente naranjas en ciudad. Si usas un adaptador sencillo para sujetar el equipo, asegúrate de alinear bien el eje óptico siguiendo nuestra guía para [quitar la viñeta con adaptador básico de un eje](/astrofotografia-con-celular-para-principiantes/como-ajustar-la-distancia-al-ocular-para-quitar-vineta-negra-usando-adaptador-simple-de-pinza/)."
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Verifica el diámetro del enfocador y las condiciones del cielo",
-          "text": "Comprueba si tu equipo usa enfocador de 1.25\" (31.7 mm) o suma 2\" (50.8 mm), deja aclimatar el tubo 15–30 minutos al aire libre y evita mirar a través de ventanas cerradas o sobre techos calientes."
+          "name": "Usa el ocular de mayor campo disponible (25 mm o 32 mm)",
+          "text": "Reducir los aumentos a **20x–35x** duplica el margen de tiempo antes de que las estrellas se conviertan en rayitas durante una toma de **10 s**."
         },
         {
-          "name": "Aplica el ajuste óptimo de ocular, enfoque o adaptador",
-          "text": "Sigue los criterios de esta tutorial móvil afocal sobre qué puedes fotografiar con modo noche / 10 segundos y qué requiere montura ecuatorial con Android (usando modo Pro / RAW), moviendo la rueda de enfoque con toques suaves hasta lograr estrellas puntuales como alfileres antes de juzgar la nitidez."
+          "name": "Ajusta ISO entre 800 y 1600 antes de subir el tiempo",
+          "text": "En telescopios de espejo de **130 mm o 150 mm** (como el **Heritage 130P**), **4 s a 6 s** con **ISO 1600** suelen capturar el núcleo de Orión con estrellas mucho más redondas que **10 s** a ISO bajo."
         },
         {
-          "name": "Evalúa si necesitas sumar un accesorio compatible",
-          "text": "Si notas reflejo molesto en la Luna usa un filtro lunar 1.25\"; si el campo se queda corto mejora el ocular de serie con un Plössl/Zoom; y para fotos lunares estables fija el teléfono con un adaptador de 3 ejes."
+          "name": "Verifica el borde negro en tubos catadióptricos",
+          "text": "Si fotografías con un tubo compacto de focal larga, revisa cómo [eliminar el círculo negro en tubos Maksutov y NexStar](/astrofotografia-con-celular-para-principiantes/como-ajustar-la-distancia-al-ocular-para-quitar-vineta-negra-en-maksutov-y-nexstar-goto/)."
+        },
+        {
+          "name": "Dispara con comando de voz o Bluetooth",
+          "text": "Tanto Samsung como Xiaomi permiten disparar diciendo palabras clave o pulsando el botón de volumen de unos auriculares para no tocar el tubo durante los **10 segundos**."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que frustran a principiantes (y cómo evitarlos)"
+      "text": "Límites reales de 10 segundos en Android frente a montura ecuatorial"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Forzar aumentos imposibles desde la primera noche:** usar un ocular de 4 mm combinado con Barlow 3x oscurece y emborrona Saturno hasta volverlo imposible de seguir. Consulta nuestra guía de **[apertura real vs aumentos](/apertura-aumentos-y-tipos-de-telescopios/apertura-real-vs-aumento-falso-675x-como-calcular-aumentos/)**.",
-        "**Comprar accesorios sin revisar compatibilidad física:** revisa nuestra guía de **[compatibilidad de oculares, Barlow, buscadores, adaptadores y estuches](/compatibilidad-de-oculares-barlow-y-accesorios/guia-compatibilidad-oculares-1-25-y-2-pulgadas-barlow-y-adaptadores/)** antes de pedir.",
-        "**Descuidar la seguridad solar:** recuerda jamás mirar al Sol sin filtro frontal certificado ISO 12312-2."
-      ]
+      "type": "table",
+      "headers": [
+        "Tipo de objeto celeste",
+        "Resultado con 10 s sin ecuatorial",
+        "Ajuste Pro óptimo sin seguimiento",
+        "¿Cuándo necesitas montura ecuatorial?"
+      ],
+      "rows": [
+        [
+          "Nebulosa de Orión (M42) y Laguna (M8)",
+          "Color y estructura central visibles con leve arrastre en bordes",
+          "4 s – 6 s | ISO 1600 | Ocular 25 mm",
+          "Para revelar los filamentos externos tenues apilando 30+ tomas"
+        ],
+        [
+          "Cúmulos abiertos (Pléyades, Joyero)",
+          "Muy bueno en tubos f/5 o refractores cortos",
+          "5 s – 8 s | ISO 800–1600 | Ocular 25 mm",
+          "Solo si usas oculares de 10 mm o menos"
+        ],
+        [
+          "Galaxias brillantes (Andrómeda M31 núcleo)",
+          "Solo se distingue el núcleo ovalado difuso",
+          "8 s – 10 s | ISO 3200 | Ocular 25–32 mm",
+          "Imprescindible para captar brazos espirales sin estelas"
+        ],
+        [
+          "Planetas (Júpiter, Saturno, Marte)",
+          "Totalmente sobreexpuestos y movidos en 10 s",
+          "1/30 s – 1/125 s | ISO 100–200 (o video)",
+          "No requieren ecuatorial si grabas video corto y apilas"
+        ]
+      ],
+      "caption": "Rendimiento práctico en modo Pro (RAW) según tipo de objeto y montura"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "En Xiaomi y Samsung, si dejas la reducción de ruido por exposición larga activada, el teléfono tomará un 'dark frame' interno de 10 segundos extra tras cada foto. Desactívala solo si vas a apilar en PC; déjala activa si haces una única foto para compartir al instante.",
+      "title": "Ten en cuenta el tiempo de procesado interno"
+    },
+    {
+      "type": "h2",
+      "text": "Por qué el archivo RAW de Android marca la diferencia desde la ciudad"
+    },
+    {
+      "type": "p",
+      "text": "Fotografiar con **10 segundos** desde un entorno urbano satura rápidamente el fondo del cielo con un tono anaranjado o grisáceo por la contaminación lumínica. Mientras un archivo JPEG comprimido aplasta las estrellas débiles contra ese fondo, el **DNG (RAW)** generado en el modo Pro de Samsung o Xiaomi conserva el rango dinámico necesario para bajar las altas luces del cielo y realzar el contraste de cúmulos globulares o nebulosas brillantes con apps gratuitas como Snapseed o Lightroom móvil. Si disparas desde terraza, combina estos ajustes con las recomendaciones de [fotografía desde el balcón en pocos minutos](/astrofotografia-con-celular-para-principiantes/como-fotografiar-conjuncion-luna-venus-y-jupiter-con-movil-desde-el-balcon-de-casa-en-minutos/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar qué telescopio, ocular, lente de Barlow o adaptador de celular en Amazon resuelve exactamente tu caso? Pregúntale gratis a nuestro Asesor Astronómico IA."
+      "text": "Consulta las tarjetas de Amazon integradas para ver adaptadores compatibles con teléfonos Samsung y Xiaomi, o pide al Asesor IA la configuración exacta para la distancia focal de tu telescopio."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué telescopios permiten aplicar mejor Qué puedes fotografiar con modo Noche / 10 segundos y qué requiere montura ecuatorial con Android (usando modo Pro / RAW)?",
-      "a": "Cualquier telescopio astronómico serio de 70 mm a 200 mm con enfocador estándar de 1.25\" (como Celestron StarSense, Sky-Watcher Heritage/Skymax, Gskyer 70/90 mm u Orion StarBlast)."
+      "q": "¿Cómo enfoco correctamente a las estrellas en el modo Pro de Samsung o Xiaomi?",
+      "a": "En el modo Pro de Samsung y Xiaomi el enfoque manual se representa con un deslizador numérico o un icono de montaña; coloca el selector en el extremo infinito (1.0 o montaña) y verifica la nitidez sobre una estrella brillante como Sirio o Vega antes de iniciar la serie de 10 s."
     },
     {
-      "q": "¿Necesito comprar accesorios costosos desde el primer día?",
-      "a": "No. Todos los kits recomendados de Celestron, Sky-Watcher, Gskyer y Orion incluyen al menos dos oculares y buscador de fábrica para estrenarlos la primera noche. Solo conviene sumar un filtro lunar, ocular Plössl/Zoom 1.25\" o adaptador NexYZ cuando ya hayas dominado la Luna y quieras dar el siguiente salto."
+      "q": "¿Conviene subir el ISO al máximo (3200 o 6400) en exposiciones de 10 segundos?",
+      "a": "No es necesario si disparas entre 4 y 10 segundos con ocular de 25 mm desde un telescopio de 130 mm, ya que ISO 1600 suele ofrecer el mejor equilibrio entre señal y grano; ISO 3200 introduce demasiado ruido térmico en tomas únicas."
     },
     {
-      "q": "¿Dónde encuentro telescopios y accesorios compatibles verificados al mejor precio?",
-      "a": "En las tarjetas integradas de esta página tienes enlaces directos actualizados a Amazon Estados Unidos (amazon.com) con selector a Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "NASA Skywatching – Amateur Telescope & Moon Observation Guides",
-      "url": "https://science.nasa.gov/skywatching/"
+      "q": "¿Puedo usar exposiciones de 10 segundos en un Celestron NexStar 6SE con Android?",
+      "a": "Sí, pero el NexStar 6SE tiene 1,500 mm de focal y montura altazimutal: aunque sigue el objeto, a 10 segundos en bordes del campo empezará a notarse una ligera rotación de campo y requiere centrar muy bien el sensor para evitar viñeteo."
     }
   ],
   "related": [
-    "/astrofotografia-con-celular-para-principiantes/",
-    "/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-con-android-samsung-o-xiaomi-modo-pro/",
-    "/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-usando-adaptador-de-3-ejes-nexyz/",
-    "/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-usando-adaptador-simple-de-pinza/"
+    "/astrofotografia-con-celular-para-principiantes/como-ajustar-la-distancia-al-ocular-para-quitar-vineta-negra-usando-adaptador-simple-de-pinza/",
+    "/astrofotografia-con-celular-para-principiantes/como-ajustar-la-distancia-al-ocular-para-quitar-vineta-negra-en-maksutov-y-nexstar-goto/",
+    "/astrofotografia-con-celular-para-principiantes/como-ajustar-la-distancia-al-ocular-para-quitar-vineta-negra-con-filtro-lunar-puesto-para-contrastar/",
+    "/astrofotografia-con-celular-para-principiantes/como-ajustar-la-distancia-al-ocular-para-quitar-vineta-negra-desde-el-balcon-de-casa-en-minutos/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/que-se-puede-fotografiar-con-exposicion-larga-10s-en-telescopio-con-android-samsung-o-xiaomi-modo-pro.webp"
 }

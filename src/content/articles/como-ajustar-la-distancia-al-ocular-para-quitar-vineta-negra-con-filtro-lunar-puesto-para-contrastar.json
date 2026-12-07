@@ -4,141 +4,110 @@
   "path": "/astrofotografia-con-celular-para-principiantes/como-ajustar-la-distancia-al-ocular-para-quitar-vineta-negra-con-filtro-lunar-puesto-para-contrastar/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como ajustar la distancia al ocular para quitar vineta negra con filtro lunar puesto para contrastar",
   "title": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sumando filtro lunar Neutral Density",
-  "seoTitle": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sumando filtro lunar Neutral Density | MiPrimerTelescopio.com",
-  "metaDescription": "Guía práctica paso a paso sobre Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sumando filtro lunar Neutral Density. Consejos de observación, apertura real y compatibilidad en Celestron, Sky-Watcher, Gskyer y Orion.",
-  "excerpt": "Explicación detallada sobre Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sumando filtro lunar Neutral Density: tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) sumando filtro lunar Neutral Density.",
-  "quickAnswer": "Para dominar Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sumando filtro lunar Neutral Density, revisa primero la apertura real de tu telescopio (70–200 mm), comienza siempre con tu ocular de menor aumento (20–25 mm) y confirma que cualquier mejora use el estándar de 1.25\" (31.7 mm). Siguiendo esta tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) sumando filtro lunar Neutral Density lograrás vistas claras desde casa en modelos Celestron, Sky-Watcher, Gskyer y Orion.",
-  "readingMinutes": 6,
+  "seoTitle": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sumando filtro lunar Neutral Density | miprimertelescopio.com",
+  "metaDescription": "Cómo ajustar la distancia Z del adaptador con filtro lunar Neutral Density para quitar el viñeteo y conseguir cráteres definidos sin quemar la imagen.",
+  "excerpt": "Aprende a calibrar la profundidad Z del adaptador cuando usas un filtro lunar Neutral Density (ND), evitando que el oscurecimiento del visor dificulte eliminar el círculo negro.",
+  "quickAnswer": "Un filtro lunar Neutral Density se enrosca debajo del ocular y no cambia su alivio ocular físico, pero oscurece la pantalla hasta un 87 %. Para calibrar bien la profundidad Z sin viñeteo, sube temporalmente el brillo o ISO en tu cámara para ver el borde del círculo negro, ajusta Z y luego reduce la exposición.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial amateur astronomy photography, Detailed close-up focusing on the 1.25-inch metal focuser, red-dot sight and smartphone adapter: smartphone mounted cleanly over telescope eyepiece with crisp Moon photography preview and Bluetooth shutter, inside a compact sunlit apartment corner demonstrating small storage footprint, soft diffused overcast terrace daylight with natural optical color fidelity. Photorealistic multi-coated glass lenses, anodized metal tubes, natural lighting, no text, no letters, no logos, no watermarks.",
+    "prompt": "Wide environmental domestic interior shot on 24mm lens: realistic scene illustrating 'Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sumando filtro lunar Neutral Density' (como ajustar la distancia al ocular para quitar vineta negra con filtro lunar puesto para contrastar) for miprimertelescopio.com, featuring equipment in graphite gray with subtle amber indicator details, on a solid oak workbench in a tidy modern home space, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sumando filtro lunar Neutral Density"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender a fondo **Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sumando filtro lunar Neutral Density** marca la diferencia entre abandonar un telescopio en el clóset o disfrutar noches inolvidables mirando la Luna, Saturno y Júpiter desde casa. En **MiPrimerTelescopio.com** elaboramos esta **tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) sumando filtro lunar Neutral Density** pensada para aficionados que usan o piensan comprar equipos **Celestron, Sky-Watcher, Gskyer u Orion** en **Amazon Estados Unidos**."
+      "text": "Cuando apuntas a la Luna creciente o llena para practicar [astrofotografía con celular para principiantes](/astrofotografia-con-celular-para-principiantes/), el exceso de brillo suele quemar los cráteres y engañar a la vista: parece que no hay viñeteo, pero en realidad el resplandor está tapando las sombras de los bordes. Enroscar un **filtro lunar Neutral Density (ND)** mejora al instante el contraste, aunque oscurece tanto el visor del teléfono que puede complicar la calibración de la **profundidad Z** si no sigues un orden lógico."
     },
     {
       "type": "h2",
-      "text": "Claves ópticas y prácticas sobre Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sumando filtro lunar Neutral Density"
+      "text": "Cómo influye un filtro lunar ND en el ajuste de la distancia Z"
     },
     {
       "type": "p",
-      "text": "Al aplicar correctamente esta **tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) sumando filtro lunar Neutral Density**, es fundamental considerar cuatro variables juntas: la **apertura real en milímetros (`70 mm`, `80 mm`, `114 mm`, `130 mm` o `150–200 mm`)**, el **aumento útil (`distancia focal del tubo ÷ ocular`, nunca más de `2× apertura`)**, la **estabilidad de la montura en tu espacio disponible** y la **compatibilidad `1.25\"`/`2\"` de oculares, Barlow, buscadores, adaptadores de celular y estuches**."
+      "text": "Físicamente, un **filtro lunar Neutral Density** de **1.25 pulgadas** (habitualmente al **13 % o 25 % de transmisión**) se enrosca en la base inferior del ocular, por lo que no altera el largo superior ni estorba al adaptador. El cambio ocurre en la cámara del celular: al bloquear entre el **75 % y el 87 % de la luz**, el sensor reduce su brillo de previsualización y se vuelve mucho más difícil distinguir el contorno del círculo negro frente al cielo nocturno, especialmente durante [fases lunares crecientes y eclipses](/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-durante-cuarto-creciente-y-eclipse-lunar/)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Tipo de filtro lunar",
+        "Transmisión de luz",
+        "Ventaja en fotografía móvil",
+        "Truco para calibrar el eje Z"
+      ],
+      "rows": [
+        [
+          "ND 13% (muy oscuro)",
+          "Deja pasar 13 %",
+          "Ideal para Luna llena en reflectores de 130–203 mm",
+          "Alinear Z primero sin filtro o subir ISO a 800 temporalmente"
+        ],
+        [
+          "ND 25% (densidad media)",
+          "Deja pasar 25 %",
+          "Equilibrado para refractores de 70–80 mm y cuartos lunares",
+          "Permite ver el borde de la pupila de salida con exposición automática"
+        ],
+        [
+          "Polarizador variable (1%–40%)",
+          "Ajustable girando el aro",
+          "Regula el brillo exacto según fase lunar y apertura",
+          "Abrir al 40 % para ajustar Z y cerrar al gusto antes de disparar"
+        ]
+      ],
+      "caption": "Efecto de los filtros lunares Neutral Density al calibrar el eje Z con celular"
+    },
+    {
+      "type": "h2",
+      "text": "Secuencia práctica para montar el filtro y clavar el eje Z"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Enrosca el filtro lunar en la base del ocular antes de empezar o, si el cielo está muy oscuro, alinea primero el adaptador sin filtro usando la Luna como referencia brillante.",
+        "Sube temporalmente el ISO o el deslizador de brillo en tu cámara para ver con claridad el aro negro alrededor del campo visual mientras giras la perilla Z.",
+        "Una vez eliminado el viñeteo en la distancia exacta (14–18 mm en oculares de 25 mm; 6–9 mm en 10 mm), baja de nuevo la exposición hasta ver los cráteres definidos sin zonas blancas quemadas.",
+        "Aprieta el tornillo del portaocular suavemente para no forzar la rosca del filtro en la parte inferior del barrilete."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Con el filtro ND puesto, el teléfono suele necesitar velocidades de obturación algo más lentas para compensar la menor entrada de luz, lo que hace que cualquier vibración arruine los detalles finos del terminador lunar. Por eso te recomendamos revisar cómo evitar trepidaciones con un [temporizador de 3 segundos o control Bluetooth](/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-con-ocular-de-25mm-o-20mm/) o trabajar en [Modo Pro de Android](/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-con-android-samsung-o-xiaomi-modo-pro/) con ISO controlado."
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Regla práctica de principiante antes de observar",
-      "text": "Empieza siempre apuntando con el ocular de número más alto (25 mm o 20 mm), ya que ofrece la vista más amplia, luminosa y fácil de enfocar. Solo cuando el astro esté centrado en el medio cambia al ocular de 10 mm o añade la Barlow 2x."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica en Celestron, Sky-Watcher, Gskyer y Orion"
-    },
-    {
-      "type": "table",
-      "caption": "Compatibilidad y referencia práctica aplicada a Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sumando filtro lunar Neutral Density",
-      "headers": [
-        "Marca y Serie Principal",
-        "Modelos Referentes en Amazon EE. UU.",
-        "Qué Se Observa y Montaje",
-        "Estándar y Mejora Compatible"
-      ],
-      "rows": [
-        [
-          "**Celestron**",
-          "[StarSense LT 80AZ](/telescopios-celestron/celestron-starsense-explorer-lt-80az-resena-que-se-ve-y-accesorios/) · AstroMaster 90AZ · NexStar 4SE/6SE",
-          "Cráteres lunares, Saturno y Júpiter con guiado por app o GoTo; armado rápido sin colimar en refractores",
-          "1.25\" universal · Zoom 8–24 mm, X-Cel LX, Barlow Omni 2x y NexYZ"
-        ],
-        [
-          "**Sky-Watcher**",
-          "[Heritage 130P](/telescopios-sky-watcher/sky-watcher-heritage-130p-dobsoniano-mesa-resena-y-compatibilidad/) / 150P · Virtuoso GTi · Classic 200P · Skymax 127",
-          "Máxima apertura para departamento (mesa plegable en 1 min) y detalles planetarios/nebulosas",
-          "1.25\" (y 2\" en Classic 200P) · Ocular 6mm 66°, colimador Cheshire y escudo anti-luz"
-        ],
-        [
-          "**Gskyer**",
-          "[Gskyer AZ70400 (70mm)](/telescopios-gskyer-y-orion/gskyer-az70400-telescopio-70mm-resena-honesta-y-mejoras/) · AZ80400 · AZ90600",
-          "Kits económicos con mochila ideales para Luna y primeras vistas planetarias de regalo",
-          "1.25\" estándar · Conviene mejorar el ocular básico con Plössl 9mm/15mm y filtro lunar"
-        ],
-        [
-          "**Orion**",
-          "[StarBlast 4.5 (114mm)](/telescopios-gskyer-y-orion/orion-starblast-4-5-astro-reflector-resena-familia-y-planetas/) · SkyScanner 100mm · SkyQuest XT6/XT8",
-          "Base de mesa prearmada muy firme para familias y balcones sin vibración de trípodes débiles",
-          "1.25\" estándar · Excelente pareja con Shorty 2x Barlow y buscador EZ Finder II"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Guía paso a paso: Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sumando filtro lunar Neutral Density"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Verifica el diámetro del enfocador y las condiciones del cielo",
-          "text": "Comprueba si tu equipo usa enfocador de 1.25\" (31.7 mm) o suma 2\" (50.8 mm), deja aclimatar el tubo 15–30 minutos al aire libre y evita mirar a través de ventanas cerradas o sobre techos calientes."
-        },
-        {
-          "name": "Aplica el ajuste óptimo de ocular, enfoque o adaptador",
-          "text": "Sigue los criterios de esta tutorial móvil afocal sobre cómo ajustar la profundidad z del adaptador para eliminar el círculo negro (viñeteo) sumando filtro lunar Neutral Density, moviendo la rueda de enfoque con toques suaves hasta lograr estrellas puntuales como alfileres antes de juzgar la nitidez."
-        },
-        {
-          "name": "Evalúa si necesitas sumar un accesorio compatible",
-          "text": "Si notas reflejo molesto en la Luna usa un filtro lunar 1.25\"; si el campo se queda corto mejora el ocular de serie con un Plössl/Zoom; y para fotos lunares estables fija el teléfono con un adaptador de 3 ejes."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que frustran a principiantes (y cómo evitarlos)"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Forzar aumentos imposibles desde la primera noche:** usar un ocular de 4 mm combinado con Barlow 3x oscurece y emborrona Saturno hasta volverlo imposible de seguir. Consulta nuestra guía de **[apertura real vs aumentos](/apertura-aumentos-y-tipos-de-telescopios/apertura-real-vs-aumento-falso-675x-como-calcular-aumentos/)**.",
-        "**Comprar accesorios sin revisar compatibilidad física:** revisa nuestra guía de **[compatibilidad de oculares, Barlow, buscadores, adaptadores y estuches](/compatibilidad-de-oculares-barlow-y-accesorios/guia-compatibilidad-oculares-1-25-y-2-pulgadas-barlow-y-adaptadores/)** antes de pedir.",
-        "**Descuidar la seguridad solar:** recuerda jamás mirar al Sol sin filtro frontal certificado ISO 12312-2."
-      ]
+      "text": "Si usas un telescopio refractor de 70 mm u 80 mm en cuarto creciente, evita los filtros lunares demasiado oscuros (ND 13%) al fotografiar con el ocular de 10 mm: restan demasiada luz y obligan al teléfono a subir el ISO, añadiendo ruido digital y dificultando ver si el eje Z está bien centrado.",
+      "title": "Elige la densidad del filtro según tu apertura"
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar qué telescopio, ocular, lente de Barlow o adaptador de celular en Amazon resuelve exactamente tu caso? Pregúntale gratis a nuestro Asesor Astronómico IA."
+      "text": "Revisa los filtros lunares Neutral Density y polarizadores variables de 1.25 pulgadas en las tarjetas de Amazon integradas, o consulta a nuestro Asesor IA cuál se adapta mejor a la apertura de tu telescopio."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué telescopios permiten aplicar mejor Cómo ajustar la profundidad Z del adaptador para eliminar el círculo negro (viñeteo) sumando filtro lunar Neutral Density?",
-      "a": "Cualquier telescopio astronómico serio de 70 mm a 200 mm con enfocador estándar de 1.25\" (como Celestron StarSense, Sky-Watcher Heritage/Skymax, Gskyer 70/90 mm u Orion StarBlast)."
+      "q": "¿El filtro lunar ND cambia la distancia Z física respecto al ocular?",
+      "a": "No. Como el filtro lunar se enrosca en la base inferior del barrilete del ocular, no modifica la distancia física de la pupila de salida en la parte superior. Solo reduce la luz que llega al sensor, por lo que debes ajustar la exposición mientras calibras Z."
     },
     {
-      "q": "¿Necesito comprar accesorios costosos desde el primer día?",
-      "a": "No. Todos los kits recomendados de Celestron, Sky-Watcher, Gskyer y Orion incluyen al menos dos oculares y buscador de fábrica para estrenarlos la primera noche. Solo conviene sumar un filtro lunar, ocular Plössl/Zoom 1.25\" o adaptador NexYZ cuando ya hayas dominado la Luna y quieras dar el siguiente salto."
+      "q": "¿Qué filtro lunar conviene más si tengo un telescopio de 80 mm o uno de 130 mm?",
+      "a": "Un filtro ND 25% o un polarizador variable es más versátil para refractores de 70 mm y 80 mm. El ND 13% resulta ideal en reflectores de 130 mm o 150 mm durante la Luna llena, donde el exceso de luz es mucho mayor."
     },
     {
-      "q": "¿Dónde encuentro telescopios y accesorios compatibles verificados al mejor precio?",
-      "a": "En las tarjetas integradas de esta página tienes enlaces directos actualizados a Amazon Estados Unidos (amazon.com) con selector a Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "NASA Skywatching – Amateur Telescope & Moon Observation Guides",
-      "url": "https://science.nasa.gov/skywatching/"
+      "q": "¿Por qué mi celular pierde el centro del ocular al poner el filtro lunar?",
+      "a": "Suele ocurrir cuando hay poca luz con el filtro puesto y el teléfono activa el modo noche o cambia a otra lente buscando luminosidad. Bloquea la cámara principal 1x y sube brevemente el ISO para fijar X, Y y Z."
     }
   ],
   "related": [
-    "/astrofotografia-con-celular-para-principiantes/",
-    "/astrofotografia-con-celular-para-principiantes/como-evitar-que-el-celular-cambie-de-lente-solo-en-iphone-con-filtro-lunar-puesto-para-contrastar/",
-    "/astrofotografia-con-celular-para-principiantes/como-evitar-que-el-celular-cambie-de-lente-solo-en-iphone-sin-deslizar-el-enfocador-por-el-peso/",
-    "/astrofotografia-con-celular-para-principiantes/como-evitar-que-el-celular-cambie-de-lente-solo-en-iphone-durante-cuarto-creciente-y-eclipse-lunar/"
+    "/astrofotografia-con-celular-para-principiantes/como-grabar-video-corto-de-saturno-y-jupiter-y-apilarlo-durante-cuarto-creciente-y-eclipse-lunar/",
+    "/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-con-android-samsung-o-xiaomi-modo-pro/",
+    "/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-en-telescopios-refractores-70mm-y-80mm/",
+    "/astrofotografia-con-celular-para-principiantes/por-que-usar-temporizador-3s-o-control-bluetooth-con-ocular-de-25mm-o-20mm/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-ajustar-la-distancia-al-ocular-para-quitar-vineta-negra-con-filtro-lunar-puesto-para-contrastar.webp"
 }

@@ -4,141 +4,88 @@
   "path": "/astrofotografia-con-celular-para-principiantes/como-bajar-iso-y-velocidad-para-no-quemar-la-luna-en-telescopios-refractores-70mm-y-80mm/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como bajar iso y velocidad para no quemar la luna en telescopios refractores 70mm y 80mm",
   "title": "Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición en refractores de 70 mm y 80 mm",
-  "seoTitle": "Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición en refractores de 70 mm y 80 mm | MiPrimerTelescopio.com",
-  "metaDescription": "Guía práctica paso a paso sobre Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición en refractores de 70 mm y 80 mm. Consejos de observación, apertura real y compatibilidad en Celestron, Sky-Watcher, Gskyer y Orion.",
-  "excerpt": "Explicación detallada sobre Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición en refractores de 70 mm y 80 mm: tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición en refractores de 70 mm y 80 mm.",
-  "quickAnswer": "Para dominar Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición en refractores de 70 mm y 80 mm, revisa primero la apertura real de tu telescopio (70–200 mm), comienza siempre con tu ocular de menor aumento (20–25 mm) y confirma que cualquier mejora use el estándar de 1.25\" (31.7 mm). Siguiendo esta tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición en refractores de 70 mm y 80 mm lograrás vistas claras desde casa en modelos Celestron, Sky-Watcher, Gskyer y Orion.",
+  "seoTitle": "Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición en refractores de 70 mm y 80 mm | miprimertelescopio.com",
+  "metaDescription": "Aprende a bajar ISO y velocidad manual en telescopios refractores de 70 mm y 80 mm para fotografiar cráteres lunares definidos sin sobreexposición.",
+  "excerpt": "Ajusta el ISO y la velocidad de obturación en refractores de 70 mm y 80 mm (f/5.7 a f/11) para capturar la Luna nítida, sin halo cromático excesivo ni zonas quemadas.",
+  "quickAnswer": "En refractores de **70 mm y 80 mm**, comienza con **ISO 100** (o 50 en Luna llena) y velocidades entre **1/250 s y 1/500 s** sobre el ocular de **25 mm**. Mantener la obturación rápida no solo evita quemar los cráteres, sino que reduce la vibración de trípodes ligeros y atenúa el halo cromático en el borde lunar.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial amateur astronomy photography, Side-profile silhouette and detail shot highlighting anodized optical tube, coated lens and mount: smartphone mounted cleanly over telescope eyepiece with crisp Moon photography preview and Bluetooth shutter, with a smartphone securely clamped on a 3-axis eyepiece mount showing lunar craters, warm sunset golden-hour light streaming onto an apartment terrace. Photorealistic multi-coated glass lenses, anodized metal tubes, natural lighting, no text, no letters, no logos, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición en refractores de 70 mm y 80 mm' (como bajar iso y velocidad para no quemar la luna en telescopios refractores 70mm y 80mm) for miprimertelescopio.com, featuring equipment in warm sand beige with matte black hardware, in a well-organized domestic utility area with natural plants nearby, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición en refractores de 70 mm y 80 mm"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender a fondo **Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición en refractores de 70 mm y 80 mm** marca la diferencia entre abandonar un telescopio en el clóset o disfrutar noches inolvidables mirando la Luna, Saturno y Júpiter desde casa. En **MiPrimerTelescopio.com** elaboramos esta **tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición en refractores de 70 mm y 80 mm** pensada para aficionados que usan o piensan comprar equipos **Celestron, Sky-Watcher, Gskyer u Orion** en **Amazon Estados Unidos**."
+      "text": "Los telescopios refractores de iniciación de **70 mm y 80 mm** —como el **Celestron StarSense Explorer LT 80AZ**, el **AstroMaster 70AZ** o el **Travel Scope 70 DX**— entregan imágenes muy nítidas y fáciles de enfocar, pero tienen una relación focal moderada (entre **f/5.7** y **f/11.2**) que puede engañar al principiante. En un **70 mm f/5.7** ultracorto como el Travel Scope, la Luna llena concentra mucha luz en un campo amplio y quema el sensor si disparas en automático; en cambio, en un **80 mm f/11.2** como el LT 80AZ la imagen es algo más tenue y exige ajustar la obturación con precisión. Para entender todo el flujo óptico, empieza por la guía principal de [cómo sacar fotos a la Luna sin que salga quemada y borrosa](/astrofotografia-con-celular-para-principiantes/como-sacar-fotos-a-la-luna-con-celular-y-adaptador-sin-quemarla/)."
     },
     {
       "type": "h2",
-      "text": "Claves ópticas y prácticas sobre Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición en refractores de 70 mm y 80 mm"
-    },
-    {
-      "type": "p",
-      "text": "Al aplicar correctamente esta **tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición en refractores de 70 mm y 80 mm**, es fundamental considerar cuatro variables juntas: la **apertura real en milímetros (`70 mm`, `80 mm`, `114 mm`, `130 mm` o `150–200 mm`)**, el **aumento útil (`distancia focal del tubo ÷ ocular`, nunca más de `2× apertura`)**, la **estabilidad de la montura en tu espacio disponible** y la **compatibilidad `1.25\"`/`2\"` de oculares, Barlow, buscadores, adaptadores de celular y estuches**."
+      "text": "Diferencias de exposición entre refractores cortos f/5.7 y largos f/11"
     },
     {
       "type": "callout",
-      "variant": "tip",
-      "title": "Regla práctica de principiante antes de observar",
-      "text": "Empieza siempre apuntando con el ocular de número más alto (25 mm o 20 mm), ya que ofrece la vista más amplia, luminosa y fácil de enfocar. Solo cuando el astro esté centrado en el medio cambia al ocular de 10 mm o añade la Barlow 2x."
+      "variant": "fabricante",
+      "text": "En refractores acromáticos de **70 mm y 80 mm**, bajar demasiado la velocidad mientras intentas compensar la falta de luz con un ocular de **10 mm** suele provocar trepidación por el viento o por la ligereza del trípode de aluminio. Es preferible mantener la velocidad por encima de **1/125 s** y subir levemente el **ISO a 160 o 200** solo si la fase es muy delgada (luna creciente de 3 o 4 días), manteniendo el **ISO en 50–100** durante el cuarto creciente y la Luna llena. Si notas que el tubo cabecea al montar el teléfono, revisa nuestros consejos para [equilibrar el peso del teléfono sin deslizar el enfocador](/astrofotografia-con-celular-para-principiantes/errores-tipicos-al-colocar-adaptador-celular-sobre-ocular-sin-deslizar-el-enfocador-por-el-peso/).",
+      "title": "Equilibrio entre nitidez y vibración en trípodes ligeros"
     },
     {
       "type": "h2",
-      "text": "Cómo aplica en Celestron, Sky-Watcher, Gskyer y Orion"
-    },
-    {
-      "type": "table",
-      "caption": "Compatibilidad y referencia práctica aplicada a Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición en refractores de 70 mm y 80 mm",
-      "headers": [
-        "Marca y Serie Principal",
-        "Modelos Referentes en Amazon EE. UU.",
-        "Qué Se Observa y Montaje",
-        "Estándar y Mejora Compatible"
-      ],
-      "rows": [
-        [
-          "**Celestron**",
-          "[StarSense LT 80AZ](/telescopios-celestron/celestron-starsense-explorer-lt-80az-resena-que-se-ve-y-accesorios/) · AstroMaster 90AZ · NexStar 4SE/6SE",
-          "Cráteres lunares, Saturno y Júpiter con guiado por app o GoTo; armado rápido sin colimar en refractores",
-          "1.25\" universal · Zoom 8–24 mm, X-Cel LX, Barlow Omni 2x y NexYZ"
-        ],
-        [
-          "**Sky-Watcher**",
-          "[Heritage 130P](/telescopios-sky-watcher/sky-watcher-heritage-130p-dobsoniano-mesa-resena-y-compatibilidad/) / 150P · Virtuoso GTi · Classic 200P · Skymax 127",
-          "Máxima apertura para departamento (mesa plegable en 1 min) y detalles planetarios/nebulosas",
-          "1.25\" (y 2\" en Classic 200P) · Ocular 6mm 66°, colimador Cheshire y escudo anti-luz"
-        ],
-        [
-          "**Gskyer**",
-          "[Gskyer AZ70400 (70mm)](/telescopios-gskyer-y-orion/gskyer-az70400-telescopio-70mm-resena-honesta-y-mejoras/) · AZ80400 · AZ90600",
-          "Kits económicos con mochila ideales para Luna y primeras vistas planetarias de regalo",
-          "1.25\" estándar · Conviene mejorar el ocular básico con Plössl 9mm/15mm y filtro lunar"
-        ],
-        [
-          "**Orion**",
-          "[StarBlast 4.5 (114mm)](/telescopios-gskyer-y-orion/orion-starblast-4-5-astro-reflector-resena-familia-y-planetas/) · SkyScanner 100mm · SkyQuest XT6/XT8",
-          "Base de mesa prearmada muy firme para familias y balcones sin vibración de trípodes débiles",
-          "1.25\" estándar · Excelente pareja con Shorty 2x Barlow y buscador EZ Finder II"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Guía paso a paso: Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición en refractores de 70 mm y 80 mm"
+      "text": "Configuración paso a paso para refractores de 70 mm y 80 mm"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Verifica el diámetro del enfocador y las condiciones del cielo",
-          "text": "Comprueba si tu equipo usa enfocador de 1.25\" (31.7 mm) o suma 2\" (50.8 mm), deja aclimatar el tubo 15–30 minutos al aire libre y evita mirar a través de ventanas cerradas o sobre techos calientes."
+          "name": "Empieza con el ocular de 25 mm o 20 mm",
+          "text": "Ofrece una pupila de salida amplia y luminosa que facilita alinear el celular y medir la luz sin viñeteo severo."
         },
         {
-          "name": "Aplica el ajuste óptimo de ocular, enfoque o adaptador",
-          "text": "Sigue los criterios de esta tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición en refractores de 70 mm y 80 mm, moviendo la rueda de enfoque con toques suaves hasta lograr estrellas puntuales como alfileres antes de juzgar la nitidez."
+          "name": "Reduce el halo violeta cerrando la exposición",
+          "text": "En refractores acromáticos rápidos, una exposición ligeramente subexpuesta (-0.3 a -0.7 EV o velocidad de 1/500 s) atenúa el halo cromático en el borde lunar."
         },
         {
-          "name": "Evalúa si necesitas sumar un accesorio compatible",
-          "text": "Si notas reflejo molesto en la Luna usa un filtro lunar 1.25\"; si el campo se queda corto mejora el ocular de serie con un Plössl/Zoom; y para fotos lunares estables fija el teléfono con un adaptador de 3 ejes."
+          "name": "Bloquea el foco manual del celular en infinito",
+          "text": "Ajusta la nitidez final únicamente con las ruedas del enfocador de cremallera del refractor hasta ver definidos los bordes de los cráteres."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que frustran a principiantes (y cómo evitarlos)"
+      "text": "Qué ocular elegir en tu refractor para exponer sin ruido digital"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Forzar aumentos imposibles desde la primera noche:** usar un ocular de 4 mm combinado con Barlow 3x oscurece y emborrona Saturno hasta volverlo imposible de seguir. Consulta nuestra guía de **[apertura real vs aumentos](/apertura-aumentos-y-tipos-de-telescopios/apertura-real-vs-aumento-falso-675x-como-calcular-aumentos/)**.",
-        "**Comprar accesorios sin revisar compatibilidad física:** revisa nuestra guía de **[compatibilidad de oculares, Barlow, buscadores, adaptadores y estuches](/compatibilidad-de-oculares-barlow-y-accesorios/guia-compatibilidad-oculares-1-25-y-2-pulgadas-barlow-y-adaptadores/)** antes de pedir.",
-        "**Descuidar la seguridad solar:** recuerda jamás mirar al Sol sin filtro frontal certificado ISO 12312-2."
-      ]
+      "type": "p",
+      "text": "Aunque los kits de **70 mm y 80 mm** incluyen un ocular de **10 mm** y una **Barlow 2x**, combinar ambos en un refractor de iniciación reduce drásticamente el brillo aparente y obliga al celular a disparar a **1/30 s**, multiplicando las fotos movidas. Obtendrás resultados mucho más limpios trabajando primero con [oculares cómodos de 20–25 mm](/astrofotografia-con-celular-para-principiantes/errores-tipicos-al-colocar-adaptador-celular-sobre-ocular-con-ocular-de-25mm-o-20mm/) y dejando el aumento extra para cuando montes el teléfono con un soporte firme como el que explicamos en [cómo alinear las cámaras del celular con adaptador de 3 ejes NexYZ](/astrofotografia-con-celular-para-principiantes/como-saber-cual-de-las-3-camaras-del-celular-alinear-usando-adaptador-de-3-ejes-nexyz/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres confirmar qué telescopio, ocular, lente de Barlow o adaptador de celular en Amazon resuelve exactamente tu caso? Pregúntale gratis a nuestro Asesor Astronómico IA."
+      "text": "Explora los refractores Celestron de 70 mm y 80 mm y sus accesorios compatibles en las tarjetas de Amazon integradas en la página, o consulta con el Asesor IA para confirmar qué ocular rinde mejor en tu modelo."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué telescopios permiten aplicar mejor Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición en refractores de 70 mm y 80 mm?",
-      "a": "Cualquier telescopio astronómico serio de 70 mm a 200 mm con enfocador estándar de 1.25\" (como Celestron StarSense, Sky-Watcher Heritage/Skymax, Gskyer 70/90 mm u Orion StarBlast)."
+      "q": "¿Influye la distancia focal de un refractor de 70 mm u 80 mm en la velocidad de obturación?",
+      "a": "Sí. Un 70 mm f/5.7 de tubo corto entrega una imagen más luminosa en el ocular que un 80 mm f/11 de focal larga, por lo que en el tubo corto necesitarás velocidades un paso más rápidas (como 1/500 s frente a 1/250 s)."
     },
     {
-      "q": "¿Necesito comprar accesorios costosos desde el primer día?",
-      "a": "No. Todos los kits recomendados de Celestron, Sky-Watcher, Gskyer y Orion incluyen al menos dos oculares y buscador de fábrica para estrenarlos la primera noche. Solo conviene sumar un filtro lunar, ocular Plössl/Zoom 1.25\" o adaptador NexYZ cuando ya hayas dominado la Luna y quieras dar el siguiente salto."
+      "q": "¿Por qué aparece un borde azulado o violeta alrededor de la Luna en mi refractor?",
+      "a": "Porque el vidrio acromático muestra algo de aberración cromática en los bordes de alto contraste. Bajar la exposición usando velocidades más rápidas (1/320 s a 1/500 s) con ISO 100 contiene ese brillo violeta y mejora el contraste."
     },
     {
-      "q": "¿Dónde encuentro telescopios y accesorios compatibles verificados al mejor precio?",
-      "a": "En las tarjetas integradas de esta página tienes enlaces directos actualizados a Amazon Estados Unidos (amazon.com) con selector a Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "NASA Skywatching – Amateur Telescope & Moon Observation Guides",
-      "url": "https://science.nasa.gov/skywatching/"
+      "q": "¿Es recomendable usar la Barlow 2x y el ocular de 10 mm juntos para fotografiar la Luna?",
+      "a": "En un refractor de 70 mm u 80 mm conviene evitar usar el ocular de 10 mm junto con la Barlow 2x para fotos con celular, ya que oscurece demasiado la imagen y obliga a bajar la velocidad a niveles donde el trípode vibra."
     }
   ],
   "related": [
-    "/astrofotografia-con-celular-para-principiantes/",
-    "/astrofotografia-con-celular-para-principiantes/como-fotografiar-manchas-solares-seguras-con-filtro-iso-en-telescopios-refractores-70mm-y-80mm/",
-    "/astrofotografia-con-celular-para-principiantes/como-fotografiar-manchas-solares-seguras-con-filtro-iso-en-dobsonianos-heritage-130p-y-150p/",
-    "/astrofotografia-con-celular-para-principiantes/como-fotografiar-manchas-solares-seguras-con-filtro-iso-en-maksutov-y-nexstar-goto/"
+    "/astrofotografia-con-celular-para-principiantes/errores-tipicos-al-colocar-adaptador-celular-sobre-ocular-con-ocular-de-25mm-o-20mm/",
+    "/astrofotografia-con-celular-para-principiantes/errores-tipicos-al-colocar-adaptador-celular-sobre-ocular-sin-deslizar-el-enfocador-por-el-peso/",
+    "/astrofotografia-con-celular-para-principiantes/como-sacar-fotos-a-la-luna-con-celular-y-adaptador-sin-quemarla/",
+    "/astrofotografia-con-celular-para-principiantes/como-saber-cual-de-las-3-camaras-del-celular-alinear-usando-adaptador-de-3-ejes-nexyz/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-bajar-iso-y-velocidad-para-no-quemar-la-luna-en-telescopios-refractores-70mm-y-80mm.webp"
 }

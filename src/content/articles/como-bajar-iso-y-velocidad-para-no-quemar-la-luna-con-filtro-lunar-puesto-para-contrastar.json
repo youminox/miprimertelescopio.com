@@ -4,141 +4,80 @@
   "path": "/astrofotografia-con-celular-para-principiantes/como-bajar-iso-y-velocidad-para-no-quemar-la-luna-con-filtro-lunar-puesto-para-contrastar/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como bajar iso y velocidad para no quemar la luna con filtro lunar puesto para contrastar",
   "title": "Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sumando filtro lunar Neutral Density",
-  "seoTitle": "Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sumando filtro lunar Neutral Density | MiPrimerTelescopio.com",
-  "metaDescription": "Guía práctica paso a paso sobre Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sumando filtro lunar Neutral Density. Consejos de observación, apertura real y compatibilidad en Celestron, Sky-Watcher, Gskyer y Orion.",
-  "excerpt": "Explicación detallada sobre Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sumando filtro lunar Neutral Density: tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición sumando filtro lunar Neutral Density.",
-  "quickAnswer": "Para dominar Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sumando filtro lunar Neutral Density, revisa primero la apertura real de tu telescopio (70–200 mm), comienza siempre con tu ocular de menor aumento (20–25 mm) y confirma que cualquier mejora use el estándar de 1.25\" (31.7 mm). Siguiendo esta tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición sumando filtro lunar Neutral Density lograrás vistas claras desde casa en modelos Celestron, Sky-Watcher, Gskyer y Orion.",
+  "seoTitle": "Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sumando filtro lunar Neutral Density | miprimertelescopio.com",
+  "metaDescription": "Cómo ajustar ISO y velocidad manual sumando un filtro lunar Neutral Density para evitar sobreexposición en Luna llena y ganar contraste en cráteres.",
+  "excerpt": "Aprende a recalcular el ISO y la velocidad de obturación al enroscar un filtro lunar Neutral Density para exponer cráteres brillantes con máximo contraste y sin ruido.",
+  "quickAnswer": "Al enroscar un **filtro lunar Neutral Density** de 1.25\", mantén el **ISO en 50–100** y reduce la velocidad de obturación a un rango cómodo de **1/125 s a 1/250 s** (o **1/60 s – 1/125 s** con filtros ND 0.9 densos). Así evitas quemar los cráteres más brillantes en aperturas de 130 mm a 203 mm.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial amateur astronomy photography, Three-quarter editorial studio angle from slightly above on an observation bench (50mm lens): smartphone mounted cleanly over telescope eyepiece with crisp Moon photography preview and Bluetooth shutter, on a solid wooden patio table facing a clear waxing crescent Moon above the horizon, soft diffused overcast terrace daylight with natural optical color fidelity. Photorealistic multi-coated glass lenses, anodized metal tubes, natural lighting, no text, no letters, no logos, no watermarks.",
+    "prompt": "Low-angle dramatic hero perspective with soft background bokeh on 35mm lens: realistic scene illustrating 'Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sumando filtro lunar Neutral Density' (como bajar iso y velocidad para no quemar la luna con filtro lunar puesto para contrastar) for miprimertelescopio.com, featuring equipment in arctic white with warm stone-gray details, on a warm walnut table beside a sunlit window, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sumando filtro lunar Neutral Density"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender a fondo **Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sumando filtro lunar Neutral Density** marca la diferencia entre abandonar un telescopio en el clóset o disfrutar noches inolvidables mirando la Luna, Saturno y Júpiter desde casa. En **MiPrimerTelescopio.com** elaboramos esta **tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición sumando filtro lunar Neutral Density** pensada para aficionados que usan o piensan comprar equipos **Celestron, Sky-Watcher, Gskyer u Orion** en **Amazon Estados Unidos**."
+      "text": "En noches de Luna gibosa o llena, incluso fijando el **ISO en 50** y la obturación al máximo en algunos teléfonos, los cráteres más reflectantes como **Aristarchus** o **Tycho** pueden rozar la saturación en telescopios de **130 mm a 203 mm**. Enroscar un **filtro lunar Neutral Density (ND)** de **1.25 pulgadas** en la base del ocular reduce la transmisión de luz de forma uniforme y sin alterar el color, dándote un margen de exposición mucho más cómodo para trabajar el contraste fino. Si estás empezando, visita también el portal de [astrofotografía con celular para principiantes](/astrofotografia-con-celular-para-principiantes/)."
     },
     {
       "type": "h2",
-      "text": "Claves ópticas y prácticas sobre Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sumando filtro lunar Neutral Density"
-    },
-    {
-      "type": "p",
-      "text": "Al aplicar correctamente esta **tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición sumando filtro lunar Neutral Density**, es fundamental considerar cuatro variables juntas: la **apertura real en milímetros (`70 mm`, `80 mm`, `114 mm`, `130 mm` o `150–200 mm`)**, el **aumento útil (`distancia focal del tubo ÷ ocular`, nunca más de `2× apertura`)**, la **estabilidad de la montura en tu espacio disponible** y la **compatibilidad `1.25\"`/`2\"` de oculares, Barlow, buscadores, adaptadores de celular y estuches**."
+      "text": "Recálculo de ISO y obturación al enroscar un filtro lunar ND"
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Regla práctica de principiante antes de observar",
-      "text": "Empieza siempre apuntando con el ocular de número más alto (25 mm o 20 mm), ya que ofrece la vista más amplia, luminosa y fácil de enfocar. Solo cuando el astro esté centrado en el medio cambia al ocular de 10 mm o añade la Barlow 2x."
+      "text": "Al sumar un **filtro ND** (especialmente el **ND 0.9** que solo deja pasar el 13 % de la luz), el error más frecuente es mantener las velocidades ultrarrápidas de **1/1000 s** y obtener fotos subexpuestas casi negras, o dejar que el modo automático compense subiendo el **ISO a 1600**. Usa el filtro para trabajar cómodamente con **ISO 50–100** y velocidades dulces de **1/125 s a 1/250 s**, donde el sensor captura mejor el rango dinámico de los mares basálticos. Para elegir qué lente del teléfono usar con el filtro, consulta cómo [alinear las cámaras con Android en modo Pro / RAW](/astrofotografia-con-celular-para-principiantes/como-saber-cual-de-las-3-camaras-del-celular-alinear-con-android-samsung-o-xiaomi-modo-pro/).",
+      "title": "Aprovecha el filtro para capturar mayor rango dinámico"
     },
     {
       "type": "h2",
-      "text": "Cómo aplica en Celestron, Sky-Watcher, Gskyer y Orion"
-    },
-    {
-      "type": "table",
-      "caption": "Compatibilidad y referencia práctica aplicada a Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sumando filtro lunar Neutral Density",
-      "headers": [
-        "Marca y Serie Principal",
-        "Modelos Referentes en Amazon EE. UU.",
-        "Qué Se Observa y Montaje",
-        "Estándar y Mejora Compatible"
-      ],
-      "rows": [
-        [
-          "**Celestron**",
-          "[StarSense LT 80AZ](/telescopios-celestron/celestron-starsense-explorer-lt-80az-resena-que-se-ve-y-accesorios/) · AstroMaster 90AZ · NexStar 4SE/6SE",
-          "Cráteres lunares, Saturno y Júpiter con guiado por app o GoTo; armado rápido sin colimar en refractores",
-          "1.25\" universal · Zoom 8–24 mm, X-Cel LX, Barlow Omni 2x y NexYZ"
-        ],
-        [
-          "**Sky-Watcher**",
-          "[Heritage 130P](/telescopios-sky-watcher/sky-watcher-heritage-130p-dobsoniano-mesa-resena-y-compatibilidad/) / 150P · Virtuoso GTi · Classic 200P · Skymax 127",
-          "Máxima apertura para departamento (mesa plegable en 1 min) y detalles planetarios/nebulosas",
-          "1.25\" (y 2\" en Classic 200P) · Ocular 6mm 66°, colimador Cheshire y escudo anti-luz"
-        ],
-        [
-          "**Gskyer**",
-          "[Gskyer AZ70400 (70mm)](/telescopios-gskyer-y-orion/gskyer-az70400-telescopio-70mm-resena-honesta-y-mejoras/) · AZ80400 · AZ90600",
-          "Kits económicos con mochila ideales para Luna y primeras vistas planetarias de regalo",
-          "1.25\" estándar · Conviene mejorar el ocular básico con Plössl 9mm/15mm y filtro lunar"
-        ],
-        [
-          "**Orion**",
-          "[StarBlast 4.5 (114mm)](/telescopios-gskyer-y-orion/orion-starblast-4-5-astro-reflector-resena-familia-y-planetas/) · SkyScanner 100mm · SkyQuest XT6/XT8",
-          "Base de mesa prearmada muy firme para familias y balcones sin vibración de trípodes débiles",
-          "1.25\" estándar · Excelente pareja con Shorty 2x Barlow y buscador EZ Finder II"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Guía paso a paso: Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sumando filtro lunar Neutral Density"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Verifica el diámetro del enfocador y las condiciones del cielo",
-          "text": "Comprueba si tu equipo usa enfocador de 1.25\" (31.7 mm) o suma 2\" (50.8 mm), deja aclimatar el tubo 15–30 minutos al aire libre y evita mirar a través de ventanas cerradas o sobre techos calientes."
-        },
-        {
-          "name": "Aplica el ajuste óptimo de ocular, enfoque o adaptador",
-          "text": "Sigue los criterios de esta tutorial móvil afocal sobre cómo ajustar iso y velocidad manual para fotografiar cráteres lunares sin sobreexposición sumando filtro lunar Neutral Density, moviendo la rueda de enfoque con toques suaves hasta lograr estrellas puntuales como alfileres antes de juzgar la nitidez."
-        },
-        {
-          "name": "Evalúa si necesitas sumar un accesorio compatible",
-          "text": "Si notas reflejo molesto en la Luna usa un filtro lunar 1.25\"; si el campo se queda corto mejora el ocular de serie con un Plössl/Zoom; y para fotos lunares estables fija el teléfono con un adaptador de 3 ejes."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que frustran a principiantes (y cómo evitarlos)"
+      "text": "Ventajas prácticas de combinar filtro ND y modo Pro en el celular"
     },
     {
       "type": "ul",
       "items": [
-        "**Forzar aumentos imposibles desde la primera noche:** usar un ocular de 4 mm combinado con Barlow 3x oscurece y emborrona Saturno hasta volverlo imposible de seguir. Consulta nuestra guía de **[apertura real vs aumentos](/apertura-aumentos-y-tipos-de-telescopios/apertura-real-vs-aumento-falso-675x-como-calcular-aumentos/)**.",
-        "**Comprar accesorios sin revisar compatibilidad física:** revisa nuestra guía de **[compatibilidad de oculares, Barlow, buscadores, adaptadores y estuches](/compatibilidad-de-oculares-barlow-y-accesorios/guia-compatibilidad-oculares-1-25-y-2-pulgadas-barlow-y-adaptadores/)** antes de pedir.",
-        "**Descuidar la seguridad solar:** recuerda jamás mirar al Sol sin filtro frontal certificado ISO 12312-2."
+        "Elimina el deslumbramiento en aperturas medianas y grandes (**130 mm, 150 mm y 203 mm**) durante Luna gibosa y llena.",
+        "Permite usar velocidades de obturación intermedias (**1/125 s – 1/250 s**) sin que los rayos de cráteres brillantes se quemen.",
+        "Reduce los reflejos internos entre la lente frontal del ocular y el cristal de la cámara del teléfono.",
+        "Facilita que el enfoque automático asistido o manual distinga microestructuras en las paredes de los cráteres."
       ]
     },
     {
+      "type": "h2",
+      "text": "Cuándo conviene quitar el filtro ND para no perder señal"
+    },
+    {
+      "type": "p",
+      "text": "Un **filtro lunar Neutral Density** está pensado para fases superiores al **50 % de iluminación** o para telescopios luminosos. Si fotografías una Luna creciente muy delgada o un eclipse lunar en fase de totalidad, desenrosca el filtro de inmediato; de lo contrario, te obligará a forzar el **ISO por encima de 800** y perderás nitidez. Comprueba cómo responden distintos tubos sin filtro en nuestra guía para [refractores de 70 mm y 80 mm](/astrofotografia-con-celular-para-principiantes/como-saber-cual-de-las-3-camaras-del-celular-alinear-en-telescopios-refractores-70mm-y-80mm/) y revisa qué ajustar sobre [oculares cómodos de 20–25 mm](/astrofotografia-con-celular-para-principiantes/como-saber-cual-de-las-3-camaras-del-celular-alinear-con-ocular-de-25mm-o-20mm/)."
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres confirmar qué telescopio, ocular, lente de Barlow o adaptador de celular en Amazon resuelve exactamente tu caso? Pregúntale gratis a nuestro Asesor Astronómico IA."
+      "text": "Consulta la disponibilidad actual de filtros lunares Neutral Density de 1.25 pulgadas en las tarjetas de Amazon integradas en esta página, o pregúntale a nuestro Asesor IA qué porcentaje de transmisión se adapta a tu apertura."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué telescopios permiten aplicar mejor Cómo ajustar ISO y velocidad manual para fotografiar cráteres lunares sin sobreexposición sumando filtro lunar Neutral Density?",
-      "a": "Cualquier telescopio astronómico serio de 70 mm a 200 mm con enfocador estándar de 1.25\" (como Celestron StarSense, Sky-Watcher Heritage/Skymax, Gskyer 70/90 mm u Orion StarBlast)."
+      "q": "¿Qué ventaja tiene un filtro Neutral Density frente a un filtro lunar verde clásico para fotos con celular?",
+      "a": "El filtro Neutral Density (ND) reduce el brillo por igual en todo el espectro sin teñir la Luna de verde ni alterar el balance de blancos, logrando un gris neutro ideal para fotografía en color o blanco y negro."
     },
     {
-      "q": "¿Necesito comprar accesorios costosos desde el primer día?",
-      "a": "No. Todos los kits recomendados de Celestron, Sky-Watcher, Gskyer y Orion incluyen al menos dos oculares y buscador de fábrica para estrenarlos la primera noche. Solo conviene sumar un filtro lunar, ocular Plössl/Zoom 1.25\" o adaptador NexYZ cuando ya hayas dominado la Luna y quieras dar el siguiente salto."
+      "q": "¿Qué densidad de filtro lunar conviene según el tamaño de mi telescopio?",
+      "a": "Para aperturas de 130 mm a 203 mm un filtro ND 0.9 (13 % de transmisión) controla muy bien la Luna llena. En refractores de 70 mm a 90 mm basta un ND 0.6 (25 %) o un filtro polarizador variable."
     },
     {
-      "q": "¿Dónde encuentro telescopios y accesorios compatibles verificados al mejor precio?",
-      "a": "En las tarjetas integradas de esta página tienes enlaces directos actualizados a Amazon Estados Unidos (amazon.com) con selector a Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "NASA Skywatching – Amateur Telescope & Moon Observation Guides",
-      "url": "https://science.nasa.gov/skywatching/"
+      "q": "¿Debo dejar el filtro lunar puesto durante todas las fases de la Luna?",
+      "a": "Para Luna creciente fina (menos del 30 % iluminada) o durante la totalidad de un eclipse lunar conviene quitar el filtro, ya que la luz natural disminuye drásticamente y el filtro obligaría a subir demasiado el ISO."
     }
   ],
   "related": [
     "/astrofotografia-con-celular-para-principiantes/",
-    "/astrofotografia-con-celular-para-principiantes/como-fotografiar-manchas-solares-seguras-con-filtro-iso-con-filtro-lunar-puesto-para-contrastar/",
-    "/astrofotografia-con-celular-para-principiantes/como-fotografiar-manchas-solares-seguras-con-filtro-iso-sin-deslizar-el-enfocador-por-el-peso/",
-    "/astrofotografia-con-celular-para-principiantes/como-fotografiar-manchas-solares-seguras-con-filtro-iso-durante-cuarto-creciente-y-eclipse-lunar/"
+    "/astrofotografia-con-celular-para-principiantes/como-saber-cual-de-las-3-camaras-del-celular-alinear-con-android-samsung-o-xiaomi-modo-pro/",
+    "/astrofotografia-con-celular-para-principiantes/como-saber-cual-de-las-3-camaras-del-celular-alinear-en-telescopios-refractores-70mm-y-80mm/",
+    "/astrofotografia-con-celular-para-principiantes/como-saber-cual-de-las-3-camaras-del-celular-alinear-con-ocular-de-25mm-o-20mm/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-bajar-iso-y-velocidad-para-no-quemar-la-luna-con-filtro-lunar-puesto-para-contrastar.webp"
 }
