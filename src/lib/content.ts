@@ -5,11 +5,11 @@ import keywordMap from "@/data/keyword_map.json";
 
 export const SITE_URL = "https://miprimertelescopio.com";
 export const SITE_NAME = "MiPrimerTelescopio.com";
-export const LEGAL_OWNER = "CARLOS LINGAN BORJA";
+export const LEGAL_OWNER = "CARLOS EDEN LINGAN BORJA";
 export const LEGAL_LOCATION = "Lima, Perú";
 export const LEGAL_EMAIL = "info@charlielingan.com";
 export const LEGAL_LINE =
-  "Titular del sitio web: CARLOS LINGAN BORJA, domiciliado en Lima, Perú · Correo electrónico: info@charlielingan.com";
+  "Titular del sitio web: CARLOS EDEN LINGAN BORJA, domiciliado en Lima, Perú · Correo electrónico: info@charlielingan.com";
 export const TELESCOPE_DISCLAIMER =
   "las marcas comerciales mencionadas (Amazon, Celestron, StarSense, AstroMaster, NexStar, Sky-Watcher, Heritage, Virtuoso, Skymax, Gskyer, Orion, StarBlast, SkyQuest, entre otras) pertenecen a sus respectivos propietarios; este portal elabora guías y comparativas técnicas independientes en español sobre telescopios y accesorios astronómicos compatibles, y participa en el Programa de Afiliados de Amazon";
 export const PUBLISHED = "2026-11-24";
@@ -272,7 +272,8 @@ export const organizationLd = {
 export const personLd = {
   "@type": "Person",
   "@id": `${SITE_URL}/#carlos`,
-  name: LEGAL_OWNER,
+  name: "Carlos Eden Lingan Borja",
+  alternateName: "Charlie Lingan",
   email: LEGAL_EMAIL,
   jobTitle: "Fundador & Editor Jefe de MiPrimerTelescopio.com",
   address: {
@@ -280,5 +281,6 @@ export const personLd = {
     addressLocality: "Lima",
     addressCountry: "PE",
   },
-  url: `${SITE_URL}/sobre-nosotros/`,
+  url: `${SITE_URL}/carlos-eden-lingan-borja/`,
+  sameAs: ["https://charlielingan.com"],
 };

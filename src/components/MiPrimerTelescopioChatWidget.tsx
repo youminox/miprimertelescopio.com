@@ -479,6 +479,20 @@ export default function MiPrimerTelescopioChatWidget() {
                 {m.role === "assistant" &&
                   m.recommendedProducts &&
                   m.recommendedProducts.length > 0 && (
+                    <div className="space-y-2 pl-1">
+                      <p className="text-[10px] font-bold uppercase tracking-wider text-slate-500">
+                        🔭 Opciones recomendadas en {storeName}:
+                      </p>
+                      {m.recommendedProducts.map((prod) => {
+                        const prodUrl = region === "ES" ? prod.urlES : prod.urlUS;
+                        return (
+                          <div
+                            key={prod.id}
+                            className="rounded-2xl border border-indigo-200 bg-white p-3 shadow-xs"
+                          >
+                            <span className="inline-block rounded-full bg-indigo-50 px-2 py-0.5 text-[10px] font-extrabold text-indigo-900">
+                              {prod.badge}
+                            </span>
                             <p className="mt-1 font-display text-xs font-extrabold text-slate-900 leading-snug">
                               {prod.title}
                             </p>

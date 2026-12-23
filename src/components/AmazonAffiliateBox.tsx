@@ -146,6 +146,10 @@ export default function AmazonAffiliateBox({
         aria-label="Recomendación destacada de telescopio y accesorios compatibles en Amazon"
         className="my-8 rounded-3xl border-2 border-[#4f46e5]/35 bg-gradient-to-br from-[#eef2ff] via-white to-[#fef3c7]/50 p-5 sm:p-7 shadow-[0_20px_50px_-28px_rgba(79,70,229,0.3)]"
       >
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-[#070d1f] px-3 py-1 text-xs font-extrabold text-amber-300">
+            {primaryProduct.badge}
+          </span>
           <RegionSwitch />
         </div>
 
@@ -256,6 +260,18 @@ export default function AmazonAffiliateBox({
           <RegionSwitch />
         </div>
 
+        <div className="mt-5 grid gap-5 md:grid-cols-2">
+          {contenders.map((item, idx) => {
+            const url = buildAmazonUrl(item, region);
+            return (
+              <div
+                key={item.id + idx}
+                className="flex flex-col justify-between rounded-2xl bg-white p-5 text-slate-900 shadow-lg"
+              >
+                <div>
+                  <span className="inline-flex items-center gap-1 rounded-full bg-indigo-50 px-2.5 py-0.5 text-[11px] font-extrabold text-indigo-900 border border-indigo-200">
+                    {item.badge}
+                  </span>
                   <h4 className="mt-2.5 font-display text-lg font-extrabold leading-snug">
                     {item.title}
                   </h4>
@@ -332,6 +348,16 @@ export default function AmazonAffiliateBox({
               )}
             </div>
           </div>
+          <a
+            href={url}
+            target="_blank"
+            rel="nofollow sponsored noopener noreferrer"
+            onClick={() => onAmazonClick(primaryProduct, "inline-cta")}
+            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#fef08a] to-[#f59e0b] px-5 py-3 font-display text-xs sm:text-sm font-extrabold text-slate-950 shadow hover:brightness-105 transition"
+          >
+            <span>{primaryProduct.ctaLabel}</span>
+            <span aria-hidden>→</span>
+          </a>
         </div>
       </aside>
     );
@@ -425,6 +451,20 @@ export default function AmazonAffiliateBox({
         <RegionSwitch />
       </div>
 
+      <div className="mt-6 grid gap-5 md:grid-cols-3">
+        {products.map((prod, idx) => {
+          const url = buildAmazonUrl(prod, region);
+          return (
+            <div
+              key={prod.id + idx}
+              className="flex flex-col justify-between rounded-2xl bg-white p-5 text-slate-900 shadow-lg"
+            >
+              <div>
+                <div className="flex items-center justify-between gap-2">
+                  <span className="inline-flex items-center rounded-full bg-indigo-50 border border-indigo-200 px-2.5 py-0.5 text-[11px] font-extrabold text-indigo-900">
+                    {prod.badge}
+                  </span>
+                </div>
                 <h3 className="mt-3 font-display text-lg font-extrabold leading-snug text-slate-900">
                   {prod.title}
                 </h3>
