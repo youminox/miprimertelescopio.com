@@ -38,8 +38,17 @@ export interface ChatAmazonProductCard {
   badge: string;
   title: string;
   subtitle: string;
+  image?: string | null;
+  priceDisplay?: string | null;
+  listPriceDisplay?: string | null;
+  savingsPercentage?: number | null;
+  inStock?: boolean | null;
+  isOutOfStock?: boolean | null;
+  live?: boolean;
+  fetchedAt?: string | null;
   urlUS: string;
   urlES: string;
+  ctaLabel?: string;
 }
 
 interface ChatMessage {
@@ -74,9 +83,19 @@ export default function MiPrimerTelescopioChatWidget() {
   const [input, setInput] = useState("");
   const [isLoading, setIsLoading] = useState(false);
   const [region, setRegion] = useState<AmazonStoreRegion>("US");
+  const [failedImages, setFailedImages] = useState<Record<string, boolean>>({});
 
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const pendingPromptRef = useRef<string | null>(null);
+
+  const changeRegion = (next: AmazonStoreRegion) => {
+    setRegion(next);
+    try {
+      window.localStorage.setItem("mpt_amazon_region", next);
+    } catch {
+      // ignore
+    }
+  };
 
   useEffect(() => {
     setRegion(detectUserAmazonRegion());
@@ -389,10 +408,10 @@ export default function MiPrimerTelescopioChatWidget() {
             </div>
 
             <div className="flex items-center gap-1">
-              <div className="hidden sm:flex items-center rounded-full bg-white/10 p-0.5 text-[10px] font-bold mr-1">
+              <div className="flex items-center rounded-full bg-white/10 p-0.5 text-[10px] font-bold mr-1">
                 <button
                   type="button"
-                  onClick={() => setRegion("US")}
+                  onClick={() => changeRegion("US")}
                   className={`px-1.5 py-0.5 rounded-full cursor-pointer ${
                     region === "US"
                       ? "bg-amber-400 text-slate-950"
@@ -403,7 +422,7 @@ export default function MiPrimerTelescopioChatWidget() {
                 </button>
                 <button
                   type="button"
-                  onClick={() => setRegion("ES")}
+                  onClick={() => changeRegion("ES")}
                   className={`px-1.5 py-0.5 rounded-full cursor-pointer ${
                     region === "ES"
                       ? "bg-amber-400 text-slate-950"
@@ -485,18 +504,94 @@ export default function MiPrimerTelescopioChatWidget() {
                       </p>
                       {m.recommendedProducts.map((prod) => {
                         const prodUrl = region === "ES" ? prod.urlES : prod.urlUS;
+                        const showLiveES =
+                          region === "ES" && Boolean(prod.priceDisplay);
+                        const showListPrice =
+                          showLiveES &&
+                          Boolean(prod.listPriceDisplay) &&
+                          prod.listPriceDisplay !== prod.priceDisplay;
+                        const showSavings =
+                          showLiveES &&
+                          typeof prod.savingsPercentage === "number" &&
+                          prod.savingsPercentage > 0;
+                        const hasPhoto =
+                          Boolean(prod.image) &&
+                          !failedImages[prod.image as string];
+                        const buttonLabel =
+                          region === "ES" && prod.ctaLabel
+                            ? prod.ctaLabel
+                            : `🔭 Ver precio hoy en ${storeName}`;
+
                         return (
                           <div
                             key={prod.id}
                             className="rounded-2xl border border-indigo-200 bg-white p-3 shadow-xs"
                           >
-                            <span className="inline-block rounded-full bg-indigo-50 px-2 py-0.5 text-[10px] font-extrabold text-indigo-900">
-                              {prod.badge}
-                            </span>
-                            <p className="mt-1 font-display text-xs font-extrabold text-slate-900 leading-snug">
-                              {prod.title}
-                            </p>
-                            <p className="mt-0.5 text-[11px] text-slate-600 line-clamp-2">
+                            <div className="flex items-start gap-2.5">
+                              {hasPhoto && (
+                                <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl bg-white border border-slate-200 p-1 overflow-hidden">
+                                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                                  <img
+                                    src={prod.image as string}
+                                    alt={prod.title}
+                                    loading="lazy"
+                                    decoding="async"
+                                    onError={() =>
+                                      setFailedImages((prev) => ({
+                                        ...prev,
+                                        [prod.image as string]: true,
+                                      }))
+                                    }
+                                    className="h-full w-full object-contain"
+                                  />
+                                </div>
+                              )}
+                              <div className="min-w-0 flex-1">
+                                <span className="inline-block rounded-full bg-indigo-50 px-2 py-0.5 text-[10px] font-extrabold text-indigo-900">
+                                  {prod.badge}
+                                </span>
+                                <p className="mt-1 font-display text-xs font-extrabold text-slate-900 leading-snug">
+                                  {prod.title}
+                                </p>
+                              </div>
+                            </div>
+
+                            {showLiveES && (
+                              <div className="mt-2 flex flex-wrap items-center gap-1.5">
+                                <span className="font-display text-sm font-extrabold text-slate-950">
+                                  {prod.priceDisplay}
+                                </span>
+                                {showListPrice && (
+                                  <span className="text-[11px] line-through text-slate-400">
+                                    {prod.listPriceDisplay}
+                                  </span>
+                                )}
+                                {showSavings && (
+                                  <span className="rounded-full bg-emerald-600 px-1.5 py-0.5 text-[10px] font-extrabold text-white">
+                                    -{prod.savingsPercentage}%
+                                  </span>
+                                )}
+                                {prod.isOutOfStock ? (
+                                  <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-extrabold text-amber-900">
+                                    Temporalmente sin stock
+                                  </span>
+                                ) : prod.inStock ? (
+                                  <span className="rounded-full bg-emerald-50 border border-emerald-200 px-2 py-0.5 text-[10px] font-extrabold text-emerald-700">
+                                    ✓ En stock
+                                  </span>
+                                ) : null}
+                              </div>
+                            )}
+
+                            {!showLiveES &&
+                              region === "ES" &&
+                              prod.isOutOfStock && (
+                                <span className="mt-2 inline-block rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-extrabold text-amber-900">
+                                  ⚠️ Temporalmente sin stock
+                                </span>
+                              )}
+
+                            <p className="mt-1 text-[11px] text-slate-600 line-clamp-2">
                               {prod.subtitle}
                             </p>
                             <a
@@ -512,9 +607,9 @@ export default function MiPrimerTelescopioChatWidget() {
                                   target_url: prodUrl,
                                 })
                               }
-                              className="mt-2 flex w-full items-center justify-center gap-1.5 rounded-xl bg-[#4F46E5] px-3 py-2 text-xs font-extrabold text-white hover:bg-[#3730A3] transition"
+                              className="mt-2.5 flex w-full items-center justify-center gap-1.5 rounded-xl bg-[#4F46E5] px-3 py-2 text-xs font-extrabold text-white hover:bg-[#3730A3] transition"
                             >
-                              <span>🔭 Ver precio hoy en {storeName}</span>
+                              <span>{buttonLabel}</span>
                               <span>↗</span>
                             </a>
                           </div>

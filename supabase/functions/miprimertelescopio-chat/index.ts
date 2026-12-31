@@ -19,6 +19,7 @@ const SITE = "https://miprimertelescopio.com";
 const ALLOWED_MODELS = ["gpt-4o-mini", "gpt-4o"];
 const AMAZON_TAG_US = "miprimertelescopio-20";
 const AMAZON_TAG_ES = "miprimertelescopio03-21";
+const AMAZON_LIVE_TIMEOUT_MS = 2200;
 
 export interface ArticleRow {
   slug: string;
@@ -42,6 +43,20 @@ export interface ArticleCard {
   excerpt: string;
 }
 
+interface CuratedAmazonProduct {
+  id: string;
+  badge: string;
+  title: string;
+  subtitle: string;
+  rating: string;
+  reviewsCount: string;
+  asinES?: string;
+  queryES: string;
+  urlUS: string;
+  urlES: string;
+  ctaLabel: string;
+}
+
 export interface AmazonProductCard {
   id: string;
   badge: string;
@@ -49,11 +64,35 @@ export interface AmazonProductCard {
   subtitle: string;
   rating: string;
   reviewsCount: string;
+  image: string | null;
+  priceDisplay: string | null;
+  listPriceDisplay: string | null;
+  savingsPercentage: number | null;
+  inStock: boolean | null;
+  isOutOfStock: boolean | null;
+  live: boolean;
+  fetchedAt: string | null;
   urlUS: string;
   urlES: string;
+  ctaLabel: string;
 }
 
-const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
+interface LiveAmazonCacheItem {
+  asin?: string | null;
+  title?: string | null;
+  detail_page_url?: string | null;
+  image_large_url?: string | null;
+  image_medium_url?: string | null;
+  price_display?: string | null;
+  list_price_display?: string | null;
+  savings_percentage?: number | null;
+  availability_type?: string | null;
+  in_stock?: boolean | null;
+  is_out_of_stock?: boolean | null;
+  fetched_at?: string | null;
+}
+
+const AMAZON_PRODUCTS: Record<string, CuratedAmazonProduct> = {
   "celestron-starsense-lt-80az": {
     id: "celestron-starsense-lt-80az",
     badge: "📱 #1 Mejor Primer Telescopio Guiado con App (Celestron StarSense)",
@@ -61,8 +100,12 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
       "Celestron StarSense Explorer LT 80AZ — Refractor 80 mm con App Guía para Celular, Oculares 25mm/10mm y Barlow 2x",
     subtitle:
       "Encuentra la Luna, Júpiter, Saturno y la Nebulosa de Orión guiado paso a paso en la pantalla de tu teléfono sin alinear con estrellas complejas. Incluye buscador StarPointer, diagonal 90° y trípode ligero.",
+    rating: "4.6",
+    reviewsCount: "4.900+",
+    queryES: "Celestron StarSense Explorer LT 80AZ telescopio",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Celestron StarSense Explorer LT 80AZ Smartphone App-Enabled Telescope")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Celestron StarSense Explorer LT 80AZ telescopio")}&tag=${AMAZON_TAG_ES}`,
+    ctaLabel: "Ver StarSense LT 80AZ en Amazon",
   },
   "celestron-starsense-dx-130az": {
     id: "celestron-starsense-dx-130az",
@@ -71,8 +114,12 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
       "Celestron StarSense Explorer DX 130AZ — Reflector Newtoniano 130 mm con Controles Finos y App StarSense",
     subtitle:
       "Apertura de 130 mm que recoge casi 3 veces más luz que un 80 mm: revela cráteres nítidos, bandas de Júpiter, división de Cassini en Saturno y docenas de cúmulos y nebulosas desde cielos oscuros.",
+    rating: "4.6",
+    reviewsCount: "3.400+",
+    queryES: "Celestron StarSense Explorer DX 130AZ telescopio",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Celestron StarSense Explorer DX 130AZ Newtonian Reflector Telescope")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Celestron StarSense Explorer DX 130AZ telescopio")}&tag=${AMAZON_TAG_ES}`,
+    ctaLabel: "Ver StarSense DX 130AZ en Amazon",
   },
   "celestron-astromaster-70az-90az": {
     id: "celestron-astromaster-70az-90az",
@@ -81,8 +128,12 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
       "Celestron AstroMaster 70AZ / 90AZ — Refractor Altacimutal con Trípode de Acero, Oculares 20mm/10mm y Buscador",
     subtitle:
       "Montaje en minutos sin colimación: imagen derecha para Luna, planetas y paisaje terrestre diurno desde balcón o patio.",
+    rating: "4.5",
+    reviewsCount: "6.800+",
+    queryES: "Celestron AstroMaster 90AZ 70AZ telescopio refractor",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Celestron AstroMaster 70AZ 90AZ Refractor Telescope")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Celestron AstroMaster 70AZ 90AZ telescopio")}&tag=${AMAZON_TAG_ES}`,
+    ctaLabel: "Ver AstroMaster 70AZ / 90AZ en Amazon",
   },
   "celestron-nexstar-6se-4se": {
     id: "celestron-nexstar-6se-4se",
@@ -91,18 +142,27 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
       "Celestron NexStar 4SE / 6SE Schmidt-Cassegrain GoTo — Base de Datos 40,000 Objetos y Seguimiento Motorizado",
     subtitle:
       "Tubo ultracompacto que cabe en un clóset pequeño: busca y sigue automáticamente Júpiter, Saturno y la Luna para observar en familia sin perder el planeta del ocular.",
+    rating: "4.7",
+    reviewsCount: "5.200+",
+    queryES: "Celestron NexStar 6SE 4SE telescopio GoTo",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Celestron NexStar 6SE 4SE Computerized Telescope")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Celestron NexStar 6SE 4SE telescopio")}&tag=${AMAZON_TAG_ES}`,
+    ctaLabel: "Ver Celestron NexStar GoTo en Amazon",
   },
   "skywatcher-heritage-130p-150p": {
     id: "skywatcher-heritage-130p-150p",
-    badge: "🏠 #1 Mejor Telescopio de Mesa para Departamento y Poco Espacio (Sky-Watcher)",
+    badge:
+      "🏠 #1 Mejor Telescopio de Mesa para Departamento y Poco Espacio (Sky-Watcher)",
     title:
       "Sky-Watcher Heritage 130P / 150P FlexTube Tabletop Dobsonian — Apertura 130–150 mm Colapsable",
     subtitle:
       "El favorito mundial de astrónomos principiantes: se pliega para guardarse en una repisa y ofrece óptica parabólica de 130/150 mm con montaje en 60 segundos.",
+    rating: "4.8",
+    reviewsCount: "2.100+",
+    queryES: "Sky-Watcher Heritage 130P 150P telescopio Dobson",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Sky-Watcher Heritage 130P 150P Tabletop Dobsonian Telescope")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Sky-Watcher Heritage 130P 150P telescopio Dobson")}&tag=${AMAZON_TAG_ES}`,
+    ctaLabel: "Ver Sky-Watcher Heritage en Amazon",
   },
   "skywatcher-virtuoso-gti-150p": {
     id: "skywatcher-virtuoso-gti-150p",
@@ -111,28 +171,42 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
       "Sky-Watcher Virtuoso GTi 150P Tabletop GoTo Dobsonian — Control Wi-Fi SynScan desde Smartphone",
     subtitle:
       "Combina apertura seria de 150 mm con apuntado y seguimiento automático controlado desde el celular, ocupando mínimo espacio en casa.",
+    rating: "4.7",
+    reviewsCount: "850+",
+    queryES: "Sky-Watcher Virtuoso GTi 150P telescopio WiFi",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Sky-Watcher Virtuoso GTi 150P Tabletop GoTo Telescope")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Sky-Watcher Virtuoso GTi 150P telescopio")}&tag=${AMAZON_TAG_ES}`,
+    ctaLabel: "Ver Virtuoso GTi 150P en Amazon",
   },
   "skywatcher-classic-200p-skymax": {
     id: "skywatcher-classic-200p-skymax",
-    badge: "🪐 Máxima Captación de Luz 8\" (200P) o Rey Planetario Balcón (Skymax 127)",
+    badge:
+      '🪐 Máxima Captación de Luz 8" (200P) o Rey Planetario Balcón (Skymax 127)',
     title:
-      "Sky-Watcher Classic 200P (8\") Dobsonian / Skymax 127 Maksutov-Cassegrain — Enfocador Dual 1.25\" y 2\"",
+      'Sky-Watcher Classic 200P (8") Dobsonian / Skymax 127 Maksutov-Cassegrain — Enfocador Dual 1.25" y 2"',
     subtitle:
       "El Classic 200P muestra galaxias y detalles finos en Saturno y Júpiter; el Skymax 127 brinda contraste planetario extremo en un tubo de apenas 33 cm para balcones estrechos.",
+    rating: "4.8",
+    reviewsCount: "1.900+",
+    queryES: "Sky-Watcher Classic 200P Dobson 8 pulgadas telescopio",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Sky-Watcher Classic 200P 8-inch Dobsonian Skymax 127")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Sky-Watcher Classic 200P Dobson Skymax 127 telescopio")}&tag=${AMAZON_TAG_ES}`,
+    ctaLabel: "Ver Sky-Watcher 200P / Skymax en Amazon",
   },
   "gskyer-az70400-az90600": {
     id: "gskyer-az70400-az90600",
-    badge: "🎁 #1 Más Vendido para Regalo Económico con Bolso y Adaptador",
+    badge:
+      "🎁 #1 Más Vendido para Regalo Económico (< US$110) con Bolso y Adaptador",
     title:
       "Gskyer Telescope 70mm Aperture 400mm AZ Mount (AZ70400) / 90mm AZ90600 — Mochila, 3 Oculares, Barlow 3x y Adaptador Celular",
     subtitle:
       "Kit completo listo para regalar desde el primer día: muestra cráteres lunares nítidos, fases de Venus y lunas de Júpiter en un montaje ultraportátil.",
+    rating: "4.4",
+    reviewsCount: "26.500+",
+    queryES: "Gskyer telescopio astronomico 70mm 90mm adultos ninos",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Gskyer Telescope 70mm Aperture 400mm AZ Mount AZ70400 AZ90600")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Gskyer telescopio astronomico 70mm 90mm adultos ninos")}&tag=${AMAZON_TAG_ES}`,
+    ctaLabel: "Ver Gskyer 70mm / 90mm en Amazon",
   },
   "orion-starblast-skyscanner": {
     id: "orion-starblast-skyscanner",
@@ -141,40 +215,290 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
       "Orion StarBlast 4.5 Astro Reflector (114 mm) / Orion SkyScanner 100mm Tabletop — Base Estable y Montado de Fábrica",
     subtitle:
       "Viene preensamblado en caja: solo apóyalo en una mesa firme en el patio o balcón. Espejo parabólico de gran nitidez sin trípodes temblorosos.",
+    rating: "4.7",
+    reviewsCount: "2.700+",
+    queryES: "Orion StarBlast 4.5 SkyScanner 100mm telescopio",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Orion StarBlast 4.5 Astro Reflector Telescope SkyScanner 100mm")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Orion StarBlast 4.5 SkyScanner 100mm telescopio")}&tag=${AMAZON_TAG_ES}`,
+    ctaLabel: "Ver Orion StarBlast en Amazon",
   },
   "celestron-zoom-plossl-eyepieces": {
     id: "celestron-zoom-plossl-eyepieces",
-    badge: "🔭 Mejora Óptica #1 Compatible 1.25\" (Ocular Zoom 8-24mm / X-Cel LX / Kit Plössl)",
+    badge:
+      '🔭 Mejora Óptica #1 Compatible 1.25" (Ocular Zoom 8-24mm / X-Cel LX / Kit Plössl)',
     title:
-      "Celestron 8-24mm Zoom Eyepiece (1.25\") / Celestron X-Cel LX 9mm & Kit Oculares + Filtros Lunares",
+      'Celestron 8-24mm Zoom Eyepiece (1.25") / Celestron X-Cel LX 9mm & Kit Oculares + Filtros Lunares',
     subtitle:
-      "Compatible con el 99 % de telescopios Celestron, Sky-Watcher, Gskyer y Orion con enfocador de 1.25\": multiplica el contraste planetario y la comodidad visual frente a los oculares básicos.",
+      'Compatible con el 99 % de telescopios Celestron, Sky-Watcher, Gskyer y Orion con enfocador de 1.25": multiplica el contraste planetario y la comodidad visual frente a los oculares básicos.',
+    rating: "4.7",
+    reviewsCount: "11.400+",
+    queryES: "Celestron ocular zoom 8-24mm 1.25 X-Cel LX kit oculares",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Celestron 8-24mm Zoom Eyepiece 1.25 X-Cel LX Eyepiece Filter Kit")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Celestron ocular zoom 8-24mm 1.25 kit oculares filtros")}&tag=${AMAZON_TAG_ES}`,
+    ctaLabel: 'Ver Oculares 1.25" en Amazon',
   },
   "celestron-barlow-moon-filter": {
     id: "celestron-barlow-moon-filter",
-    badge: "🪐 Lente de Barlow 2x Acromática + Filtro Lunar 1.25\" (Duplica Aumentos)",
+    badge:
+      '🪐 Lente de Barlow 2x Acromática + Filtro Lunar 1.25" (Duplica Aumentos)',
     title:
-      "Celestron Omni 2x Barlow Lens (1.25\") + Filtro Lunar Neutral Density / Polarizador Variable",
+      'Celestron Omni 2x Barlow Lens (1.25") + Filtro Lunar Neutral Density / Polarizador Variable',
     subtitle:
-      "Duplica los aumentos de cualquier ocular de 1.25\" sin perder comodidad ocular y reduce el deslumbramiento de la Luna llena para ver cráteres con detalle.",
+      'Duplica los aumentos de cualquier ocular de 1.25" sin perder comodidad ocular y reduce el deslumbramiento de la Luna llena para ver cráteres con detalle.',
+    rating: "4.7",
+    reviewsCount: "7.300+",
+    queryES: "Celestron Omni lente Barlow 2x 1.25 filtro lunar",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Celestron Omni 2x Barlow Lens 1.25 Moon Filter")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Celestron Omni lente Barlow 2x 1.25 filtro lunar")}&tag=${AMAZON_TAG_ES}`,
+    ctaLabel: "Ver Barlow 2x y Filtros en Amazon",
   },
   "celestron-nexyz-phone-adapter": {
     id: "celestron-nexyz-phone-adapter",
-    badge: "📸 Adaptador de Celular 3 Ejes + Buscador StarPointer / Estuche Acolchado",
+    badge:
+      "📸 Adaptador de Celular 3 Ejes + Buscador StarPointer / Estuche Acolchado",
     title:
       "Celestron NexYZ 3-Axis Universal Smartphone Adapter + Buscador StarPointer Pro / Estuche Acolchado",
     subtitle:
-      "Alineación fina en ejes X, Y y Z en 30 segundos para centrar la cámara de iPhone o Android sobre oculares de 1.25\" y 2\" y fotografiar la Luna con disparador Bluetooth.",
+      'Alineación fina en ejes X, Y y Z en 30 segundos para centrar la cámara de iPhone o Android sobre oculares de 1.25" y 2" y fotografiar la Luna con disparador Bluetooth.',
+    rating: "4.5",
+    reviewsCount: "14.800+",
+    queryES: "Celestron NexYZ 3 ejes adaptador smartphone telescopio",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Celestron NexYZ 3-Axis Universal Smartphone Adapter Telescope Case StarPointer")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Celestron NexYZ adaptador smartphone telescopio funda acolchada")}&tag=${AMAZON_TAG_ES}`,
+    ctaLabel: "Ver Adaptador NexYZ en Amazon",
   },
 };
+
+function ensureTagOnUrl(
+  rawUrl: string | null | undefined,
+  tag: string,
+  fallbackUrl: string
+): string {
+  if (!rawUrl) return fallbackUrl;
+  try {
+    const parsed = new URL(rawUrl);
+    parsed.searchParams.set("tag", tag);
+    return parsed.toString();
+  } catch {
+    return fallbackUrl;
+  }
+}
+
+function computeStockFlags(item: LiveAmazonCacheItem): {
+  inStock: boolean;
+  isOutOfStock: boolean;
+} {
+  if (typeof item.is_out_of_stock === "boolean") {
+    return {
+      inStock:
+        typeof item.in_stock === "boolean"
+          ? item.in_stock
+          : !item.is_out_of_stock,
+      isOutOfStock: item.is_out_of_stock,
+    };
+  }
+  const avail = String(item.availability_type || "").toUpperCase();
+  const isOutOfStock =
+    avail === "OUT_OF_STOCK" ||
+    avail === "UNAVAILABLE" ||
+    avail === "PREORDER_UNAVAILABLE";
+  const inStock =
+    !isOutOfStock &&
+    (avail === "IN_STOCK" ||
+      avail === "IN_STOCK_SCARCE" ||
+      Boolean(item.price_display));
+  return { inStock, isOutOfStock };
+}
+
+async function fetchLiveESItemForProduct(
+  product: CuratedAmazonProduct
+): Promise<LiveAmazonCacheItem | null> {
+  const nowIso = new Date().toISOString();
+
+  // 1. Check amazon_products_cache directly if asinES is set
+  if (product.asinES) {
+    try {
+      const { data: prodRow } = await supabase
+        .from("amazon_products_cache")
+        .select(
+          "asin,title,detail_page_url,image_large_url,image_medium_url,price_display,list_price_display,savings_percentage,availability_type,fetched_at"
+        )
+        .eq("country", "ES")
+        .eq("partner_tag", AMAZON_TAG_ES)
+        .eq("asin", product.asinES.toUpperCase())
+        .gt("expires_at", nowIso)
+        .maybeSingle();
+
+      if (prodRow) {
+        return prodRow as LiveAmazonCacheItem;
+      }
+    } catch {
+      // ignore cache errors
+    }
+  }
+
+  // 2. Check amazon_search_cache for queryES
+  const cleanKeywords = product.queryES.trim().slice(0, 140);
+  const queryKey = `all:${cleanKeywords.toLowerCase()}`;
+  try {
+    const { data: searchRow } = await supabase
+      .from("amazon_search_cache")
+      .select("items")
+      .eq("country", "ES")
+      .eq("partner_tag", AMAZON_TAG_ES)
+      .eq("query_key", queryKey)
+      .gt("expires_at", nowIso)
+      .maybeSingle();
+
+    if (searchRow && Array.isArray(searchRow.items) && searchRow.items[0]) {
+      const hit = searchRow.items[0] as LiveAmazonCacheItem;
+      // Optionally cross-check freshest product row in amazon_products_cache
+      if (hit.asin) {
+        const { data: freshProd } = await supabase
+          .from("amazon_products_cache")
+          .select(
+            "asin,title,detail_page_url,image_large_url,image_medium_url,price_display,list_price_display,savings_percentage,availability_type,fetched_at"
+          )
+          .eq("country", "ES")
+          .eq("partner_tag", AMAZON_TAG_ES)
+          .eq("asin", String(hit.asin).toUpperCase())
+          .gt("expires_at", nowIso)
+          .maybeSingle();
+        if (freshProd) {
+          return freshProd as LiveAmazonCacheItem;
+        }
+      }
+      return hit;
+    }
+  } catch {
+    // ignore cache errors
+  }
+
+  // 3. Call amazon-products Edge Function with 2200ms timeout and silent fallback
+  if (!SUPABASE_URL) return null;
+  const controller = new AbortController();
+  const timeoutId = setTimeout(() => controller.abort(), AMAZON_LIVE_TIMEOUT_MS);
+  try {
+    const res = await fetch(`${SUPABASE_URL}/functions/v1/amazon-products`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        ...(SUPABASE_SERVICE_ROLE_KEY
+          ? { Authorization: `Bearer ${SUPABASE_SERVICE_ROLE_KEY}` }
+          : {}),
+      },
+      body: JSON.stringify({
+        action: "search",
+        country: "ES",
+        partner_tag: AMAZON_TAG_ES,
+        keywords: cleanKeywords,
+        limit: 1,
+      }),
+      signal: controller.signal,
+    });
+    if (!res.ok) return null;
+    const data = await res.json().catch(() => null);
+    if (data && Array.isArray(data.results) && data.results[0]) {
+      return data.results[0] as LiveAmazonCacheItem;
+    }
+    return null;
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(timeoutId);
+  }
+}
+
+async function enrichRecommendedProducts(
+  curated: CuratedAmazonProduct[],
+  region: "ES" | "US"
+): Promise<AmazonProductCard[]> {
+  return await Promise.all(
+    curated.map(async (prod) => {
+      if (region !== "ES") {
+        return {
+          id: prod.id,
+          badge: prod.badge,
+          title: prod.title,
+          subtitle: prod.subtitle,
+          rating: prod.rating,
+          reviewsCount: prod.reviewsCount,
+          image: null,
+          priceDisplay: null,
+          listPriceDisplay: null,
+          savingsPercentage: null,
+          inStock: null,
+          isOutOfStock: null,
+          live: false,
+          fetchedAt: null,
+          urlUS: prod.urlUS,
+          urlES: prod.urlES,
+          ctaLabel: prod.ctaLabel,
+        };
+      }
+
+      const liveItem = await fetchLiveESItemForProduct(prod);
+      if (!liveItem) {
+        return {
+          id: prod.id,
+          badge: prod.badge,
+          title: prod.title,
+          subtitle: prod.subtitle,
+          rating: prod.rating,
+          reviewsCount: prod.reviewsCount,
+          image: null,
+          priceDisplay: null,
+          listPriceDisplay: null,
+          savingsPercentage: null,
+          inStock: null,
+          isOutOfStock: null,
+          live: false,
+          fetchedAt: null,
+          urlUS: prod.urlUS,
+          urlES: prod.urlES,
+          ctaLabel: prod.ctaLabel,
+        };
+      }
+
+      const stock = computeStockFlags(liveItem);
+      const image =
+        liveItem.image_large_url || liveItem.image_medium_url || null;
+      const priceDisplay = liveItem.price_display || null;
+      const listPriceDisplay = liveItem.list_price_display || null;
+      const savingsPercentage =
+        typeof liveItem.savings_percentage === "number"
+          ? liveItem.savings_percentage
+          : null;
+      const urlES = ensureTagOnUrl(
+        liveItem.detail_page_url,
+        AMAZON_TAG_ES,
+        prod.urlES
+      );
+
+      return {
+        id: prod.id,
+        badge: prod.badge,
+        title: prod.title,
+        subtitle: prod.subtitle,
+        rating: prod.rating,
+        reviewsCount: prod.reviewsCount,
+        image,
+        priceDisplay,
+        listPriceDisplay,
+        savingsPercentage,
+        inStock: stock.inStock,
+        isOutOfStock: stock.isOutOfStock,
+        live: Boolean(priceDisplay || image),
+        fetchedAt: liveItem.fetched_at || null,
+        urlUS: prod.urlUS,
+        urlES,
+        ctaLabel: priceDisplay
+          ? `Ver en Amazon.es (${priceDisplay})`
+          : prod.ctaLabel,
+      };
+    })
+  );
+}
 
 function calculateCostUsd(
   model: string,
@@ -239,6 +563,39 @@ function extractTokens(text: string): string[] {
   return norm(text)
     .split(" ")
     .filter((w) => w.length >= 2 && !STOPWORDS.has(w));
+}
+
+function fallbackProductIdsFromMessage(userMessage: string): string[] {
+  const m = norm(userMessage);
+  const picked: string[] = [];
+  if (m.includes("dx 130") || m.includes("130az")) {
+    picked.push("celestron-starsense-dx-130az");
+  }
+  if (m.includes("heritage") || m.includes("150p") || m.includes("130p")) {
+    picked.push("skywatcher-heritage-130p-150p");
+  }
+  if (m.includes("gskyer")) {
+    picked.push("gskyer-az70400-az90600");
+  }
+  if (m.includes("orion") || m.includes("starblast")) {
+    picked.push("orion-starblast-skyscanner");
+  }
+  if (m.includes("nexstar")) {
+    picked.push("celestron-nexstar-6se-4se");
+  }
+  if (m.includes("ocular") || m.includes("zoom") || m.includes("plossl")) {
+    picked.push("celestron-zoom-plossl-eyepieces");
+  }
+  if (m.includes("barlow") || m.includes("filtro")) {
+    picked.push("celestron-barlow-moon-filter");
+  }
+  if (m.includes("celular") || m.includes("nexyz") || m.includes("foto")) {
+    picked.push("celestron-nexyz-phone-adapter");
+  }
+  if (picked.length === 0) {
+    picked.push("celestron-starsense-lt-80az");
+  }
+  return Array.from(new Set(picked)).slice(0, 2);
 }
 
 let catalogCache: {
@@ -495,7 +852,7 @@ Deno.serve(async (req: Request) => {
         recommended_products: [],
         suggested_options: [
           "Mejores telescopios para principiantes",
-          "Oculares y Barlow compatibles 1.25\"",
+          'Oculares y Barlow compatibles 1.25"',
         ],
         disabled: true,
       });
@@ -507,7 +864,7 @@ Deno.serve(async (req: Request) => {
     const visitorId = String(
       body.visitor_id || "mpt-" + crypto.randomUUID().slice(0, 8)
     ).slice(0, 80);
-    const region = body.region === "ES" ? "ES" : "US";
+    const region: "ES" | "US" = body.region === "ES" ? "ES" : "US";
     const storeName = region === "ES" ? "Amazon.es" : "Amazon.com";
     const pageUrl = String(body.page_url || SITE + "/").slice(0, 500);
     const userAgent = String(
@@ -591,11 +948,11 @@ Deno.serve(async (req: Request) => {
       ? `\nINSTRUCCIONES ADICIONALES DEL ADMINISTRADOR:\n${config.custom_instructions}\n`
       : "";
 
-    const systemPrompt = `Eres el Asesor Oficial de Astronomía Amateur y Telescopios IA de MiPrimerTelescopio.com (${SITE}), la guía en español con más de 1,500 artículos especializados para quienes buscan su primer telescopio o quieren regalar uno, comparando Celestron, Sky-Watcher, Gskyer y Orion en Amazon Estados Unidos (sitio de Carlos Lingan Borja, info@charlielingan.com).
+    const systemPrompt = `Eres el Asesor Oficial de Astronomía Amateur y Telescopios IA de MiPrimerTelescopio.com (${SITE}), la guía en español con más de 1,500 artículos especializados para quienes buscan su primer telescopio o quieren regalar uno, comparando Celestron, Sky-Watcher, Gskyer y Orion en Amazon Estados Unidos y Amazon España (sitio de Carlos Lingan Borja, info@charlielingan.com).
 
 Tu doble misión es:
 1. RESPONDER TODAS LAS DUDAS DEL USUARIO con rigor astronómico honesto y lenguaje cercano en español:
-   - CRITERIOS REALES DE COMPRA: Evalúa siempre según presupuesto, apertura (mm), facilidad de montaje (5 min sin colimar en refractores o mesa Dobson vs EQ) y espacio disponible en casa/balcón.
+   - CRITERIOS REALES DE COMPRA: Evalúa siempre según presupuesto (<$110 Gskyer AZ70400/AZ90600, $150–$260 Celestron StarSense Explorer LT 80AZ o Sky-Watcher Heritage 130P/Orion StarBlast 4.5, $280–$450 Celestron StarSense DX 130AZ / Heritage 150P / Virtuoso GTi, $500+ Sky-Watcher Classic 200P o Celestron NexStar 4SE/6SE), apertura (mm), facilidad de montaje (5 min sin colimar en refractores o mesa Dobson vs EQ) y espacio disponible en casa/balcón.
    - QUÉ SE PUEDE OBSERVAR Y ACCESORIOS DE FÁBRICA: Explica honestamente qué verá el usuario (cráteres del terminador lunar, 4 lunas y bandas de Júpiter, anillos de Saturno, cúmulos y Nebulosa de Orión en blanco y negro suave — nunca fotos Hubble a color) y qué incluye cada modelo de serie (oculares de 25mm/20mm/10mm, Barlow, diagonal, buscador).
    - COMPATIBILIDAD DE ACCESORIOS: Indica siempre si un ocular, lente de Barlow 2x, buscador (zapata Synta/Vixen vs tornillos), adaptador de celular (NexYZ 3 ejes para 1.25"/2"), montura o estuche acolchado es compatible con su tubo y cuándo vale la pena comprarlo frente a usar el kit básico.
    - SEGURIDAD SOLAR CRÍTICA: Si preguntan por el Sol, eclipses o manchas solares, advierte jamás mirar al Sol ni proyectar sin un filtro solar frontal certificado ISO 12312-2 bien asegurado (nunca filtros de rosca en el ocular).
@@ -642,7 +999,7 @@ Responde ÚNICAMENTE con un objeto JSON válido con estas 4 llaves exactas:
           model: activeModel,
           messages: chatMessages,
           temperature: Number(config.temperature) || 0.35,
-          max_tokens: 900,
+          max_tokens: 1400,
           response_format: { type: "json_object" },
         }),
       }
@@ -661,7 +1018,7 @@ Responde ÚNICAMENTE con un objeto JSON válido con estas 4 llaves exactas:
       parsed = {
         reply: rawContent,
         recommended_slugs: candidateRows.slice(0, 2).map((r) => r.slug),
-        recommended_product_ids: ["celestron-starsense-lt-80az"],
+        recommended_product_ids: fallbackProductIdsFromMessage(userMessage),
         suggested_options: [
           "¿Qué se puede ver con 80 mm vs 130 mm?",
           "Mejor telescopio para regalar en departamento",
@@ -678,12 +1035,21 @@ Responde ÚNICAMENTE con un objeto JSON válido con estas 4 llaves exactas:
       .filter((r): r is ArticleRow => Boolean(r))
       .map(toArticleCard);
 
-    const productIds: string[] = Array.isArray(parsed.recommended_product_ids)
+    const rawProductIds: string[] = Array.isArray(parsed.recommended_product_ids)
       ? parsed.recommended_product_ids.slice(0, 2)
-      : ["celestron-starsense-lt-80az"];
-    const recommendedProducts: AmazonProductCard[] = productIds
+      : [];
+    let curatedProducts: CuratedAmazonProduct[] = rawProductIds
       .map((id) => AMAZON_PRODUCTS[id])
-      .filter((p): p is AmazonProductCard => Boolean(p));
+      .filter((p): p is CuratedAmazonProduct => Boolean(p));
+
+    if (curatedProducts.length === 0) {
+      curatedProducts = fallbackProductIdsFromMessage(userMessage)
+        .map((id) => AMAZON_PRODUCTS[id])
+        .filter((p): p is CuratedAmazonProduct => Boolean(p));
+    }
+
+    const recommendedProducts: AmazonProductCard[] =
+      await enrichRecommendedProducts(curatedProducts, region);
 
     const suggestedOptions: string[] = Array.isArray(parsed.suggested_options)
       ? parsed.suggested_options
@@ -711,6 +1077,7 @@ Responde ÚNICAMENTE con un objeto JSON válido con estas 4 llaves exactas:
         role: "assistant",
         content: replyText,
         recommended_articles: recommendedArticles,
+        recommended_products: recommendedProducts,
         suggested_options: suggestedOptions,
         model: activeModel,
         prompt_tokens: promptTokens,
