@@ -35,7 +35,7 @@ export default function TelescopeFinderBlock({
   const [k, setK] = useState(options[0].key);
   const [focalLen, setFocalLen] = useState(900);
   const [eyepieceMm, setEyepieceMm] = useState(10);
-  const [region, setRegion] = useState<AmazonStoreRegion>("US");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
 
   useEffect(() => {
     setRegion(detectUserAmazonRegion());
